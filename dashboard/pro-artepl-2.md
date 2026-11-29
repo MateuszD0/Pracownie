@@ -34,7 +34,7 @@ Strony porównania: [1](pro-artepl.md) · **2**
 | Zmiany wyglądu · Położenie i rozmiar: Realizacja projektu domu - TRYPOLIS 7 SZKIELET DREWNIANY, zielony – zdjęcie z realizacji (90 px w dół) | <strong>227</strong> × 189 px; położenie: 767 px od lewej, <strong>4244</strong> px od góry | <strong>330</strong> × 189 px; położenie: 767 px od lewej, <strong>4334</strong> px od góry | [Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | Zmiany wyglądu · Położenie i rozmiar: Realizacja projektu domu - TRYPOLIS 3 – zdjęcie z realizacji (90 px w dół) | <strong>227</strong> × 189 px; położenie: 71 px od lewej, <strong>4244</strong> px od góry | <strong>330</strong> × 189 px; położenie: 71 px od lewej, <strong>4334</strong> px od góry | [Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-porownanie.html)
 
 Strony porównania: [1](pro-artepl.md) · **2**
 

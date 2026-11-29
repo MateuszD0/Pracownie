@@ -56,7 +56,7 @@ Strony porównania: [1](projektdomudo100m2pl.md) · **2** · [3](projektdomudo10
 | Zmiany wyglądu · Układ · Kup kosztorys RNS100C → | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#rns100c-kosztorys-box) |
 | Zmiany wyglądu · Układ · Odtwórz animację 3D projektu domu RNS100C | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brmRns100cAnimationStart) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-porownanie.html)
 
 Strony porównania: [1](projektdomudo100m2pl.md) · **2** · [3](projektdomudo100m2pl-3.md)
 

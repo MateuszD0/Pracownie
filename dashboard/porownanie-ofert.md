@@ -2,13 +2,13 @@
 
 # Promocje, dodatki i ceny projektu
 
-**2026-11-27 → 2026-11-28**
+**2026-11-28 → 2026-11-29**
 
 [← Dashboard](../DASHBOARD.md)
 
 ## Zmiany warunków promocji
 
-- **e-domy.pl · współpracująca** · Pojawił się komunikat · BLACKFRIDAY<br>Dziś · „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY” · 28.11.2026 10:01<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
+Brak udokumentowanej różnicy warunków w porównanych cytatach.
 
 ## Co klient dostaje w cenie projektu
 
@@ -20,7 +20,7 @@ Porównano położenie na 159 stronach. Ten sam komunikat ofertowy udało się z
 
 ## Od baneru do ceny projektu
 
-- **e-domy.pl · współpracująca** · BLACKFRIDAY<br>Strona główna · „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY” · 28.11.2026 10:01<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>E-268a Dom parterowy na planie kwadratu · Brak wiarygodnego odczytu stałej karty z tego dnia<br>Cena na karcie · Brak wiarygodnej ceny z dnia raportu<br>[Baner lub komunikat](https://www.e-domy.pl/#splide01-slide01) · [Stała karta projektu](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
+- **e-domy.pl · współpracująca** · BLACKFRIDAY<br>Strona główna · „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY” · 29.11.2026 09:39<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>E-268a Dom parterowy na planie kwadratu · Brak wiarygodnego odczytu stałej karty z tego dnia<br>Cena na karcie · Brak wiarygodnej ceny z dnia raportu<br>[Baner lub komunikat](https://www.e-domy.pl/#splide01-slide01) · [Stała karta projektu](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
 Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochodzi z osobnego pomiaru.
 
@@ -50,21 +50,21 @@ Każda pracownia liczy się raz w danym wierszu i tygodniu. Po ukośniku podano 
 
 ### Współpracujące z nami
 
-| Liczba pracowni | 2026-11-15 – 2026-11-21 (7/7 dni) | 2026-11-22 – 2026-11-28 (7/7 dni) |
+| Liczba pracowni | 2026-11-16 – 2026-11-22 (7/7 dni) | 2026-11-23 – 2026-11-29 (7/7 dni) |
 | --- | ---: | ---: |
-| Obniżka ceny projektu | 16 / 47 | 2 / 44 |
-| Podwyżka ceny projektu | 1 / 47 | 0 / 44 |
+| Obniżka ceny projektu | 16 / 48 | 2 / 44 |
+| Podwyżka ceny projektu | 1 / 48 | 0 / 44 |
 | Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 1 / 68 | 1 / 67 |
 | Zmiana treści przy tych samych odczytanych warunkach | 0 / 70 | 0 / 69 |
 | Zmiana warunków dodatku na karcie projektu | 0 / 64 | 0 / 62 |
 
 ### Niewspółpracujące z nami
 
-| Liczba pracowni | 2026-11-15 – 2026-11-21 (7/7 dni) | 2026-11-22 – 2026-11-28 (7/7 dni) |
+| Liczba pracowni | 2026-11-16 – 2026-11-22 (7/7 dni) | 2026-11-23 – 2026-11-29 (7/7 dni) |
 | --- | ---: | ---: |
 | Obniżka ceny projektu | 1 / 27 | 1 / 26 |
 | Podwyżka ceny projektu | 0 / 27 | 1 / 26 |
-| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 29 | 1 / 31 |
+| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 30 | 1 / 31 |
 | Zmiana treści przy tych samych odczytanych warunkach | 0 / 31 | 0 / 31 |
 | Zmiana warunków dodatku na karcie projektu | 0 / 29 | 0 / 29 |
 

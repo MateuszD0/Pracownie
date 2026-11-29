@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-27 → 2026-11-28**
+**2026-11-28 → 2026-11-29**
 
 **Ten sam projekt:** [Ragon](https://www.kbprojekt.pl/projekty-domow/projekt-domu-ragon-dm-6912)
 
@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://kbprojekt.pl)
+[Otwórz stronę źródłową](https://www.kbprojekt.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 26.11.2026 09:10 → 29.11.2026 09:39 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Witryna blokuje dostęp ze skanera (403).
+**Luka 3 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.kbprojekt.pl/projekty-domow/projekt-domu-ragon-dm-6912)
 
-**Odczyty:** 26.11.2026 09:10 → brak odczytu (czas polski).
+**Odczyty:** 26.11.2026 09:10 → 29.11.2026 09:40 (czas polski).
 
-**Brak odczytu**
+**Luka 3 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Witryna blokuje dostęp ze skanera (403).
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-28/2026-11-28-2026-11-28t174656.882010-0000-333ee699-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-porownanie.html)
 

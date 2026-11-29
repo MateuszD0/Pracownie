@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-11-28
+2026-11-29
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 28.11.2026 10:12<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 29.11.2026 09:50<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 28.11.2026 10:12<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 29.11.2026 09:50<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy Klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 28.11.2026 10:12<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy Klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 29.11.2026 09:50<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 28.11.2026 10:01<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 29.11.2026 09:39<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 28.11.2026 10:01<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 29.11.2026 09:39<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **eg-domy.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 28.11.2026 10:01<br>[Strona główna](https://eg-domy.pl/#swiper-wrapper-81398d72f23dfc17)
+- **eg-domy.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 29.11.2026 09:39<br>[Strona główna](https://eg-domy.pl/#swiper-wrapper-e29e510410b5f45dff)
 
-- **eg-domy.pl · współpracująca** · BLACK WEEK · Karta projektu<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 28.11.2026 10:01<br>[Karta projektu](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/#swiper-wrapper-11fbd7104c30f8d29)
+- **eg-domy.pl · współpracująca** · BLACK WEEK · Karta projektu<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 29.11.2026 09:39<br>[Karta projektu](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/#swiper-wrapper-7b1c78e0933e85be)
 
-- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 28.11.2026 18:47<br>[Strona warunków](https://housecollection.pl/#content)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 29.11.2026 09:39<br>[Strona warunków](https://housecollection.pl/#content)
 
-- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 20 do 30 listopada 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 28.11.2026 10:15<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
+- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 20 do 30 listopada 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 29.11.2026 09:53<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 28.11.2026 10:03<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 29.11.2026 09:40<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)

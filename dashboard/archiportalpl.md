@@ -25,13 +25,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Powiększona wersja projektu Tracja 2.</strong> | [Otwórz stronę](https://archiportal.pl/#myCarousel) |
 | Komunikacja sprzedażowa · Baner | <strong>Wersja projektu Granero B z pompą ciepła.</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://archiportal.pl/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-dowod-8-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-dowod-8-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-dowod-8-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-dowod-8-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 28.11.2026 09:59 | Po · 29.11.2026 09:37 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-dowod-8-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-dowod-8-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -62,5 +62,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-porownanie.html)
 

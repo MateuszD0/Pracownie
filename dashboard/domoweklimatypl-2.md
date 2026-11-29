@@ -40,7 +40,7 @@ Pozostałe strony tego porównania zawierają 20 różnic tej strony; użyj nume
 | Zmiany wyglądu · Układ · NASI PARTNERZY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
 | Zmiany wyglądu · Układ · KONTAKT Z AUTOREM | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t083613.910267-0000-764c4795-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t091357.898947-0000-6c286b93-porownanie.html)
 
 Strony porównania: [1](domoweklimatypl.md) · **2**
 

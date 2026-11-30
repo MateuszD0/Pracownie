@@ -37,7 +37,7 @@ Strony porównania: [1](projektstodolapl.md) · **2**
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Nagłówek · Wersja projektu: wersja lustrzane odbicie | Nie odnotowano w tym odczycie | <strong>RZUT WERSJA PODSTAWOWA:</strong> | [Otwórz stronę](https://projektstodola.pl/produkt/projekt-dwie-stodoly/#product-20787) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-porownanie.html)
 
 Strony porównania: [1](projektstodolapl.md) · **2**
 

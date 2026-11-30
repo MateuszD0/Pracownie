@@ -37,7 +37,7 @@ Pozostałe strony tego porównania zawierają 4 różnic tej strony; użyj numer
 | Zmiany wyglądu · Układ · Lifi 2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>51 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archetyp.pl/projekt/lifi/) |
 | Zmiany wyglądu · Układ · ZAPYTAJ O PROJEKT | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>51 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archetyp.pl/projekt/lifi/#project) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-porownanie.html)
 
 Strony porównania: [1](archetyppl.md) · **2**
 

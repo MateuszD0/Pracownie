@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-11-29
+2026-11-30
 
-- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Pracownia oznacza tę ofertę jako niedostępną.<br>Rabat · 50%<br>Zakres · na projekt garażu / przy zakupie projektu domu<br>„50% RABATU na projekt garażu przy zakupie projektu domu (aktualnie brak)” · 29.11.2026 09:36<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
+- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Pracownia oznacza tę ofertę jako niedostępną.<br>Rabat · 50%<br>Zakres · na projekt garażu / przy zakupie projektu domu<br>„50% RABATU na projekt garażu przy zakupie projektu domu (aktualnie brak)” · 30.11.2026 09:18<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
 
-- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>Zakres · na projekt instalacji sanitarnych / przy zakupie projektu domu<br>„50% RABATU na projekt instalacji sanitarnych przy zakupie projektu domu” · 29.11.2026 09:36<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
+- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>Zakres · na projekt instalacji sanitarnych / przy zakupie projektu domu<br>„50% RABATU na projekt instalacji sanitarnych przy zakupie projektu domu” · 30.11.2026 09:18<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„Wybierz projekt swojego wymarzonego domu i skorzystaj z RABATU 20%” · 29.11.2026 09:47<br>[Strona warunków](https://www.archipelag.pl/aktualnosci?Article=%40promocja-black-week-20-rabatu-na-projekty-domow.html#jsArticle_Block_5ejcim00caq5c6)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„Wybierz projekt swojego wymarzonego domu i skorzystaj z RABATU 20%” · 30.11.2026 09:26<br>[Strona warunków](https://www.archipelag.pl/aktualnosci?Article=%40promocja-black-week-20-rabatu-na-projekty-domow.html#jsArticle_Block_5ejcim00caq5c6)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od GURUPA” · 29.11.2026 09:47<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od GURUPA” · 30.11.2026 09:26<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„20% rabatu od PIXERS” · 29.11.2026 09:47<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„20% rabatu od PIXERS” · 30.11.2026 09:26<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od wystroj-okien.pl” · 29.11.2026 09:47<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od wystroj-okien.pl” · 30.11.2026 09:26<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 zł<br>„KUP TERAZ 5180 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 300 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5280 zł” · 29.11.2026 09:37<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 zł<br>„KUP TERAZ 5180 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 300 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5280 zł” · 30.11.2026 09:18<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 zł<br>„Promocja! Oszczędzasz 300 zł” · 29.11.2026 09:37<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 zł<br>„Promocja! Oszczędzasz 300 zł” · 30.11.2026 09:18<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 500zł<br>„Rabat 500zł” · 29.11.2026 09:37<br>[Strona główna](https://www.domdlaciebie.com.pl/#slider)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 500zł<br>„Rabat 500zł” · 30.11.2026 09:18<br>[Strona główna](https://www.domdlaciebie.com.pl/#slider)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 29.11.2026 09:37<br>[Strona główna](https://www.domdlaciebie.com.pl/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 30.11.2026 09:18<br>[Strona główna](https://www.domdlaciebie.com.pl/)

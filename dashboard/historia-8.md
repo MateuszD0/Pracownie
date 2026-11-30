@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Jak autorzy projektów E-DOMY.PL zapraszamy Klientów indywidualnych do skorzystania z PROMOCJI:”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | „Wychodząc naprzeciw potrzebom, oferujemy również projekty z propozycją aranżacji wnętrz. Wybierając taką opcj…” → „Dostępne są również projekty z propozycją aranżacji wnętrz. Wybierając taką opcję, można liczyć na:”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „UZBROJENIE DZIAŁKI BUDOWLANEJ KROK PO KROKU – FORMALNOŚCI, KOSZTY I MEDIA”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (4) PROJEKTY NA ZGŁOSZENIE DO 70M2”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „– u nas kupujesz bez pośredników – odpowiedz na proste pytanie i zapłać mniej”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Oczywiście realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem s…” → „Realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem stron świata…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Podsumowując, aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:” → „Aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę pracowni. Taką zgodę wystawia się bezpłatnie na życzenie inwestora, pod warunkiem że opi…” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocyjne dodatki” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „1. ZAKUP PROJEKTU Z DODATKOWYM RABATEM 10% - "KUPTANIEJ" Aby skorzytać z oferty należy wpisać kod rabatowy "KUPTANIEJ" podczas zamawiania p…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (17) PROJEKTY DOMÓW Z PŁASKIM DACHEM”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Zapraszamy do szczegółowego zapoznania się z naszymi projektami gotowych domów. Plany budynków dostępne są w katalogu online, który umożliw…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | „Min. szer.działki23,6 m” → „min. szerokość działki: 23,6 m”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „PROJEKTY DO 70M2 ZABUDOWY 4”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „projektu terenu i jego zagospodarowania,” → „projektu terenu i jego zagospodarowania”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „– u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | „E-domy.pl to odpowiedź na wzorce z dalekiej przeszłości, które mieszają się ze współczesną architekturą, przy…” → „E-domy.pl to odpowiedź na wzorce z dalekiej przeszłości, które mieszają się ze współczesną architekturą, przy…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 17,1 m”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Koncepcje, które przedstawiamy to także plany uwzględniające parametry energetyczne. Rozwój nowych technologi…” → „Koncepcje przedstawiane przez e-domy.pl to także plany uwzględniające parametry energetyczne. Rozwój nowych t…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Nasze projekty energooszczędnych domów to przede wszystkim zastosowanie rozwiązań, które mają zapewnić inwest…” → „Projekty energooszczędnych domów to przede wszystkim zastosowanie rozwiązań, które mają zapewnić inwestorom p…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „południowo-zachodnia lokalizacja tarasu zapewni mieszkańcom słońce w tej części domu przez cały dzień.” → „południowo-zachodnia lokalizacja tarasu zapewni słońce w tej części domu przez cały dzień.”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-25 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę pracowni…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
+| dobredomy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –300 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| dobredomy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| archi-projekt.com.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionych”. | Potwierdzono ponownym odczytem |
+| 3ddom.pl · 2026-11-25 | Zmiana komunikatu oferty: „Promocja od 17.11.2026 koniec za” → „Promocja od 19.11.2026 koniec za” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-24 | Nowa promocja w komunikacji: „RABAT 450” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-24 | Pojawił się komunikat: „ZNAJDŹ PROJEKT IDEALNY DLA SIEBIE”. | Potwierdzono ponownym odczytem |
+| studioatrium.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 250” | Do sprawdzenia |
+| projektdomudo100m2.pl · 2026-11-24 | Nowa promocja w komunikacji: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem AI Brumar. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
+| kreodom.pl · 2026-11-24 | „27 lipca 2026” → „23 listopada 2026”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „MAŁA SAUNA DO MIESZKANIA – CZY SAUNA W BLOKU JEST MOŻLIWA?”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-24 | Pojawił się komunikat: „AMPIO SMART HOME, INTELIGENTNE OGRZEWANIE I ROLETY – JAK STWORZYĆ KOMFORTOWY DOM STEROWANY AUTOMATYCZNIE?”. | Do sprawdzenia |
+| ecodomy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z tarasami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…” → „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Rabat 10%” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „wygodnie pomieszczenia dodatkowe i pomocnicze;” → „wygodne pomieszczenia dodatkowe i pomocnicze;”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Dodatkowo do każdego projektu zamówionego w naszej pracowni oferujemy godzinę bezpłatnych konsultacji online z doświadczoną projektantką wnętrz. Kontakt: mail: biuro@e-domy.pl” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „Min. szer.działki23,9 m” → „min. szerokość działki: 20,9 m”. | Potwierdzono ponownym odczytem |

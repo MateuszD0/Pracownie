@@ -4,118 +4,74 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-28 → 2026-11-29**
+**2026-11-29 → 2026-11-30**
 
 **Ten sam projekt:** [PROJEKT DOMU AKORD 14 T](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-**34 zmian w zapisanym zakresie.**
+**6 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
-
-Strony porównania: **1** · [2](domoweklimatypl-2.md)
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://www.domoweklimaty.pl/)
 
-**Odczyty:** 28.11.2026 10:00 → 29.11.2026 09:38 (czas polski).
+**Odczyty:** 29.11.2026 09:38 → 30.11.2026 09:19 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-29%2Fdomoweklimaty.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Fdomoweklimaty.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · Zdjęcie wybudowanego domu według projektu Babie lato n | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · POZWOLENIE NA BUDOWĘ PROJEKTU GOTOWEGO | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Rozmiar: Zdjęcie wybudowanego domu według projektu Adria II | 561 × <strong>422</strong> px; położenie: 652 px od lewej, 2425 px od góry | 561 × <strong>561</strong> px; położenie: 652 px od lewej, 2425 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · Zdjęcie wybudowanego domu według projektu Miki III | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · JAKIMI KRYTERIAMI KIEROWAĆ SIĘ PRZY WYBORZE GOTOWEGO PROJEKTU DOMU? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · Od czego zacząć drogę do własnego domu? Architekt, urzędy, przepisy. – poradnik Domowe Klimaty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#reading-room-content) |
-| Zmiany wyglądu · Układ · NAJCZĘŚCIEJ ZADAWANE PYTANIE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · NAJNOWSZE W CZYTELNI | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#reading-room-content) |
-| Zmiany wyglądu · Układ · DLACZEGO PROJEKT GOTOWY? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · Jak znaleźć projekt tani w budowie? – poradnik Domowe Klimaty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#reading-room-content) |
-| Zmiany wyglądu · Układ · Budowa domu na skarpie lub zboczu: jak wybrać projekt, na co zwrócić uwagę przed budową? – poradnik Domowe Klimaty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#reading-room-content) |
-| Zmiany wyglądu · Układ · NASI PARTNERZY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · KIEDY ZDECYDOWAĆ SIĘ NA GOTOWY PROJEKT DOMU? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · POMAGAMY W BUDOWIE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#our-partners-content) |
-| Zmiany wyglądu · Układ · Decyzja o warunkach zabudowy - wzór wniosku i jak je uzyskać? – poradnik Domowe Klimaty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>139 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/#reading-room-content) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-20-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-20-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 28.11.2026 10:00 | Po · 29.11.2026 09:38 |
+| Przed · 29.11.2026 09:38 | Po · 30.11.2026 09:19 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-20-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-20-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (4) — nie są ustaloną zmianą oferty</summary>
+### Grafika i wygląd — różnica do obejrzenia
 
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Przykłady z zapisów:
+Porównanie: 29.11.2026 09:38 → 30.11.2026 09:19 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-- 1280 × 15601 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 15740 px; położenie: 0 px od lewej, 0 px od góry
-- https://www.domoweklimaty.pl/build/images/home/babie-lato.jpg → data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7
-- https://www.domoweklimaty.pl/build/images/home/adria.jpg → data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7
+[Otwórz stronę](https://www.domoweklimaty.pl/)
 
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-35-po.jpg)
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-**Odczyty:** 28.11.2026 10:01 → 29.11.2026 09:38 (czas polski).
+**Odczyty:** 29.11.2026 09:38 → 30.11.2026 09:19 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-29%2Fdomoweklimaty.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Fdomoweklimaty.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · BEZPŁATNE DODATKI | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · ATRAKCYJNE RABATY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>278 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
+| Zmiany wyglądu · Położenie i rozmiar: Podobny projekt domu Akord VII G2 136,51 m² – wizualizacja (27 px w prawo) | <strong>258</strong> × <strong>144</strong> px; położenie: <strong>928</strong> px od lewej, 5343 px od góry | <strong>267</strong> × <strong>150</strong> px; położenie: <strong>955</strong> px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
+| Zmiany wyglądu · Położenie i rozmiar: Podobny projekt domu Akord 12 128,08 m² – wizualizacja (18 px w prawo) | <strong>258</strong> × <strong>144</strong> px; położenie: <strong>650</strong> px od lewej, 5343 px od góry | <strong>267</strong> × <strong>150</strong> px; położenie: <strong>668</strong> px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
+| Zmiany wyglądu · Położenie i rozmiar: Podobny projekt domu Krewetka 110,14 m² – wizualizacja (36 px w prawo) | <strong>258</strong> × <strong>144</strong> px; położenie: <strong>1205</strong> px od lewej, 5343 px od góry | <strong>267</strong> × <strong>150</strong> px; położenie: <strong>1241</strong> px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
+| Zmiany wyglądu · Położenie i rozmiar: Podobny projekt domu Akord 14 132,3 m² – wizualizacja (9 px w lewo) | <strong>258</strong> × <strong>144</strong> px; położenie: -<strong>182</strong> px od lewej, 5343 px od góry | <strong>267</strong> × <strong>150</strong> px; położenie: -<strong>191</strong> px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
+| Zmiany wyglądu · Położenie i rozmiar: Podobny projekt domu Akord 131,15 m² – wizualizacja (9 px w prawo) | <strong>258</strong> × <strong>166</strong> px; położenie: <strong>373</strong> px od lewej, 5343 px od góry | <strong>267</strong> × <strong>171</strong> px; położenie: <strong>382</strong> px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
+| Zmiany wyglądu · Rozmiar: Podobny projekt domu Akord VII 115,73 m² – wizualizacja | <strong>258</strong> × <strong>144</strong> px; położenie: 95 px od lewej, 5343 px od góry | <strong>267</strong> × <strong>150</strong> px; położenie: 95 px od lewej, 5343 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#owl-silimar-projects) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-21-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-21-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-21-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-21-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 28.11.2026 10:01 | Po · 29.11.2026 09:38 |
+| Przed · 29.11.2026 09:38 | Po · 30.11.2026 09:19 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-21-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-dowod-21-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-21-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-21-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (6) — nie są ustaloną zmianą oferty</summary>
-
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
-
-Przykłady z zapisów:
-
-- brak → https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-akord-vii-g2/Akord-VII-G2\_vis1\_thumbnail.webp
-- brak → https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-akord-12/Akord-12\_vis1\_thumbnail.webp
-- brak → https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-akord-vii/Akord-VII\_vis1-1\_thumbnail.webp
-
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-29/2026-11-29-2026-11-29t181036.722580-0000-7ddd1a0d-porownanie.html)
-
-Strony porównania: **1** · [2](domoweklimatypl-2.md)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-porownanie.html)
 

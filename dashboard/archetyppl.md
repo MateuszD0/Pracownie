@@ -29,13 +29,13 @@ Strony porównania: **1** · [2](archetyppl-2.md)
 | Zmiany wyglądu · Położenie i rozmiar: Projekt domu Driada (18 px w górę) | 300 × <strong>188</strong> px; położenie: 10 px od lewej, <strong>1394</strong> px od góry | 300 × <strong>225</strong> px; położenie: 10 px od lewej, <strong>1376</strong> px od góry | [Otwórz stronę](https://archetyp.pl/#ajax-load-more) |
 | Zmiany wyglądu · Położenie i rozmiar: treść strony (18 px w dół) | 300 × <strong>225</strong> px; położenie: 970 px od lewej, <strong>1633</strong> px od góry | 300 × <strong>188</strong> px; położenie: 970 px od lewej, <strong>1651</strong> px od góry | [Otwórz stronę](https://archetyp.pl/#ajax-load-more) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-18-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-18-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-18-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-18-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 29.11.2026 09:37 | Po · 30.11.2026 09:18 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-18-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-18-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-18-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-18-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -88,13 +88,13 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 | Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>52 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archetyp.pl/projekt/lifi/) |
 | Zmiany wyglądu · Układ · Lori 2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>51 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archetyp.pl/projekt/lifi/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-19-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-19-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 29.11.2026 09:37 | Po · 30.11.2026 09:18 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-19-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-dowod-19-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-19-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-dowod-19-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -116,7 +116,7 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-porownanie.html)
 
 Strony porównania: **1** · [2](archetyppl-2.md)
 

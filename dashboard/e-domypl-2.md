@@ -44,7 +44,7 @@ Strony porównania: [1](e-domypl.md) · **2**
 | Komunikacja sprzedażowa · Baner · Karta projektu · Next slide | <strong>Powierzchnia użytkowa</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 | Komunikacja sprzedażowa · Baner · Karta projektu · Next slide | <strong>Wysokość budynku</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t081731.889102-0000-b252ebf5-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t085204.972973-0000-1d453f69-porownanie.html)
 
 Strony porównania: [1](e-domypl.md) · **2**
 

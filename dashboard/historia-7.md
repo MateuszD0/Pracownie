@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| teaprojekt.pl · 2026-11-25 | Nowa promocja w komunikacji: „projekty domów w promocji” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-25 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-25 | Pojawił się komunikat: „Autorskie projekty domów szyte na miarę”. | Potwierdzono ponownym odczytem |
-| projektydomowzbali.pl · 2026-11-25 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| projektydomowzbali.pl · 2026-11-25 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| pro-arte.pl · 2026-11-25 | Pojawił się komunikat: „Realizacja projektu domu - ORLEAN 7 C szkielet drewniany”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Realizacja projektu domu - TRYPOLIS 8”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-25 | Pojawił się komunikat: „MONTAŻ KLIMATYZACJI W BLOKU KROK PO KROKU: OD ZGODY WSPÓLNOTY PO PIERWSZY CHŁÓD”. | Do sprawdzenia |
-| kreodom.pl · 2026-11-25 | Pojawił się komunikat: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „JAK WYBRAĆ DOBREGO PRODUCENTA DRZWI WEWNĘTRZNYCH”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „NOWOCZESNA PRODUKCJA PANELI SIP I WARSTWOWYCH – JAK TECHNOLOGIA GLUESTREAM WSPIERA ROZWÓJ PREFABRYKACJI?”. | Do sprawdzenia |
-| kreodom.pl · 2026-11-25 | Pojawił się komunikat: „BADANIE SZCZELNOŚCI DACHU PŁASKIEGO – KIEDY JE ZLECIĆ I OD CZEGO ZALEŻY CENA”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „JAKIE WYROBY BETONOWE SPRAWDZĄ SIĘ W OGRODZIE I WOKÓŁ DOMU”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-25 | Pojawił się komunikat: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
-| ecodomy.pl · 2026-11-25 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | Nowy dodatek lub pakiet: „Znamy te projekty od środka! Wyodrębniamy nowy dział pracowni, w którym przygotujemy indywidualnie projekt wnętrza. Nasze projekty powstają z wykorzystaniem modelowania komputerowego, dzięki czemu wspólne opracowanie ko…” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Dodatkowo do każdego projektu zamówionego w naszej pracowni oferujemy godzinę bezpłatnych konsultacji online z doświadczoną projektantką wn…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| domy21.pl · 2026-11-30 | Pojawił się komunikat: „NOWOŚĆ - PREMIERA WKRÓTCE”. | Potwierdzono ponownym odczytem |
+| 3ddom.pl · 2026-11-30 | Zmiana komunikatu oferty: „Promocja od 27.11.2026 koniec za” → „Promocja od 29.11.2026 koniec za” | Sprawdzono w serwisie |
+| projektstodola.pl · 2026-11-29 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| projektdomudo100m2.pl · 2026-11-29 | Nowa promocja w komunikacji: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
+| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
+| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „Kupiłeś ten projekt? Dodaj pierwszą opinię”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „{'@type': 'MerchantReturnPolicy', 'applicableCountry': 'PL', 'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow', 'merchantReturnDays': 14, 'returnMethod…”. | Zaobserwowana zmiana |
+| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |

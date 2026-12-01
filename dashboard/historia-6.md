@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Ostatnie tygodnie były niezwykle pracowite! W t”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Nowe Warunki Techniczne przynoszą istotne zmiany w”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
-| ekoarchitekci.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-26 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-11-26 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-26 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-26 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| domato.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-11-26 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| 3ddom.pl · 2026-11-26 | Zmiana komunikatu oferty: „Promocja od 19.11.2026 koniec za” → „Promocja od 21.11.2026 koniec za” | Sprawdzono w serwisie |
+| projektstodola.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.” | Sprawdzono w serwisie |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-11-30 | „\| 795 opinii \| stan na: 23.11.2026” → „\| 795 opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-11-30 | „\| 1,2 tys. opinii \| stan na: 23.11.2026” → „\| 1,2 tys. opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |

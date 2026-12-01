@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-27 → 2026-11-28**
+**2026-11-30 → 2026-12-01**
 
 **Ten sam projekt:** [NewHouse 761 projekt parterowego domu o powierzchni 133 m2, 3 sypialnie, duży zadaszony taras \| MODERN HOUSE](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**94 zmian w zapisanym zakresie.**
+**84 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -18,45 +18,46 @@ Strony porównania: [1](modernhouse-projektypl.md) · [2](modernhouse-projektypl
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/)
 
-**Odczyty:** 27.11.2026 09:07 → 28.11.2026 10:02 (czas polski).
+**Odczyty:** 30.11.2026 09:21 → 01.12.2026 11:28 (czas polski).
 
-**Bez zmian w zapisanej komunikacji**
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Układ · ROZUMIEMY NOWOCZESNOŚĆ | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#section-6) |
+| Zmiany wyglądu · Układ · 1.Jacek Niebieszczanski CEO glowny architekt 1 scaled 1 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#swiper-wrapper-87410e96de8642b09) |
+| Zmiany wyglądu · Układ · OMÓWMY TWÓJ WYMARZONY PROJEKT | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#KontaktStopka) |
+| Zmiany wyglądu · Układ · Slajd 5 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Wyślij formularz | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#KontaktStopka) |
+| Zmiany wyglądu · Układ · pompa ciepla | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · SZCZEGÓLNIE POLECAMY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#section-0) |
+| Zmiany wyglądu · Układ · Icon 6 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · NewHouse 755 G2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · NASI PARTNERZY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#section-9) |
+| Zmiany wyglądu · Układ · NewHouse 759 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Sprawdź dlaczego warto | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Dowiedz się więcej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · DLACZEGO WARTO? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#section-5) |
+| Zmiany wyglądu · Układ · Previous slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · NewHouse 770 projekt wnetrza Modern House 9 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · NewHouse 730 G2 w1 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Go to slide 1 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Skontaktuj się | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · BrickHouse 104 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Go to slide 9 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · NewHouse 755 G2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Zobacz wszystkie wpisy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
+| Zmiany wyglądu · Układ · Go to slide 11 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>60 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#mdh-page) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**Odczyty:** 27.11.2026 09:08 → 28.11.2026 10:03 (czas polski).
+**Odczyty:** 30.11.2026 09:21 → 01.12.2026 11:28 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Szczegóły | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Minimalne wymiary działki | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>71 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#section-1) |
-| Zmiany wyglądu · Układ · Szczegóły | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Modern House NewHouse 761 elewacja frontowa | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>71 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#swiper-wrapper-025f7adf22c2f388) |
-| Zmiany wyglądu · Układ · Go to slide 5 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>286 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#warianty-produktu) |
-| Zmiany wyglądu · Układ · Go to slide 2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>286 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#warianty-produktu) |
-| Zmiany wyglądu · Układ · Szczegóły | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Zapytaj o projekt | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>286 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Dodaj do koszyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Szczegółowy kosztorys inwestorski | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Kolor tła: Go to slide 2 | <strong>przezroczysty</strong> | <strong>#D44222</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#warianty-produktu) |
-| Zmiany wyglądu · Układ · Nowoczesność i estetyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Dodaj do koszyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · rzut parteru NewHouse 761 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Go to slide 6 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>286 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#warianty-produktu) |
-| Zmiany wyglądu · Układ · Jesteście ciekawi jak ten dom może wyglądać w innej elewacji? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · NewHouse 761 w3 | <strong>Pozycja</strong> w <strong>poprzednim</strong> <strong>zapisie</strong> | <strong>410 px</strong> w <strong>lewo,</strong> <strong>286 px w dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#swiper-wrapper-8ae758172110aa011) |
-| Zmiany wyglądu · Układ · Szczegóły | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Wizualizacja elewacji | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>71 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#section-2) |
-| Zmiany wyglądu · Układ · Dodaj do koszyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Dodaj do koszyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Przekrój przez projekt NewHouse 761 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
-| Zmiany wyglądu · Układ · Rzuty i przekrój | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#section-0) |
-| Zmiany wyglądu · Układ · NewHouse 761 w1 | <strong>Pozycja</strong> w <strong>poprzednim</strong> <strong>zapisie</strong> | <strong>411 px</strong> w <strong>lewo,</strong> <strong>286 px w dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#swiper-wrapper-8ae758172110aa011) |
-| Zmiany wyglądu · Układ · Dodaj do koszyka | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>72 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
+| Zmiany wyglądu · Rozmiar: baner | 1136 × <strong>204</strong> px; położenie: 72 px od lewej, 158 px od góry | 1136 × <strong>170</strong> px; położenie: 72 px od lewej, 158 px od góry | [Otwórz stronę](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-28/2026-11-28-2026-11-28t174656.882010-0000-333ee699-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
 
 Strony porównania: [1](modernhouse-projektypl.md) · [2](modernhouse-projektypl-2.md) · **3** · [4](modernhouse-projektypl-4.md)
 

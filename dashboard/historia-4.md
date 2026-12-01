@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dowiedz się więcej”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | Pojawił się komunikat: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | „300” → „normalny (400)”. | Zaobserwowana zmiana |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „SPRAWDŹ PROMOCJĘ”. | Do sprawdzenia |
-| dompp.pl · 2026-11-28 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-11-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| 3ddom.pl · 2026-11-28 | Zmiana komunikatu oferty: „Promocja od 23.11.2026 koniec za” → „Promocja od 25.11.2026 koniec za” | Sprawdzono w serwisie |
-| projektdomudo100m2.pl · 2026-11-27 | Nowy kod rabatowy: „KOD RABATOWY BF20 Dotknij, aby skopiować” | Sprawdzono w serwisie |
-| projektdomudo100m2.pl · 2026-11-27 | Nowa promocja w komunikacji: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
-| projektdomudo100m2.pl · 2026-11-27 | Nie odnotowano wcześniejszego komunikatu: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz sw…”. W sprawdzonym serwisie znaleziono również: „KOD RABATOWY” | Do sprawdzenia |
-| opprojekt.com.pl · 2026-11-27 | Pojawił się komunikat: „Nowoczesny i funkcjonalny dom parterowy – poznaj Projekt Mila, nowość w naszej bazie! 27 listopada 2026 Zapraszamy do wyboru Projektu Mila i zrealizowania swoich marzeń o własnym,…”. | Potwierdzono ponownym odczytem |
-| opprojekt.com.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Idziemy za ciosem! Poznaj projekt Luna 3 z zachwycającą otwartą przestrzenią nad salonem 23 października 2026 Zobacz projekt w nowej wersji rysunkowej.... Czytaj więcej”. | Potwierdzono ponownym odczytem |
-| myhome.eco · 2026-11-27 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| eg-domy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | Pojawił się komunikat: „SPRAWDŹ PROMOCJĘ”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-01 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | „normalny (400)” → „300”. | Zaobserwowana zmiana |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-01 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-01 | Pojawił się komunikat: „Porozmawiaj z architektem! Napisz lub zadzwoń. ›”. | Potwierdzono ponownym odczytem |

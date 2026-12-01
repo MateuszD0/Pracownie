@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 795 opinii \| stan na: 23.11.2026” → „\| 795 opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 1,2 tys. opinii \| stan na: 23.11.2026” → „\| 1,2 tys. opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Gotowe projekty, instrukcje budowy i praktyczne materiały dla osób, które chcą budować samodzielnie.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Zbuduj sam dom. Pokażemy Ci, jak.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Tanie w budowie projekty i instrukcje, dzięki którym zachowasz kontrolę nad każdym etapem budowy i wydatkami.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zbuduj własny dom – projekty i instrukcje krok po kroku”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARDEROBĘ? PRAKTYCZNY PRZEWODNIK”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY, PIĘTROWY CZY Z PODDASZEM – KTÓRY WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM W STYLU KLASYCZNYM – ZALETY I CHARAKTERYSTYCZNE CECHY”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „POMYSŁ NA PODJAZD PRZED DOMEM – ZAPLANUJ PRZESTRZEŃ!”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „TECHNOLOGIE BUDOWY DOMÓW SZKIELETOWYCH – PORÓWNANIE ROZWIĄZAŃ”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARAŻ? WYMIARY, UKŁAD I WENTYLACJA”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SĄ MINIMALNE WYMIARY I POWIERZCHNIA MINIMALNEJ WIELKOŚCI DZIAŁKI BUDOWLANEJ NA WSI?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY NA WĄSKĄ DZIAŁKĘ – JAKIE PROPORCJE I UKŁAD WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | Pojawił się komunikat: „JAK WYBRAĆ NOWOCZESNY PROJEKT DOMU?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM 80M2 - PRAKTYCZNE ROZWIĄZANIA DLA MAŁYCH PRZESTRZENI MIESZKALNYCH”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK WYGLĄDAJĄ DOMY W STYLU ŚRÓDZIEMNOMORSKIM?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SCHODY NA PODDASZE WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „CO MOZNA ZMIENIC W PROJEKCIE DOMU – ZAKRES I KOSZTY”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MATY GRZEWCZE – PLUSY I MINUSY, DZIAŁANIE I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2026-12-01 | „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…” → „Nasza oferta obejmuje już ponad pięćset różnych wariantów autorskich projektów, wśród których, mamy nadzieję,…”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2026-12-01 | „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „Nasze najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.11.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |

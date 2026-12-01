@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-29 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-29 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| dominanta.pl · 2026-11-29 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-11-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-11-29 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-11-29 | W nowym zapisie nie ma komunikatu: „Wersja projektu Granero B z pompą ciepła.”. | Potwierdzono ponownym odczytem |
-| archiportal.pl · 2026-11-29 | Pojawił się komunikat: „Powiększona wersja projektu Tracja 2.”. | Potwierdzono ponownym odczytem |
-| 3ddom.pl · 2026-11-29 | Zmiana komunikatu oferty: „Promocja od 25.11.2026 koniec za” → „Promocja od 27.11.2026 koniec za” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-28 | Pojawił się komunikat: „Seria: realizacja Stodoły S+ Premium Etap 1: Nowoczesna Stodoła S+ Premium – realizacja projektu Etap 2: Realizacja nowoczesnej Stodoły S+ Premium (ten wpis) Etap 3: \[…\]”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Nowoczesna Stodoła S+ Premium – realizacja projektu to doskonały przykład, jak połączyć minimalistyczną formę, funkcjonalny układ oraz nowoczesne technologie w jednym domu. Ten wy…”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | „&lt;img width="768" height="432" src="https://projektstodola.pl/wp-content/uploads/2026/10/widok-dron-na-patio-r…” → „&lt;img width="768" height="432" src="https://projektstodola.pl/wp-content/uploads/2026/10/widok-dron-na-patio-r…”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | Pojawił się komunikat: „Seria: realizacja Stodoły S+ Premium Etap 1: Nowoczesna Stodoła S+ Premium – realizacja projektu (ten wpis) Etap 2: Realizacja nowoczesnej Stodoły S+ Premium Etap 3: \[…\]”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „FOLIA, TAŚMA ROZPRĘŻNA CZY FARTUCH EPDM? CZYM USZCZELNIĆ OKNO NA STYKU ZE ŚCIANĄ”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-28 | Pojawił się komunikat: „SZYBY HARTOWANE – POZNAJ ICH WŁAŚCIWOŚCI I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-28 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „#6 zasad”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Budowa domu jednorodzinnego lub jego modernizacja, to także projektowanie przestrzeni, która ma służyć mieszkańcom. Powinna być funkcjonalna, powinna też gwarantować bezpieczeństw…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | „15 370 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Niektóre drzwi zewnętrzne szybko przypominają o swoich niedoskonałościach – przepuszczają chłód, a przy silnym wietrze wydają niepokojące dźwięki. Są również takie drzwi, które ni…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-01 | „Tak niską cenę gwarantujemy do 30 listopada 2026” → „Tak niską cenę gwarantujemy do 10 grudnia 2026”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| horyzont.com · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł”. W sprawdzonym serwisie znaleziono również: „zamów bezpłatnie” | Do sprawdzenia |
+| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Cena promocyjna:”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Co nas wyróżnia?”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl | – u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Rabat 10% | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | SPRAWDŹ PROMOCJĘ | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocyjne dodatki | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | – u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | SPRAWDŹ DODATKI | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocja — Kosztorys z przedmiarem za 149 zł | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\] | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocja — Dodatkowy egzemplarz za 1 zł | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Znamy te projekty od środka! Wyodrębniamy nowy dział pracowni, w którym przygotujemy indywidualnie projekt wnętrza. Nasze projekty powstają z wykorzystaniem modelowania komputerowego, dzięki czemu wspólne opracowanie koncepcji wykończenia wnętrz możemy prowadzić z Państwem niezależnie od lokalizacji domu. Przygotowujemy wizualizacje i dokumentację, na podstawie której lokalni wykonawcy zrealizują… | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Przy planowaniu budowy domu, projekty gotowe są bardzo wygodnym rozwiązaniem. Przede wszystkim dzięki wizualizacjom przygotowanym przez pracownię, inwestorzy mogą zapoznać się z koncepcjami architektonicznymi. Niemal natychmiastowa dostępność do szkicu jest jedną z zalet, która czyni gotowy projekt domu atrakcyjniejszym od nieruchomości, pozostających jedynie w sferze planów. Ponadto wybór projek… | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Projekty domów mieszkalnych przygotowane przez pracownię wymagają adaptacji. W jej ramach można dokonywać określonych zmian bez zgody pracowni: dostosowanie fundamentów i konstrukcji do warunków geotechnicznych; zmiany schodów – dotyczy ich szerokości, kształtu; zmiana programu funkcjonalnego budynku – likwidacja lub przeniesienie ścianek działowych oraz otworów drzwiowych; zmiana technologii str… | Obecna w zapisie · 30.11.2026 09:19<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Bezpłatna konsultacja – co oferujemy | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Jak zamówić projekt i dodatki? | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Zakup dodatków do projektów | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Promocja — Pakiet 4 dodatków w cenie 69 zł | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Promocja — Tablica i dziennik budowy za 69 zł | Obecna w zapisie · 30.11.2026 09:19 · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - KOSZTORYS I PRZEDMIAR ROBÓT | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - DODATKOWY EGZ. PROJ. ARCH-BUD. | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - TABLICA I DZIENNIK BUDOWY | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET ENERGOOSZCZĘDNY | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - ARCHITEKTURA OGRODOWA | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - SZAMBO SZCZELNE | Obecna w zapisie · 30.11.2026 09:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - SZAMBO SZCZELNE | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - KOSZTORYS I PRZEDMIAR ROBÓT 149 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - DODATKOWY EGZ. PROJ. ARCH-BUD. 1 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ 69 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - TABLICA I DZIENNIK BUDOWY 69 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET ENERGOOSZCZĘDNY 399 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - ARCHITEKTURA OGRODOWA 499 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA 499 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - SZAMBO SZCZELNE 349 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW 399 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA 349 zł + DODAJ | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% × | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | I ZYSKAJ RABAT | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| ecodomy.pl | PROMOCJE i NOWOŚCI | Obecna w zapisie · 01.12.2026 11:26<br>[Źródło](https://ecodomy.pl/) |
+| ecodomy.pl | POBIERZ PRZYKŁADOWY KOSZTORYS | Obecna w zapisie · 01.12.2026 11:27<br>[Źródło](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53) |
+| ekoarchitekci.pl | Kosztorys | Obecna w zapisie · 01.12.2026 11:27<br>[Źródło](https://ekoarchitekci.pl/properties/eko-typowy-85/) |
+| faberarchitektura.com | Użyj w koszyku kuponu UY99DWVR i uzyskaj rabat | Obecna w zapisie · 01.12.2026 11:27 · 01.12.2026 11:27<br>[Źródło](https://faberarchitektura.com/) · [Źródło](https://faberarchitektura.com/produkt/kp-100/) |
+| fortecaklimatyczna.pl | Nie zachęcamy gratisami, stałymi pseudo-promocjami, dodatkami. Przekazujemy UNIKATOWE ROZWIĄZANIA DOPRACOWANE W KAŻDYM SZCZEGÓLE wybranych technologii, systemów i konkretnych urządzeń oraz producentów z licznymi certyfikowanymi ekipami wykonawczymi. Nasze projekty to nie tylko koncepcja oraz standard branżowy do celów uzyskania pozwolenia na budowę, ale gotowe rozwiązanie budowy domu samowystarcz… | Obecna w zapisie · 22.11.2026 16:47<br>[Źródło](https://www.fortecaklimatyczna.pl/duo-line.html) |
+| galeriadomow.pl | Pobierz BEZPŁATNY E-KATALOG | Obecna w zapisie · 18.11.2026 05:51 · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/) · [Źródło](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html) |
+| galeriadomow.pl | Projekty domów w promocji | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/) |
+| galeriadomow.pl | Zamów bezpłatny katalog · https://www.galeriadomow.pl/img/banner/4.png | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/) |

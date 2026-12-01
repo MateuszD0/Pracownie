@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektstodola.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-11-21 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-21 | „Tak niską cenę gwarantujemy do 20 listopada 2026” → „Tak niską cenę gwarantujemy do 30 listopada 2026”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-21 | „Tax (w tym 23%)” → „w tym VAT (23%)”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „zrealizowanych już 150+”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „autorską kolekcję projektów”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6 zasad projektowania”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „sześciu zasadach”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6-krotnie mniej energii”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Realizacje #domyHexaGreen”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy niskoenergetyczne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy samowystarczalne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy pasywne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Co nas wyróżnia?”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-21 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Dom parterowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Dom parterowy na planie kwadratu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | „cena: 5 990 PLN dostępność: 5 dni” → „cena: 5 690 PLN 5 990 PLN dostępność: 5 dni”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Mały dom z garażem w bryle”. | Potwierdzono ponownym odczytem |
-| domoweklimaty.pl · 2026-11-21 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-21 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domideaprojekt.pl · 2026-11-21 | „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5650,00 zł” → „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5150,00 zł”. | Zaobserwowana zmiana |
-| domideaprojekt.pl · 2026-11-21 | „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 4051,00 zł” → „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „SPRAWDŹ PROMOCJĘ” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje jak na przykład wymiary działk…” → „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje, jak na przykład wymiary dział…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 22,7 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl Skontaktuj się z nami telefonicznie lub…” → „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl. Skontaktuj się z nami telefonicznie lu…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Połączyliśmy siły z renomowaną pracownią projektowania wnętrz Senstetik. Konsultacja w cenie projektu!”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Dom parterowy z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwo i Ochrona Zdrowia).” → „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwa i ochrony Zdrowia).”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „PROJEKTY MAŁYCH DOMÓW 86”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Min. szer.działki23,3 m” → „min. szerokość działki: 23,0 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Projekty piętrowych domów kierujemy przede wszystkich do tych, którzy potrzebują dużej przestrzeni, ale ogran…” → „Projekty piętrowych domów kierowane są przede wszystkim do tych, którzy potrzebują dużej przestrzeni, ale ogr…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW DO 100M2 20” → „Projekty (20) PROJEKTY DOMÓW DO 100M2”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Katalog domów typowych – filtry, według których możesz wyszukać swój wymarzony dom to m.in.” → „Katalog domów typowych – filtry, według których można wyszukać wymarzony dom, to m.in.:”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Propozycje gotowych projektów domów to szeroka kolekcja koncepcji, która powstała przy współpracy doświadczon…” → „Propozycje gotowych projektów domów to szeroka kolekcja koncepcji, która powstała przy współpracy doświadczon…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (20) NAJPOPULARNIEJSZE PROJEKTY DOMÓW 2026”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „możliwość przyjrzeniu się wizualizacji projektu – rysunek domu oraz zagospodarowanie przestrzeni wokół nieruc…” → „możliwość przyjrzenia się wizualizacji projektu – rysunek domu oraz zagospodarowanie przestrzeni wokół nieruc…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Jest to rozwiązanie dla najbardziej wymagających inwestorów, dla których liczy się duża przestrzeń, luksus i…” → „Jest to rozwiązanie dla najbardziej wymagających inwestorów, dla których liczy się duża przestrzeń, luksus i…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę naszej p…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Jak autorzy projektów E-DOMY.PL zapraszamy Klientów indywidualnych do skorzystania z PROMOCJI:”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | „Wychodząc naprzeciw potrzebom, oferujemy również projekty z propozycją aranżacji wnętrz. Wybierając taką opcj…” → „Dostępne są również projekty z propozycją aranżacji wnętrz. Wybierając taką opcję, można liczyć na:”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „UZBROJENIE DZIAŁKI BUDOWLANEJ KROK PO KROKU – FORMALNOŚCI, KOSZTY I MEDIA”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (4) PROJEKTY NA ZGŁOSZENIE DO 70M2”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „– u nas kupujesz bez pośredników – odpowiedz na proste pytanie i zapłać mniej”. | Potwierdzono ponownym odczytem |

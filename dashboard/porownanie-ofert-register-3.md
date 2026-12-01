@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-11-30
+2026-12-01
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 30.11.2026 09:30<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 01.12.2026 11:28<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 30.11.2026 09:30<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 01.12.2026 11:28<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy Klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 30.11.2026 09:30<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Black Week · Strona warunków<br>Rabat · 50%<br>Zakres · na projekt garażu<br>„Uczestnik, który otrzyma w Pudełku Prezentowym nagrodę w postaci rabatu 50% na projekt garażu Modern House, otrzymuje dodatkowy rabat naliczany od standardowej ceny katalogowej garażu, obowiązującej przed rozpoczęciem akcji Black Week. Rabat 50% nie jest naliczany od ceny garażu pomniejszonej wcześniej o podstawowy rabat Black Week.” · 01.12.2026 11:44<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-akcji-promocyjnej-black-week/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 30.11.2026 09:20<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 50%<br>Zakres · na garaż<br>„Rabat 50% na garaż Modern House – od ceny standardowej projektu” · 01.12.2026 11:44<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-akcji-promocyjnej-black-week/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 30.11.2026 09:20<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 01.12.2026 11:45<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **eg-domy.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 30.11.2026 09:20<br>[Strona główna](https://eg-domy.pl/#swiper-wrapper-d1a886a1008403e0e)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 01.12.2026 11:45<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **eg-domy.pl · współpracująca** · BLACK WEEK · Karta projektu<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 30.11.2026 09:20<br>[Karta projektu](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/#swiper-wrapper-b10487be84f54173f)
+- **pro-arte.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · -500PLN<br>„BLACK WEEK - mniej za domy. -500PLN!” · 01.12.2026 11:29<br>[Strona główna](https://www.pro-arte.pl/#main-banner1)
 
-- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 30.11.2026 23:54<br>[Strona warunków](https://housecollection.pl/#content)
+- **pro-arte.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 01.12.2026 11:29<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
 
-- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 20 do 30 listopada 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 30.11.2026 09:33<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
+- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 01.12.2026 11:47<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 30.11.2026 09:21<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 01.12.2026 11:47<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1008/trypolis-7)

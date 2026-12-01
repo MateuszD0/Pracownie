@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „– u nas kupujesz bez pośredników – odpowiedz na proste pytanie i zapłać mniej”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Oczywiście realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem s…” → „Realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem stron świata…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Podsumowując, aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:” → „Aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę pracowni. Taką zgodę wystawia się bezpłatnie na życzenie inwestora, pod warunkiem że opi…” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocyjne dodatki” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „1. ZAKUP PROJEKTU Z DODATKOWYM RABATEM 10% - "KUPTANIEJ" Aby skorzytać z oferty należy wpisać kod rabatowy "KUPTANIEJ" podczas zamawiania p…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (17) PROJEKTY DOMÓW Z PŁASKIM DACHEM”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Zapraszamy do szczegółowego zapoznania się z naszymi projektami gotowych domów. Plany budynków dostępne są w katalogu online, który umożliw…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | „Min. szer.działki23,6 m” → „min. szerokość działki: 23,6 m”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „PROJEKTY DO 70M2 ZABUDOWY 4”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „projektu terenu i jego zagospodarowania,” → „projektu terenu i jego zagospodarowania”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „– u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | „E-domy.pl to odpowiedź na wzorce z dalekiej przeszłości, które mieszają się ze współczesną architekturą, przy…” → „E-domy.pl to odpowiedź na wzorce z dalekiej przeszłości, które mieszają się ze współczesną architekturą, przy…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 17,1 m”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Koncepcje, które przedstawiamy to także plany uwzględniające parametry energetyczne. Rozwój nowych technologi…” → „Koncepcje przedstawiane przez e-domy.pl to także plany uwzględniające parametry energetyczne. Rozwój nowych t…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Nasze projekty energooszczędnych domów to przede wszystkim zastosowanie rozwiązań, które mają zapewnić inwest…” → „Projekty energooszczędnych domów to przede wszystkim zastosowanie rozwiązań, które mają zapewnić inwestorom p…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „południowo-zachodnia lokalizacja tarasu zapewni mieszkańcom słońce w tej części domu przez cały dzień.” → „południowo-zachodnia lokalizacja tarasu zapewni słońce w tej części domu przez cały dzień.”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (33) PROJEKTY DOMÓW BEZ GARAŻU”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW PARTEROWYCH 107” → „Projekty (106) PROJEKTY DOMÓW PARTEROWYCH”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 20,0 m”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „SPRAWDŹ DODATKI” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW Z PODDASZEM 94” → „Projekty (91) PROJEKTY DOMÓW Z PODDASZEM”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „JAKIE ZBIORNIKI NA GAZ PŁYNNY WYBRAĆ DO OGRZEWANIA DOMU”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „KIEDY KOCIOŁ NA PELLET Z ZEWNĘTRZNYM PALNIKIEM SPRAWDZI SIĘ LEPIEJ NIŻ TRADYCYJNY PIEC?”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „GDZIE ZAMAWIAĆ KAMIEŃ NATURALNY DO DUŻYCH REALIZACJI? ZALETY BEZPOŚREDNIEJ WSPÓŁPRACY Z HURTOWNIĄ PŁYT GRANITOWYCH”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „JAK WYBRAĆ ROLETY ZEWNĘTRZNE NATYNKOWE DO SWOJEGO DOMU”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE EKOLOGICZNE OGRZEWANIE DOMU JEST NAJTAŃSZE”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE SĄ ZALETY PŁYTY GAZOWEJ BEZPŁOMIENIOWEJ W KUCHNI”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | „18 listopada 2026” → „26 listopada 2026”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-11-27 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| dobredomy.pl · 2026-11-27 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-11-27 | Nowa promocja w komunikacji: „Promocja do –1000 zł na wybrane projekty” | Sprawdzono w serwisie |
+| 3ddom.pl · 2026-11-27 | Zmiana komunikatu oferty: „Promocja od 21.11.2026 koniec za” → „Promocja od 23.11.2026 koniec za” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-26 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
+| studioatrium.pl · 2026-11-26 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-26 | Zmiana komunikatu oferty: „RABAT 250” → „RABAT 750” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-26 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 25-11-2026”. W sprawdzonym serwisie znaleziono również: „RABAT 750” | Do sprawdzenia |
+| studioatrium.pl · 2026-11-26 | Nie odnotowano wcześniejszego komunikatu: „RABAT 450”. W sprawdzonym serwisie znaleziono również: „RABAT 750” | Do sprawdzenia |
+| projektyka.pl · 2026-11-26 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-26 | Nowy kod rabatowy: „Kod rabatowy: BLACK8” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-26 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-11-26 | Nowa promocja w komunikacji: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem AI Brumar. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
+| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |

@@ -4,90 +4,71 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-29 → 2026-11-30**
+**2026-11-30 → 2026-12-01**
 
 **Ten sam projekt:** [Projekt Dwie Stodoły](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
-**30 zmian w zapisanym zakresie.**
+**24 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
-
-Strony porównania: **1** · [2](projektstodolapl-2.md)
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://projektstodola.pl/)
 
-**Odczyty:** 29.11.2026 09:42 → 30.11.2026 09:22 (czas polski).
+**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Fprojektstodola.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektstodola.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Fprojektstodola.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektstodola.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Baner | <strong>Promocja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
-| Promocje i rabaty · Opis i argumenty oferty | Nie odnotowano w tym odczycie | <strong>Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Dodatki i pakiety · Nagłówek | Nie odnotowano w tym odczycie | <strong>Dodatki do projektu</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading2) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Jakie zmiany mogę wprowadzić do projektu?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading3) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Czy dom stodoła pasuje do miejskiej zabudowy?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading9) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Czy dom typu stodoła jest energooszczędny?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading7) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Obserwuj nas na Instagramie</strong> | [Otwórz stronę](https://projektstodola.pl/#sbi_load) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Jakie są zalety budowy domu typu stodoła?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading6) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Czym charakteryzuje się dom typu nowoczesna stodoła?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading5) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>FAQ- najcześciej zadawane pytania</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Jakie są różnice między klasyczną a nowoczesną stodołą?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading8) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Czy dom typu stodoła nadaje się na małą lub wąską działkę?</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading4) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>MIESZKAMY W TYM DOMU OD 2018 ROKU</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Więcej naszych filmów – realizacje i porady →</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>ZOBACZ REALIZACJE NASZYCH PROJEKTÓW</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>POZOSTAŃMY W KONTAKCIE</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>PODDASZE DO ADAPTACJI</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>NOWOŚĆ</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Patio</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>PARTNERZY:</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Najpopularniejszy 2025</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>zadaszony taras</strong> | [Otwórz stronę](https://projektstodola.pl/) |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Zawartość Projektu Typowego</strong> | [Otwórz stronę](https://projektstodola.pl/#flush-heading1) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Więcej zdjęć</strong> | [Otwórz stronę](https://projektstodola.pl/#sbi_load) |
+| Promocje i rabaty · Opis i argumenty oferty | <strong>Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Dodatki i pakiety · Nagłówek | <strong>Dodatki do projektu</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Jakie są zalety budowy domu typu stodoła?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Czym charakteryzuje się dom typu nowoczesna stodoła?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Jakie są różnice między klasyczną a nowoczesną stodołą?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Jakie zmiany mogę wprowadzić do projektu?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Czy dom typu stodoła jest energooszczędny?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>ZOBACZ REALIZACJE NASZYCH PROJEKTÓW</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Czy dom typu stodoła nadaje się na małą lub wąską działkę?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Czy dom stodoła pasuje do miejskiej zabudowy?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>FAQ- najcześciej zadawane pytania</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Więcej naszych filmów – realizacje i porady →</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>MIESZKAMY W TYM DOMU OD 2018 ROKU</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Obserwuj nas na Instagramie</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>POZOSTAŃMY W KONTAKCIE</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>REKOMENDACJE:</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>OBEJRZYJ HOMETOUR</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>Zawartość Projektu Typowego</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>PARTNERZY:</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>ZOBACZ WSZYSTKIE REALIZACJE</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Więcej zdjęć</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>POZNAJ PARTNERÓW</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/) |
 
-**Wynik sprawdzenia oferty:** Komunikat zniknął. W sprawdzonym serwisie znaleziono również: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”
+**Wynik sprawdzenia oferty:** Komunikat zniknął. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji”
 
 <details><summary>Źródła i zakres weryfikacji</summary>
 
-- [Warunki oferty](https://projektstodola.pl/): Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.
 - [Warunki oferty](https://projektstodola.pl/regulamin-promocji/): § 2 Korzystanie z promocji
 - [Warunki oferty](https://projektstodola.pl/regulamin-promocji/): REGULAMIN PROMOCJI Projekt Stodoła
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/regulamin-promocji/) · 30.11.2026 09:36 · odczyt poprawny
+- [Warunki oferty](https://projektstodola.pl/regulamin-promocji/): Czas trwania Promocji: 23.11.2026 – 27.11.2026
+- [Sprawdzona strona](https://projektstodola.pl/) · 01.12.2026 11:29 · odczyt poprawny
+- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 01.12.2026 11:30 · odczyt poprawny
+- [Sprawdzona strona](https://projektstodola.pl/) · 01.12.2026 11:48 · odczyt poprawny
+- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 01.12.2026 11:48 · odczyt poprawny
+- [Sprawdzona strona](https://projektstodola.pl/regulamin-promocji/) · 01.12.2026 11:48 · odczyt poprawny
 
 To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego obowiązywania konkretnej wcześniejszej promocji.
 
 </details>
 
-**Wynik sprawdzenia oferty:** Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://projektstodola.pl/): Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/regulamin-promocji/) · 30.11.2026 09:36 · odczyt poprawny
-
-Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-4-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-4-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-25-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-25-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 29.11.2026 09:42 | Po · 30.11.2026 09:22 |
+| Przed · 30.11.2026 09:22 | Po · 01.12.2026 11:29 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-4-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-4-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-25-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-25-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -100,9 +81,9 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 Przykłady z zapisów:
 
-- brak → ZACHĘCAMY DO LEKTURY:
-- brak → TO TAKŻE BLOG O PROJEKTOWANIU I REALIZACJI DOMU W TYPIE STODOŁY
-- brak → Zbudowaliśmy go za 420 tys. zł do stanu deweloperskiego. Dziś płacimy 0 zł za prąd, a wszystkie media kosztują nas ok. 218 zł miesięcznie.…
+- TO TAKŻE BLOG O PROJEKTOWANIU I REALIZACJI DOMU W TYPIE STODOŁY → brak
+- Zbudowaliśmy go za 420 tys. zł do stanu deweloperskiego. Dziś płacimy 0 zł za prąd, a wszystkie media kosztują nas ok. 218 zł miesięcznie.… → brak
+- „Klucz do domu No.1 czyli 7 elementów, na które warto zwrócić uwagę projektując dom lub wybierając projekt typowy„ → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -112,59 +93,26 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 [Otwórz stronę źródłową](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
-**Odczyty:** 29.11.2026 09:42 → 30.11.2026 09:22 (czas polski).
+**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:30 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Fprojektstodola.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektstodola.pl%2Fprodukt%2Fprojekt-dwie-stodoly%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Fprojektstodola.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektstodola.pl%2Fprodukt%2Fprojekt-dwie-stodoly%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Opis i argumenty oferty | <strong>PROMOCJA</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
+| Komunikacja sprzedażowa · Nagłówek · Wersja projektu: wersja lustrzane odbicie | Nie odnotowano w tym odczycie | <strong>RZUT WERSJA LUSTRZANE ODBICIE:</strong> | [Otwórz stronę](https://projektstodola.pl/produkt/projekt-dwie-stodoly/#product-20787) |
+| Komunikacja sprzedażowa · Nagłówek · Wersja projektu: wersja lustrzane odbicie | <strong>RZUT WERSJA PODSTAWOWA:</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
 
-**Wynik sprawdzenia oferty:** Komunikat zniknął. W sprawdzonym serwisie znaleziono również: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://projektstodola.pl/): Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.
-- [Warunki oferty](https://projektstodola.pl/regulamin-promocji/): § 2 Korzystanie z promocji
-- [Warunki oferty](https://projektstodola.pl/regulamin-promocji/): REGULAMIN PROMOCJI Projekt Stodoła
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:22 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) · 30.11.2026 09:36 · odczyt poprawny
-- [Sprawdzona strona](https://projektstodola.pl/regulamin-promocji/) · 30.11.2026 09:36 · odczyt poprawny
-
-To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego obowiązywania konkretnej wcześniejszej promocji.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-5-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 29.11.2026 09:42 | Po · 30.11.2026 09:22 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-5-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-<details><summary>Obserwacje pomocnicze (4) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (1) — nie są ustaloną zmianą oferty</summary>
 
 - Animowany lub niestabilny tekst; nie potwierdzono zmiany komunikatu.
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
 
 Przykłady z zapisów:
 
-- RZUT WERSJA LUSTRZANE ODBICIE: → brak
-- Najniższa cena z ostatnich 30 dni: 8100 zł → brak
-- Najniższa cena z ostatnich 30 dni: 8100 zł → brak
+- brak → Odbierz e-book GRATIS!
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-porownanie.html)
-
-Strony porównania: **1** · [2](projektstodolapl-2.md)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
 

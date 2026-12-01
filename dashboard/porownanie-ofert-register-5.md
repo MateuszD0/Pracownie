@@ -4,24 +4,18 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-11-30
+2026-12-01
 
-- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 30.11.2026 09:36<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 01.12.2026 11:31<br>[Strona główna](https://www.studioatrium.pl/#footer)
 
-- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 30.11.2026 09:36<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1008/trypolis-7)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 01.12.2026 11:31<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
 
-- **projektyka.pl · współpracująca** · BLACK8 · Strona główna<br>„Kod rabatowy: BLACK8” · 30.11.2026 09:22<br>[Strona główna](https://projektyka.pl/#home)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 01.12.2026 11:50<br>[Strona warunków](https://www.studioatrium.pl/dodatki/#footer)
 
-- **sej-pro.pl · współpracująca** · BLACK500 · Strona główna<br>Rabat · do 1100 zł<br>Zakres · Wszystkie projekty domów<br>„Wszystkie projekty domów taniej nawet o 1100 zł z kodem BLACK500 🔥” · 30.11.2026 09:23<br>[Strona główna](https://www.sej-pro.pl/#page)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 01.12.2026 11:50<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-black-week/#footer)
 
-- **sej-pro.pl · współpracująca** · BLACK500 · Karta projektu<br>Rabat · 500 zł<br>Zakres · ten projekt<br>„Kup ten projekt jeszcze taniej o 500 zł z kodem „BLACK500” 🔥” · 30.11.2026 09:23<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **teaprojekt.pl · niewspółpracująca** · Black Week · Strona główna<br>Zakres · na projekty domów<br>Termin · 30.11.2026<br>„Black Week-500 pln !!! na projekty domów w promocji do 30.11.2026 \| TeA Projekt \| gotowe projekty domów” · 01.12.2026 11:31<br>[Strona główna](https://teaprojekt.pl/#top-bar-content)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 30.11.2026 09:23<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **teaprojekt.pl · niewspółpracująca** · Black Week · Karta projektu<br>Zakres · na projekty domów<br>Termin · 30.11.2026<br>„Black Week-500 pln !!! na projekty domów w promocji do 30.11.2026 \| TeA Projekt \| gotowe projekty domów” · 01.12.2026 11:31<br>[Karta projektu](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/#top-bar-content)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 30.11.2026 09:23<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
-
-- **studiokrajobrazy.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · -10%<br>Zakres · na wybrane projekty<br>Termin · do końca listopada<br>„BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych wariantów naszych autorskich projektów, wśród których, mamy nadzieję, znajdzie się ten Wasz wymarzony. Od prawie dwudziestu lat projektujemy domy parterowe oraz projekty domów z poddaszem jak również oferujemy projekty domów energooszczędnych z pompą ciepła i ciągle próbujemy zbliżyć sie do ideału, który być może nie do końca istnieje, gdyż nawet najpopularniejsze, sprawdzone schematy funkcjonalne domów nie muszą odpowiadać wszystkim inwestorom. Na szczęście gotowe projekty domów można na etapie adaptacji jeszcze w różnym zakresie korygować i zmieniać, aby bardziej dokładnie dopasować pod indywidualne wymagania. Dzięki temu jest duża szansa, że zaczynając od zakupu gotowej dokumentacji, po zaadaptowaniu stanie sie ona idealnie spełniającym nasze oczekiwania projektem nowego domu.” · 30.11.2026 09:23<br>[Strona główna](https://studiokrajobrazy.pl/#column-right)
-
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 30.11.2026 09:19<br>[Strona główna](https://www.domoweklimaty.pl/)
-
-- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 30.11.2026 09:33<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-500/#page-main)
+- **teaprojekt.pl · niewspółpracująca** · Black Week · Strona warunków<br>Zakres · na projekty domów<br>Termin · 30.11.2026<br>„Black Week-500 pln !!! na projekty domów w promocji do 30.11.2026 \| TeA Projekt \| gotowe projekty domów” · 01.12.2026 11:50<br>[Strona warunków](https://teaprojekt.pl/gotowe-projekty-domow/kosztorys-inwestorski-opracowanie-dodatkowe/#top-bar-content)

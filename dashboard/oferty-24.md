@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl | W cenie otrzymasz | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Pakiet extra dodatków o wartości 4100 zł za 1 zł | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Dodatki oznaczone PDF wysyłamy e-mailem na adres podany w zamówieniu. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Pakiet extra dodatków 1 zł | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Kosztorys inwestorski 600 zł | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Kosztorys inwestorski | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Extra dodatki i rabaty Pakiet dodatków o wartości 4100 zł za 1 zł i rabaty do marketów budowlanych. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | 15% rabatu na 1 dzień zakupów 10% rabatu przez 12 mies. 10% zwrotu na kartę OBI | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | rabatu na 1 dzień zakupów | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | rabatu przez 12 mies. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Galeria Rzuty Koszty budowy Parametry W cenie Opis projektu Pytania Forum | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | W cenie | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Zamów bezpłatną analizę +48 577 667 541 | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://skahus.pl/) |
-| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://skahus.pl/) |
-| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://skahus.pl/) |
-| slonecznedomy.pl | FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | możesz skorzystać z wielu atrakcyjnych promocji. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Dodatki, które ułatwią budowę Twojego domu. | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Kosztorys projektu | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Zobacz przykładowy kosztorys który możesz kupić wraz z projektem | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | umów się na spotkanie z doradcą za naszym pośrednictwem lub skorzystaj z infolinii Expander i poinformuj doradcę, że posiadasz projekt domu Pracowni Słoneczne Domy i chcesz skorzystać z promocji „ZWROT KOSZTÓW PROJEKTU PO UZYSKANIU KREDYTU ZA POŚREDNICTWEM EXPANDER ADVISORS SP. Z O.O.”, | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | projekty domów z kosztorysem | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Rabat za zdjęcia · https://www.slonecznedomy.pl/files/banners/1505206843\_8.jpg | Obecna w zapisie · 30.11.2026 09:23<br>[Źródło](https://www.slonecznedomy.pl/) |
+| studioatrium.pl | Szacunkowy kosztorys na II kwartał 2026 roku, podane ceny są cenami netto. Zobacz więcej » | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studiokrajobrazy.pl | bezpłatna dostawa projektu | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | bezpłatna zgoda na zmiany | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | aktualny kosztorys na zamówienie | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | zielony pakiet – GRATIS! | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| teaprojekt.pl | projekty domów w promocji | Obecna w zapisie · 01.12.2026 11:31 · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Nowoczesne domy parterowe i piętrowe, stodoły i domy tanie w budowie – kupujesz bezpośrednio u autora. Do każdego projektu bezpłatna zgoda na zmiany i pomoc w adaptacji. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zgoda na zmiany gratis | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 01.12.2026 11:31 · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Oświadczenie z szerokim zakresem zmian dla architekta adaptującego – w cenie projektu. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Black Week-500 pln !!! na projekty domów w promocji do 30.11.2026 \| TeA Projekt \| gotowe projekty domów | Termin minął · 01.12.2026 11:31 · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | 3 egzemplarze typowego wielobranżowego projektu technicznego (architektura, konstrukcja, instalacje wewnętrzne). To najważniejsza część przeznaczona dla Twojego kierownika budowy i ekip wykonawczych. Zawiera pełne rysunki konstrukcyjne oraz instalacyjne dostosowane do wybranego przez Ciebie pakietu (STANDARD lub EKO). | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Do każdego projektu dołączamy oficjalne, bezpłatne oświadczenie z szerokim zakresem zgody na modyfikacje. Twój lokalny architekt adaptujący może dostosować projekt do warunków gruntowych na działce, zmienić układ ścian działowych, układ okien czy technologię materiałową według Twoich wytycznych. | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Kosztorys inwestorski domu z zestawieniem niezbędnych materiałów | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Szczegóły : Kosztorys inwestorski domu z zestawieniem niezbędnych materiałów dla opcji Standard i EKO | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Jak szybko otrzymam projekt i czy mogę zamówić kosztorys? | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | bezpłatna zgoda na zmiany zmiany w projekcie &gt;&gt; | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| uarchitekta.pl | Będziemy informować o nowych projektach, promocjach i aktualnościach | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://www.uarchitekta.pl/) |
+| uarchitekta.pl | PROJEKT DOMU Z KOSZTORYSEM – CO ZAWIERA I JAK KONTROLOWAĆ BUDŻET? | Obecna w zapisie · 01.12.2026 11:31<br>[Źródło](https://www.uarchitekta.pl/) |

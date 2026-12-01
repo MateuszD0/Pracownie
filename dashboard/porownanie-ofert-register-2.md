@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-11-30
+2026-12-01
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 500ZŁ<br>„PROMOCJA - RABAT 500ZŁ” · 30.11.2026 09:19<br>[Karta projektu](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html#sec-wiz-projektu)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 01.12.2026 11:39<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 30.11.2026 09:19<br>[Karta projektu](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 01.12.2026 11:39<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 30.11.2026 09:27<br>[Strona warunków](https://www.domdlaciebie.com.pl/projekty-domow-w-promocji,407.html)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 01.12.2026 11:39<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 30.11.2026 09:27<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy Klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 01.12.2026 11:39<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 30.11.2026 09:27<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 01.12.2026 11:26<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 30.11.2026 09:27<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 01.12.2026 11:26<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **domywstylu.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 30.11.2026 09:29<br>[Strona warunków](https://www.domywstylu.pl/promocje/promocja-na-projekty-domow-500/#page-main)
+- **eg-domy.pl · współpracująca** · BLACK WEEK · Strona główna<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 01.12.2026 11:26<br>[Strona główna](https://eg-domy.pl/#swiper-wrapper-8e6c6c85191059c7d)
 
-- **e-domy.pl · współpracująca** · BLACKFRIDAY · Strona główna<br>„– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY” · 30.11.2026 09:19<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
+- **eg-domy.pl · współpracująca** · BLACK WEEK · Karta projektu<br>Rabat · - 400 PLN<br>Termin · 30.11.2026<br>„BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026” · 01.12.2026 11:26<br>[Karta projektu](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/#swiper-wrapper-88d8a15858c0cb101)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 30.11.2026 09:19<br>[Strona główna](https://www.e-domy.pl/#splide01-slide02)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 01.12.2026 11:27<br>[Strona warunków](https://housecollection.pl/#content)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 30.11.2026 09:30<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 20 do 30 listopada 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 01.12.2026 11:44<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)

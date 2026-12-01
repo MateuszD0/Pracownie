@@ -6,59 +6,59 @@
 
 [domoweklimaty.pl — wszystkie odczyty](domoweklimatypl.md)
 
-## Zdarzenie c55ef66c08db37f2
+## Zdarzenie d0f5743758c9bdb1
 
-**Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona.**
+**Pojawił się komunikat: „Porozmawiaj z architektem! Napisz lub zadzwoń. ›”.**
 
-**Do sprawdzenia** · —
+**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | Promocja: -500 zł na projekty domów! <strong>10d</strong>:<strong>14h</strong>:34m:<strong>58s</strong> | Promocja: -500 zł na projekty domów! <strong>9d</strong>:<strong>12h</strong>:34m:<strong>19s</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Porozmawiaj z architektem! Napisz lub zadzwoń. ›</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
 
-[Karta projektu](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
+[Strona główna](https://www.domoweklimaty.pl/) · [Karta projektu](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 20.11.2026 09:24 | Po · 21.11.2026 11:24 |
+| Przed · 30.11.2026 09:19 | Po · 01.12.2026 11:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-21/2026-11-21-2026-11-21t110054.494136-0000-e1b13f0a-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-21/2026-11-21-2026-11-21t110054.494136-0000-e1b13f0a-dowod-5-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-10-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Fc55ef66c08db37f2%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Fc55ef66c08db37f2%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Fc55ef66c08db37f2%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Fd0f5743758c9bdb1%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EPorozmawiaj+z+architektem%21+Napisz+lub+zadzwo%C5%84.+%E2%80%BA%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Fd0f5743758c9bdb1%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EPorozmawiaj+z+architektem%21+Napisz+lub+zadzwo%C5%84.+%E2%80%BA%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Fd0f5743758c9bdb1%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EPorozmawiaj+z+architektem%21+Napisz+lub+zadzwo%C5%84.+%E2%80%BA%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 
-## Zdarzenie fdef16e6d6e26610
+## Zdarzenie f8fa92afe7c57cd1
 
-**Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona.**
+**Nie odnotowano wcześniejszego komunikatu: „Promocja: -500 zł na projekty domów! \[licznik\]”. W sprawdzonym serwisie znaleziono również: „ATRAKCYJNE RABATY”**
 
-**Do sprawdzenia** · —
+**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | Promocja: -500 zł na projekty domów! <strong>10d</strong>:<strong>14h</strong>:<strong>35m</strong>:<strong>13s</strong> | Promocja: -500 zł na projekty domów! <strong>9d</strong>:<strong>12h</strong>:<strong>34m</strong>:<strong>34s</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/) |
+| Promocje i rabaty · Przycisk / wezwanie do działania | <strong>Promocja: -500 zł na projekty domów! \[licznik\]</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.domoweklimaty.pl/) |
 
-[Strona główna](https://www.domoweklimaty.pl/)
+[Strona główna](https://www.domoweklimaty.pl/) · [Karta projektu](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 20.11.2026 09:23 | Po · 21.11.2026 11:24 |
+| Przed · 30.11.2026 09:19 | Po · 01.12.2026 11:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-21/2026-11-21-2026-11-21t110054.494136-0000-e1b13f0a-dowod-4-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-21/2026-11-21-2026-11-21t110054.494136-0000-e1b13f0a-dowod-4-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-10-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Ffdef16e6d6e26610%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Ffdef16e6d6e26610%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-11-21%2Ffdef16e6d6e26610%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nowy+komunikat+nie+powt%C3%B3rzy%C5%82+si%C4%99+w+drugim+odczycie%3B+zmiana+oferty+niepotwierdzona.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Ff8fa92afe7c57cd1%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja%3A+-500+z%C5%82+na+projekty+dom%C3%B3w%21+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EATRAKCYJNE+RABATY%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Ff8fa92afe7c57cd1%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja%3A+-500+z%C5%82+na+projekty+dom%C3%B3w%21+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EATRAKCYJNE+RABATY%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2Ff8fa92afe7c57cd1%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja%3A+-500+z%C5%82+na+projekty+dom%C3%B3w%21+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EATRAKCYJNE+RABATY%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

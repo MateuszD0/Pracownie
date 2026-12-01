@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-29 → 2026-11-30**
+**2026-11-30 → 2026-12-01**
 
 **Ten sam projekt:** [WYSZUKANY D64 wariant II](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
-**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
+**3 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,21 +16,86 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://eg-domy.pl/)
 
-**Odczyty:** 29.11.2026 09:39 → 30.11.2026 09:20 (czas polski).
+**Odczyty:** 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Feg-domy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Feg-domy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2F%0A%0AOpis%3A)
 
-**Bez ustalonej zmiany · obserwacje w szczegółach**
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Promocje i rabaty · Baner | <strong>Promocja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-po.jpg)
+**Wynik sprawdzenia oferty:** Prawdopodobnie zakończono promocję w tym miejscu: „Promocja”
+
+<details><summary>Źródła i zakres weryfikacji</summary>
+
+- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:26 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:26 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:40 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:40 · odczyt poprawny
+
+Nie znaleziono warunków w ponownym odczycie ani w sprawdzonych miejscach serwisu. To ocena prawdopodobna, nie potwierdzenie sprzedawcy.
+
+</details>
+
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 29.11.2026 09:39 | Po · 30.11.2026 09:20 |
+| Przed · 30.11.2026 09:20 | Po · 01.12.2026 11:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+## Karta projektu
+
+[Otwórz stronę źródłową](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
+
+**Odczyty:** 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski).
+
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Feg-domy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2Fprojekty-gotowe%2Fwyszukany-d64-wariant-ii%2F%0A%0AOpis%3A)
+
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Promocje i rabaty · Baner · Karta projektu · Warianty projektu | <strong>Promocja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) |
+| Promocje i rabaty · Opis i argumenty oferty | <strong>PROMOCJA</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) |
+
+**Wynik sprawdzenia oferty:** Prawdopodobnie zakończono promocję w tym miejscu: „PROMOCJA”
+
+<details><summary>Źródła i zakres weryfikacji</summary>
+
+- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:26 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:26 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:40 · odczyt poprawny
+- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:40 · odczyt poprawny
+
+Nie znaleziono warunków w ponownym odczycie ani w sprawdzonych miejscach serwisu. To ocena prawdopodobna, nie potwierdzenie sprzedawcy.
+
+</details>
+
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-po.jpg)
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 30.11.2026 09:30 | Po · 01.12.2026 11:41 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+<details><summary>Obserwacje pomocnicze (1) — nie są ustaloną zmianą oferty</summary>
+
+- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+
+Przykłady z zapisów:
+
+- 5949 zł Pierwotna cena wynosiła: 5949 zł. 5549 zł Aktualna cena wynosi: 5549 zł. → brak
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
@@ -38,21 +103,11 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 **Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Porównanie: 29.11.2026 09:39 → 30.11.2026 09:20 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+Porównanie: 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-[Otwórz stronę](https://eg-domy.pl/)
+[Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-dowod-36-po.jpg)
 
-## Karta projektu
 
-[Otwórz stronę źródłową](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
-
-**Odczyty:** 29.11.2026 09:39 → 30.11.2026 09:20 (czas polski).
-
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-11-30%2Feg-domy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2Fprojekty-gotowe%2Fwyszukany-d64-wariant-ii%2F%0A%0AOpis%3A)
-
-**Bez zmian w zapisanej komunikacji**
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-30/2026-11-30-2026-11-30t225352.048218-0000-0d52738e-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
 

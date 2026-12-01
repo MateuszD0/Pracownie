@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-19 → 2026-11-20**
+**2026-11-30 → 2026-12-01**
 
 **Ten sam projekt:** [Projekt domu PLANUJDOM 072](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**85 zmian w zapisanym zakresie.**
+**81 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -18,45 +18,46 @@ Strony porównania: [1](planujdompl.md) · **2** · [3](planujdompl-3.md) · [4]
 
 [Otwórz stronę źródłową](https://planujdom.pl/)
 
-**Odczyty:** 19.11.2026 11:55 → 20.11.2026 09:26 (czas polski).
+**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Współpraca B2B | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Adaptacja i zmiany w projekcie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>40 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#splide03) |
-| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#splide01) |
-| Zmiany wyglądu · Układ · 0 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#view) |
-| Zmiany wyglądu · Układ · Projekty domów z poddaszem użytkowym – kompromis między parterem a piętrem | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#splide04) |
-| Zmiany wyglądu · Układ · Wyszukaj projekt | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#hero-filters-apply) |
-| Zmiany wyglądu · Układ · Popularne kategorie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów parterowych – wygoda na jednym poziomie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Współpraca B2B | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów piętrowych – maksimum przestrzeni na mniejszej działce | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Open Projekty garaży | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9072) |
-| Zmiany wyglądu · Układ · Projekty domów nowoczesne – dla miłośników współczesnej architektury | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Rozmiar: nagłówek strony | 1280 × <strong>146</strong> px; położenie: 0 px od lewej, 0 px od góry | 1280 × <strong>187</strong> px; położenie: 0 px od lewej, 0 px od góry | [Otwórz stronę](https://planujdom.pl/#view) |
-| Zmiany wyglądu · Układ · Projekty domów z garażem – wygoda i bezpieczeństwo na co dzień | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Następna recenzję | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Dodaj do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#swiper-wrapper-952f1e296cfd20d8) |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#splide01) |
-| Zmiany wyglądu · Układ · Open Projekty domów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9071) |
-| Zmiany wyglądu · Układ · Gotowe projekty domów prosto od architekta | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Dodaj do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#swiper-wrapper-952f1e296cfd20d8) |
-| Zmiany wyglądu · Układ · Dodaj do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#swiper-wrapper-952f1e296cfd20d8) |
-| Zmiany wyglądu · Układ · Dlaczego warto wybrać nasze projekty domów? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide02) |
+| Zmiany wyglądu · Układ · Współpraca B2B | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Adaptacja i zmiany w projekcie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>40 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Projekty domów parterowych – wygoda na jednym poziomie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Dowiedz się więcej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide01) |
+| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide03) |
+| Zmiany wyglądu · Układ · Popularne kategorie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide04) |
+| Zmiany wyglądu · Układ · Dodaj do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#swiper-wrapper-2430e93a9835a712) |
+| Zmiany wyglądu · Rozmiar: nagłówek strony | 1280 × <strong>187</strong> px; położenie: 0 px od lewej, 0 px od góry | 1280 × <strong>146</strong> px; położenie: 0 px od lewej, 0 px od góry | [Otwórz stronę](https://planujdom.pl/#view) |
+| Zmiany wyglądu · Układ · Open Projekty domów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9071) |
+| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide02) |
+| Zmiany wyglądu · Układ · Dlaczego warto wybrać nasze projekty domów? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Projekty domów z garażem – wygoda i bezpieczeństwo na co dzień | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Szukaj | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#view) |
+| Zmiany wyglądu · Układ · Open Projekty garaży | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9072) |
+| Zmiany wyglądu · Układ · 0 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#view) |
+| Zmiany wyglądu · Układ · Projekty domów nowoczesne – dla miłośników współczesnej architektury | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Gotowe projekty domów prosto od architekta | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Zmiany wyglądu · Układ · Projekty domów piętrowych – maksimum przestrzeni na mniejszej działce | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**Odczyty:** 19.11.2026 11:55 → 20.11.2026 09:26 (czas polski).
+**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
 
-Pozostałe strony tego porównania zawierają 37 różnic tej strony; użyj numerów stron powyżej.
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Układ · Szukaj | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#view) |
+| Zmiany wyglądu · Układ · Elewacja frontowa | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#elewacja-frontowa) |
+| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#thumb-pg_4691) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-11-20/2026-11-20-2026-11-20t175806.865838-0000-a2e9d212-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
 
 Strony porównania: [1](planujdompl.md) · **2** · [3](planujdompl-3.md) · [4](planujdompl-4.md)
 

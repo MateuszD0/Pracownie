@@ -4,6 +4,10 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
+- **domideaprojekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>4 593,50 zł netto + VAT → 4 186,99 zł netto + VAT<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
+
+- **domywstylu.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>6 149,00 zł → 5 649,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
+
 - **e-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>5 990,00 zł → 5 690,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
 - **eg-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>5 949,00 zł → 5 549,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)

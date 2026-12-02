@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektstodola.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 795 opinii \| stan na: 23.11.2026” → „\| 795 opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 1,2 tys. opinii \| stan na: 23.11.2026” → „\| 1,2 tys. opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | Pojawił się komunikat: „SPRAWDŹ PROMOCJĘ”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-01 | „normalny (400)” → „300”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-01 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-01 | Pojawił się komunikat: „Porozmawiaj z architektem! Napisz lub zadzwoń. ›”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja: -500 zł na projekty domów! \[licznik\]”. W sprawdzonym serwisie znaleziono również: „ATRAKCYJNE RABATY” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Rabat do 500 zł na projekty domów!”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Sprawdź projekty objęte promocją”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Pojawił się komunikat: „Agawa B-ZBL - nowy projekt domu!”. | Potwierdzono ponownym odczytem |

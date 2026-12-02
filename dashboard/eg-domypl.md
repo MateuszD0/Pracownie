@@ -4,48 +4,74 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-30 → 2026-12-01**
+**2026-12-01 → 2026-12-02**
 
 **Ten sam projekt:** [WYSZUKANY D64 wariant II](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
-**3 zmian w zapisanym zakresie.**
+**38 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
+
+Strony porównania: **1** · [2](eg-domypl-2.md)
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://eg-domy.pl/)
 
-**Odczyty:** 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski).
+**Odczyty:** 01.12.2026 11:26 → 02.12.2026 12:26 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Feg-domy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-02%2Feg-domy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Baner | <strong>Promocja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · baner | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-4361) |
+| Zmiany wyglądu · Układ · SZCZEGOLNY D78 WIZUALIZACJA FRONT | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-6910) |
+| Zmiany wyglądu · Układ · Kategorie projektów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · Ekipa EG-domy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-9343) |
+| Zmiany wyglądu · Układ · baner | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-6910) |
+| Zmiany wyglądu · Układ · baner | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-6657) |
+| Zmiany wyglądu · Układ · D77 wI front | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · DOMY Z PODDASZEM UŻYTKOWYM | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · Poszukujesz prostego i funkcjonalnego projektu domu? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · Określony D63 front | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-4361) |
+| Zmiany wyglądu · Układ · DOMY Z PODDASZEM DO ADAPTACJI | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · baner | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-3757) |
+| Zmiany wyglądu · Układ · D64 WII ELEWACJA FRONTOWA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · WYSZUKANY D64 wariant II | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · DOMY PARTEROWE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · Pracownia Projektowa EG-domy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Rozmiar: nagłówek strony | 1280 × <strong>169</strong> px; położenie: 0 px od lewej, 0 px od góry | 1280 × <strong>83</strong> px; położenie: 0 px od lewej, 0 px od góry | [Otwórz stronę](https://eg-domy.pl/#header) |
+| Zmiany wyglądu · Układ · D67 elewacja ogrodowa | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/#banner-3757) |
+| Zmiany wyglądu · Układ · EKSPONOWANY D69 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · DOMY PIĘTROWE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · INTENSYWNY D74 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · ODKRYTY D77 wariant I | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
+| Zmiany wyglądu · Układ · WIĘCEJ | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://eg-domy.pl/) |
 
-**Wynik sprawdzenia oferty:** Prawdopodobnie zakończono promocję w tym miejscu: „Promocja”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:26 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:26 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:40 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:40 · odczyt poprawny
-
-Nie znaleziono warunków w ponownym odczycie ani w sprawdzonych miejscach serwisu. To ocena prawdopodobna, nie potwierdzenie sprzedawcy.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-25-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-25-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 30.11.2026 09:20 | Po · 01.12.2026 11:26 |
+| Przed · 01.12.2026 11:26 | Po · 02.12.2026 12:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-15-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-25-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-25-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+<details><summary>Obserwacje pomocnicze (2) — nie są ustaloną zmianą oferty</summary>
+
+- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
+- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
+
+Przykłady z zapisów:
+
+- https://eg-domy.pl/wp-content/uploads/xstore/xstore-placeholder-600x450.png → brak
+- 1280 × 5370 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 5294 px; położenie: 0 px od lewej, 0 px od góry
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
@@ -53,35 +79,21 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 [Otwórz stronę źródłową](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
-**Odczyty:** 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski).
+**Odczyty:** 01.12.2026 11:26 → 02.12.2026 12:26 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-01%2Feg-domy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2Fprojekty-gotowe%2Fwyszukany-d64-wariant-ii%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-02%2Feg-domy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Feg-domy.pl%2Fprojekty-gotowe%2Fwyszukany-d64-wariant-ii%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Baner · Karta projektu · Warianty projektu | <strong>Promocja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) |
-| Promocje i rabaty · Opis i argumenty oferty | <strong>PROMOCJA</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) |
+| Komunikacja sprzedażowa · Baner | <strong>BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) |
 
-**Wynik sprawdzenia oferty:** Prawdopodobnie zakończono promocję w tym miejscu: „PROMOCJA”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:26 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:26 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/) · 01.12.2026 11:40 · odczyt poprawny
-- [Sprawdzona strona](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/) · 01.12.2026 11:40 · odczyt poprawny
-
-Nie znaleziono warunków w ponownym odczycie ani w sprawdzonych miejscach serwisu. To ocena prawdopodobna, nie potwierdzenie sprzedawcy.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-26-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 30.11.2026 09:30 | Po · 01.12.2026 11:41 |
+| Przed · 01.12.2026 11:26 | Po · 02.12.2026 12:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-16-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-26-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-dowod-26-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -89,25 +101,17 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 <details><summary>Obserwacje pomocnicze (1) — nie są ustaloną zmianą oferty</summary>
 
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
 
 Przykłady z zapisów:
 
-- 5949 zł Pierwotna cena wynosiła: 5949 zł. 5549 zł Aktualna cena wynosi: 5549 zł. → brak
+- 1280 × 2239 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 2163 px; położenie: 0 px od lewej, 0 px od góry
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-### Grafika i wygląd — różnica do obejrzenia
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-02/2026-12-02-2026-12-02t112408.311198-0000-85847c1f-porownanie.html)
 
-**Różnica zrzutów: górna część strony — przyczyna nieustalona**
-
-Porównanie: 30.11.2026 09:20 → 01.12.2026 11:26 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
-
-[Otwórz stronę](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
-
-
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
+Strony porównania: **1** · [2](eg-domypl-2.md)
 

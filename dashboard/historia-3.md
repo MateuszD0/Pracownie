@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
+| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty w promocji »”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
+| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
+| dominanta.pl · 2026-12-02 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł” → „Nowość domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5150,00 zł” → „Nowość domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 1 w6 127.65 m2 4 3 0 6150,00 zł 5150,00 zł” → „Nowość Tylko u Autora domidea 1 w6 127.65 m2 4 3 0 6150,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 103 243.09 m2 7 3 2 12177,00 zł 11177,00 zł” → „Nowość Tylko u Autora domidea 103 243.09 m2 7 3 2 12177,00 zł” | Sprawdzono w serwisie |
+| domdlaciebie.com.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Agawa B-ZBL - nowy projekt domu!”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-02 | Pojawił się komunikat: „Abora - parterówka na lata”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Funkcjonalny bliźniak z płaskim dachem.”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| dobredomy.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –1000 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| dobredomy.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| archstodola.pl · 2026-12-02 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Gotowe projekty, instrukcje budowy i praktyczne materiały dla osób, które chcą budować samodzielnie.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Zbuduj sam dom. Pokażemy Ci, jak.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Tanie w budowie projekty i instrukcje, dzięki którym zachowasz kontrolę nad każdym etapem budowy i wydatkami.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zbuduj własny dom – projekty i instrukcje krok po kroku”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARDEROBĘ? PRAKTYCZNY PRZEWODNIK”. | Potwierdzono ponownym odczytem |
 | uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY, PIĘTROWY CZY Z PODDASZEM – KTÓRY WYBRAĆ?”. | Potwierdzono ponownym odczytem |
 | uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM W STYLU KLASYCZNYM – ZALETY I CHARAKTERYSTYCZNE CECHY”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „POMYSŁ NA PODJAZD PRZED DOMEM – ZAPLANUJ PRZESTRZEŃ!”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „TECHNOLOGIE BUDOWY DOMÓW SZKIELETOWYCH – PORÓWNANIE ROZWIĄZAŃ”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARAŻ? WYMIARY, UKŁAD I WENTYLACJA”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SĄ MINIMALNE WYMIARY I POWIERZCHNIA MINIMALNEJ WIELKOŚCI DZIAŁKI BUDOWLANEJ NA WSI?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY NA WĄSKĄ DZIAŁKĘ – JAKIE PROPORCJE I UKŁAD WYBRAĆ?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | Pojawił się komunikat: „JAK WYBRAĆ NOWOCZESNY PROJEKT DOMU?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM 80M2 - PRAKTYCZNE ROZWIĄZANIA DLA MAŁYCH PRZESTRZENI MIESZKALNYCH”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK WYGLĄDAJĄ DOMY W STYLU ŚRÓDZIEMNOMORSKIM?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SCHODY NA PODDASZE WYBRAĆ?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „CO MOZNA ZMIENIC W PROJEKCIE DOMU – ZAKRES I KOSZTY”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MATY GRZEWCZE – PLUSY I MINUSY, DZIAŁANIE I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| studiokrajobrazy.pl · 2026-12-01 | „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…” → „Nasza oferta obejmuje już ponad pięćset różnych wariantów autorskich projektów, wśród których, mamy nadzieję,…”. | Potwierdzono ponownym odczytem |
-| studiokrajobrazy.pl · 2026-12-01 | „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „Nasze najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
-| sej-pro.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.11.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-01 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4575,12 5199,- Najniższa cena z 30 dni przed obniżką: 5199”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4091,12 4649,- Najniższa cena z 30 dni przed obniżką: 4649”. | Potwierdzono ponownym odczytem |
-| projekty.nordarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „% PROMOCJA”. | Do sprawdzenia |

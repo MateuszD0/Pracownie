@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
-| studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | Zarejestruj się i korzystaj z dogodnych narzędzi wszędzie gdzie jesteś. Będziemy także zawiadamiać Cię o rabatach i promocjach. Dodatkowo otrzymujesz od nas 100 zł na zakup projektu domu. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | RABAT 750 | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | bezpłatną zgodę na zmiany | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | darmowe dodatki o wartości 1000zł | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu. | Obecna w zapisie · 02.12.2026 12:30 · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
-| studioatrium.pl | Dodatki do projektów | Obecna w zapisie · 02.12.2026 12:30 · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
-| studioatrium.pl | POWIADOM O DODATKOWEJ PROMOCJI | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
-| studioatrium.pl | instalacje: + ~20-25% wartości kosztorysu | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
-| studioatrium.pl | Szacunkowy kosztorys na II kwartał 2026 roku, podane ceny są cenami netto. Zobacz więcej » | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
-| studiokrajobrazy.pl | bezpłatna dostawa projektu | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/) |
-| studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/) |
-| studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
-| studiokrajobrazy.pl | bezpłatna zgoda na zmiany | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
-| studiokrajobrazy.pl | aktualny kosztorys na zamówienie | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
-| studiokrajobrazy.pl | zielony pakiet – GRATIS! | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
-| teaprojekt.pl | Nowoczesne domy parterowe i piętrowe, stodoły i domy tanie w budowie – kupujesz bezpośrednio u autora. Do każdego projektu bezpłatna zgoda na zmiany i pomoc w adaptacji. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Zgoda na zmiany gratis | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 02.12.2026 12:30 · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
-| teaprojekt.pl | Oświadczenie z szerokim zakresem zmian dla architekta adaptującego – w cenie projektu. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 02.12.2026 12:30<br>[Źródło](https://teaprojekt.pl/) |
+| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://sprytnaoaza.pl/) |
+| sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
+| studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | Zarejestruj się i korzystaj z dogodnych narzędzi wszędzie gdzie jesteś. Będziemy także zawiadamiać Cię o rabatach i promocjach. Dodatkowo otrzymujesz od nas 100 zł na zakup projektu domu. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | RABAT 750 | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | bezpłatną zgodę na zmiany | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | darmowe dodatki o wartości 1000zł | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu. | Obecna w zapisie · 03.12.2026 10:07 · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Dodatki do projektów | Obecna w zapisie · 03.12.2026 10:07 · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | POWIADOM O DODATKOWEJ PROMOCJI | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | instalacje: + ~20-25% wartości kosztorysu | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Szacunkowy kosztorys na II kwartał 2026 roku, podane ceny są cenami netto. Zobacz więcej » | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studiokrajobrazy.pl | bezpłatna dostawa projektu | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | bezpłatna zgoda na zmiany | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | aktualny kosztorys na zamówienie | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | zielony pakiet – GRATIS! | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| teaprojekt.pl | Nowoczesne domy parterowe i piętrowe, stodoły i domy tanie w budowie – kupujesz bezpośrednio u autora. Do każdego projektu bezpłatna zgoda na zmiany i pomoc w adaptacji. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zgoda na zmiany gratis | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 03.12.2026 10:07 · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Oświadczenie z szerokim zakresem zmian dla architekta adaptującego – w cenie projektu. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 03.12.2026 10:07<br>[Źródło](https://teaprojekt.pl/) |

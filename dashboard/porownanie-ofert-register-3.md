@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-02
+2026-12-03
 
-- **pracowniaprojektowa.info · współpracująca** · BLACK WEEK · Strona główna<br>Zakres · NA PROJEKT DOMU / NA PROJEKT GARAŻU<br>Termin · 30.11.2026<br>„20.11.2026-30.11.2026 BLACK WEEK - 500 PLN RABATU NA PROJEKT DOMU, 200 PLN RABATU NA PROJEKT GARAŻU” · 02.12.2026 12:29<br>[Strona główna](https://www.pracowniaprojektowa.info/#contId%3A1496932650886%2CmodId%3A106%2CmodInst%3A32333)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 03.12.2026 10:07<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **pro-arte.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 02.12.2026 12:29<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 03.12.2026 10:07<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 02.12.2026 12:44<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 03.12.2026 10:03<br>[Strona główna](https://www.domoweklimaty.pl/)
 
-- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 500 ZŁ<br>„RABAT 500 ZŁ” · 02.12.2026 12:44<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1008/trypolis-7)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100 zł<br>Zakres · na dodatkowe<br>„BEZPŁATNY PAKIET PREZENTÓW I KORZYŚCI O RÓWNOWARTOŚCI NAWET 2000 zł \* Do każdego projektu: - projekt zbiornika szczelnego w standardzie (wartość 150 zł) - wykaz materiałów i przedmiar robót budowlanych ( wartość 250 zł) - w prezencie dziennik budowy ( wartość 20 zł), tablica budowy (wartość 50 zł) oraz praktyczna torebka. Na życzenie bezpłatnie: – projekt obudowy studni wierconej ( wartość 150 zł) – projekt prefabrykowanej więźby dachowej do wybranych projektów (wartość 150 zł) Atrakcyjne rabaty i specjalne ceny na dodatkowe projekty, między innymi: – projekt garażu - rabat 100 zł – projekt wentylacji mechanicznej - rabat 100 zł” · 03.12.2026 10:12<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 02.12.2026 12:30<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 03.12.2026 10:12<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 02.12.2026 12:30<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 03.12.2026 10:12<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 02.12.2026 12:25<br>[Strona główna](https://www.domoweklimaty.pl/)
+- **projektstodola.pl · niewspółpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami lub rabatami<br>„Promocja nie łączy się z innymi promocjami lub rabatami.” · 03.12.2026 10:21<br>[Strona warunków](https://projektstodola.pl/regulamin-promocji/)
 
-- **skahus.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 30%<br>„Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%.” · 02.12.2026 12:30<br>[Strona główna](https://skahus.pl/#post-317570196)
+- **skahus.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 30%<br>„Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%.” · 03.12.2026 10:07<br>[Strona główna](https://skahus.pl/#post-317570196)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 02.12.2026 12:30<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 03.12.2026 10:07<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 02.12.2026 12:30<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 03.12.2026 10:07<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)

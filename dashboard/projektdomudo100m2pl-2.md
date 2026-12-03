@@ -4,59 +4,59 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-30 → 2026-12-01**
+**2026-12-02 → 2026-12-03**
 
 **Ten sam projekt:** [Projekt domu parterowego 100 m² – dach czterospadowy](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/)
 
-**185 zmian w zapisanym zakresie.**
+**50 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
-Strony porównania: [1](projektdomudo100m2pl.md) · **2** · [3](projektdomudo100m2pl-3.md) · [4](projektdomudo100m2pl-4.md) · [5](projektdomudo100m2pl-5.md) · [6](projektdomudo100m2pl-6.md) · [7](projektdomudo100m2pl-7.md) · [8](projektdomudo100m2pl-8.md)
+Strony porównania: [1](projektdomudo100m2pl.md) · **2**
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://www.projektdomudo100m2.pl/)
 
-**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
+**Odczyty:** 02.12.2026 12:29 → 03.12.2026 10:06 (czas polski).
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Możesz zobaczyć prawdziwe realizacje | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-why-rns) |
-| Zmiany wyglądu · Układ · RNS109 W1 — 109 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · RNS108G — 108 m² + garaż | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · RNS109 — dom 109 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-popular-projects) |
-| Zmiany wyglądu · Układ · Projekt domu parterowego 100 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-home-seo) |
-| Zmiany wyglądu · Układ · Projekt domu RNS100 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#pdc-image) |
-| Zmiany wyglądu · Układ · Wszystko znajdziesz w jednym miejscu | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-why-rns) |
-| Zmiany wyglądu · Układ · RNS109 W1 — 109 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · Budowa domu 100 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-realizacje) |
-| Zmiany wyglądu · Układ · Budowa domu 100 m² - wykonanie fundamentów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-realizacje) |
-| Zmiany wyglądu · Układ · nagłówek strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#pelny-katalog-projektow) |
-| Zmiany wyglądu · Układ · Projekt domu RNS108C 108 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · Zobacz projekt RNS100 → | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#pdc-project-link) |
-| Zmiany wyglądu · Układ · Projekt domu z garażem | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-home-seo) |
-| Zmiany wyglądu · Układ · Projekt domu parterowego RNS86 86 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-popular-projects) |
-| Zmiany wyglądu · Układ · Zobacz opinie Google → | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-trust-community) |
-| Zmiany wyglądu · Układ · RNS97C — 97 m² + garaż | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-do-100) |
-| Zmiany wyglądu · Układ · Projekt domu parterowego RNS86 86 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-do-100) |
-| Zmiany wyglądu · Układ · RNS100 — 100 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-do-100) |
-| Zmiany wyglądu · Układ · Projekt domu RNS108CG 108 m² z garażem | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · RNS108 — dom 108 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-popular-projects) |
-| Zmiany wyglądu · Układ · Projekt RNS109 W1 z dachem czterospadowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-108-109) |
-| Zmiany wyglądu · Układ · RNS97 — 97 m² + garaż | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#brumar-popular-projects) |
-| Zmiany wyglądu · Układ · Projekt domu RNS94C 94 m² | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>94 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-do-100) |
-| Zmiany wyglądu · Układ · Projekt domu RNS76C 76 m² z dachem czterospadowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>95 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/#projekty-do-100) |
+**Bez zmian w zapisanej komunikacji**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/)
 
-**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:30 (czas polski).
+**Odczyty:** 02.12.2026 12:29 → 03.12.2026 10:06 (czas polski).
 
-Pozostałe strony tego porównania zawierają 76 różnic tej strony; użyj numerów stron powyżej.
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Układ · RNS86C – projekt domu około 86 m² z dachem czterospadowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related) |
+| Zmiany wyglądu · Układ · 06. Ściany działowe Materiały ścian wewnętrznych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · 01. Ławy fundamentowe Beton, stal, szalunki i uziemienie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · RNS108C – dach czterospadowy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related) |
+| Zmiany wyglądu · Układ · Dach czterospadowy 30° czy 35°? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · Wymiary projektu domu RNS100C | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · Konstrukcja | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#post-8666) |
+| Zmiany wyglądu · Układ · 12. Sufit podwieszany Płyty g-k i konstrukcja sufitu | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · RNS100C – wersja podstawowa i lustrzane odbicie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · RNS100G – projekt 100 m² z garażem | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related) |
+| Zmiany wyglądu · Układ · 02. Ściany fundamentowe Bloczki, zaprawa i izolacja fundamentów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · Projekt domu 100 m² z dachem kopertowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · Materiały i etapy budowy domu RNS100C | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · Porównaj RNS100C z innymi projektami | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related-title) |
+| Zmiany wyglądu · Układ · Kosztorys budowy projektu RNS100C | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#rns100c-kosztorys-box) |
+| Zmiany wyglądu · Układ · Budynek i powierzchnie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#post-8666) |
+| Zmiany wyglądu · Układ · 08. Komin System kominowy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · RNS94C – projekt domu około 94 m² z dachem czterospadowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related) |
+| Zmiany wyglądu · Układ · RNS76C – mały dom parterowy z dachem czterospadowym | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-related) |
+| Zmiany wyglądu · Układ · 09. Dach Więźba, pokrycie i odwodnienie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · RNS100C czy RNS100 – dach kopertowy czy dwuspadowy? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · Zobacz projekt domu RNS100C z dachem czterospadowym w animacji 3D | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-animation-title) |
+| Zmiany wyglądu · Układ · 04. Podkład betonowy Beton pod posadzkę | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
+| Zmiany wyglądu · Układ · Jakie ogrzewanie można wybrać w projekcie RNS100C? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
+| Zmiany wyglądu · Układ · 05. Ściany nośne Materiały konstrukcyjne ścian zewnętrznych i wewnętrznych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-porownanie.html)
 
-Strony porównania: [1](projektdomudo100m2pl.md) · **2** · [3](projektdomudo100m2pl-3.md) · [4](projektdomudo100m2pl-4.md) · [5](projektdomudo100m2pl-5.md) · [6](projektdomudo100m2pl-6.md) · [7](projektdomudo100m2pl-7.md) · [8](projektdomudo100m2pl-8.md)
+Strony porównania: [1](projektdomudo100m2pl.md) · **2**
 

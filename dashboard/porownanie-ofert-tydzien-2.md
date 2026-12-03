@@ -4,8 +4,6 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
-- **domideaprojekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>4 593,50 zł netto + VAT → 4 186,99 zł netto + VAT<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
-
 - **domywstylu.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>6 149,00 zł → 5 649,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
 
 - **e-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>5 990,00 zł → 5 690,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
@@ -32,4 +30,8 @@
 
 - **planujdom.pl · współpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-20 · Współpracujące z nami<br>brak → BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;<br>[Źródło](https://planujdom.pl/#view)
 
+- **projektyka.pl · współpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-26 · Współpracujące z nami<br>brak → Kod rabatowy: BLACK8<br>[Źródło](https://projektyka.pl/#home)
+
 - **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-11-20 · Niewspółpracujące z nami<br>6 149,00 zł → 5 649,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
+
+- **studioatrium.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-11-26 · Niewspółpracujące z nami<br>4 149,00 zł → 4 399,00 zł<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html)

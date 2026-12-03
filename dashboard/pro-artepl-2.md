@@ -36,7 +36,7 @@ Pozostałe strony tego porównania zawierają 2 różnic tej strony; użyj numer
 | Zmiany wyglądu · Układ · Realizacja projektu domu TRYPOLIS 3 - wnętrza | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>56 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | Zmiany wyglądu · Układ · Przekrój szkielet drewniany - ściana | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>56 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-porownanie.html)
 
 Strony porównania: [1](pro-artepl.md) · **2**
 

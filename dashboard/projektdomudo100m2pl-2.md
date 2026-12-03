@@ -56,7 +56,7 @@ Strony porównania: [1](projektdomudo100m2pl.md) · **2**
 | Zmiany wyglądu · Układ · Jakie ogrzewanie można wybrać w projekcie RNS100C? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>280 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100c-seo) |
 | Zmiany wyglądu · Układ · 05. Ściany nośne Materiały konstrukcyjne ścian zewnętrznych i wewnętrznych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>279 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/#brm-rns100-materials) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-porownanie.html)
 
 Strony porównania: [1](projektdomudo100m2pl.md) · **2**
 

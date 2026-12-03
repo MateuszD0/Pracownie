@@ -14,7 +14,7 @@
 
 - **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 03.12.2026 10:04<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 03.12.2026 10:04<br>[Strona warunków](https://housecollection.pl/#content)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 03.12.2026 10:35<br>[Strona warunków](https://housecollection.pl/#content)
 
 - **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 03.12.2026 10:05<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 

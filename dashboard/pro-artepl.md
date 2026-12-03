@@ -27,13 +27,13 @@ Strony porównania: **1** · [2](pro-artepl-2.md)
 | Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Parterówka z płaskim dachem, zobacz więcej</strong> | [Otwórz stronę](https://www.pro-arte.pl/#main-banner1) |
 | Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>LENS 2 C projekt domu mieszkalnego</strong> | [Otwórz stronę](https://www.pro-arte.pl/#main-banner1) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-11-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-11-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-11-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-11-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 02.12.2026 12:29 | Po · 03.12.2026 10:06 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-11-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-11-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -103,13 +103,13 @@ To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego ob
 
 </details>
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-2-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-2-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 02.12.2026 12:29 | Po · 03.12.2026 10:06 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-dowod-2-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-dowod-2-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -131,7 +131,7 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t090142.929063-0000-52da5100-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t093539.021103-0000-f235466d-porownanie.html)
 
 Strony porównania: **1** · [2](pro-artepl-2.md)
 

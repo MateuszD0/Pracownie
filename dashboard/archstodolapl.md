@@ -34,13 +34,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Nagłówek · Murowana Szkieletowa drewniana: Szkieletowa drewniana / Murowana Szkieletowa drewniana: Murowana | Nie odnotowano w tym odczycie | <strong>STODOŁA CHALET Z BALA</strong> | [Otwórz stronę](https://archstodola.pl/stodola-chalet-p-14.html#SrodekKolumna) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-26-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-27-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 03.12.2026 10:12 | Po · 04.12.2026 09:13 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-26-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-26-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-27-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -63,5 +63,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-porownanie.html)
 

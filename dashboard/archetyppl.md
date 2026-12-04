@@ -33,13 +33,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Zmiany wyglądu · Położenie i rozmiar: Projekt domu Endo 3 drewniany (18 px w górę) | 300 × <strong>188</strong> px; położenie: 650 px od lewej, <strong>1651</strong> px od góry | 300 × <strong>225</strong> px; położenie: 650 px od lewej, <strong>1633</strong> px od góry | [Otwórz stronę](https://archetyp.pl/#ajax-load-more) |
 | Zmiany wyglądu · Położenie i rozmiar: Projekt domu Igo 2 (18 px w górę) | 300 × <strong>188</strong> px; położenie: 10 px od lewej, <strong>880</strong> px od góry | 300 × <strong>225</strong> px; położenie: 10 px od lewej, <strong>862</strong> px od góry | [Otwórz stronę](https://archetyp.pl/#ajax-load-more) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-31-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-31-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-32-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 03.12.2026 10:02 | Po · 04.12.2026 09:03 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-31-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-31-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-32-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-32-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -70,5 +70,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-porownanie.html)
 

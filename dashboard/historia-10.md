@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domdlaciebie.com.pl · 2026-12-01 | Pojawił się komunikat: „Agawa B-ZBL - nowy projekt domu!”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-01 | Pojawił się komunikat: „Funkcjonalny bliźniak z płaskim dachem.”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| dom-projekt.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 300 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 20.11.2026 roku do dnia 30.11.2026 roku.” | Do sprawdzenia |
 | dom-projekt.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
 | archstodola.pl · 2026-12-01 | „Cena poprzednia: 4 800,00 zł” → „Cena: 4 800,00 zł”. | Potwierdzono ponownym odczytem |
 | archiportal.pl · 2026-12-01 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł3 999 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
@@ -28,8 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-11-30 | Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.” | Sprawdzono w serwisie |
 | projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |

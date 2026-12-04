@@ -4,7 +4,7 @@
 
 **2026-12-03 → 2026-12-04** · strona główna i ta sama karta projektu.
 
-**Porównano obie strony: 93/112 pracowni.** · [Braki porównania (19)](#braki-porównania)
+**Porównano obie strony: 94/112 pracowni.** · [Braki porównania (18)](#braki-porównania)
 
 ## Najważniejsze zmiany dnia
 
@@ -25,17 +25,17 @@ Obniżki **8** · podwyżki **0** · porównane ceny **69/112 projektów**.
 
 <!-- delivery:2026-12-04 -->Planowany start skanu: 09:00 · Pierwsza publikacja: 09:32 · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
 
-Dzisiejsze odczyty: 199/224 stron (w tym częściowe: 12). Bez odczytu: 25. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
+Dzisiejsze odczyty: 201/224 stron (w tym częściowe: 12). Bez odczytu: 23. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
 
 Dla 4 stron dostępny jest tekst, ale ocena grafiki jest ograniczona przez brak czcionek.
 
-Odczyty: 04.12.2026 09:03 – 04.12.2026 09:37, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
+Odczyty: 04.12.2026 09:03 – 04.12.2026 19:20, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
 
 </details>
 
 <details><summary>Oceny trafności alertów</summary>
 
-Oceny alertów z ostatnich 180 dni: brak ocen trafny/nietrafny; oceniono 0/2082 zapisanych alertów; nie wiem: 0; zgłoszenia pominiętych zmian: 0.
+Oceny alertów z ostatnich 180 dni: brak ocen trafny/nietrafny; oceniono 0/2087 zapisanych alertów; nie wiem: 0; zgłoszenia pominiętych zmian: 0.
 
 Wynik dotyczy tylko ocenionych alertów; nie mierzy pominiętych zmian. Oceny zapisuje się w publicznych zgłoszeniach GitHub; pojawią się w kolejnym raporcie.
 
@@ -58,7 +58,7 @@ Porównywalne ceny dzień do dnia: **69/112 projektów**. Dzisiejsze jednoznaczn
 
 [Wszystkie odczytane ceny, kody i warunki rabatów](dashboard/ceny-i-rabaty.md)
 
-Zapisane komunikaty z kodem lub konkretnym rabatem: **54**. Dostępne w tabeli pod linkiem powyżej; sama obecność nie potwierdza nowej promocji.
+Zapisane komunikaty z kodem lub konkretnym rabatem: **58**. Dostępne w tabeli pod linkiem powyżej; sama obecność nie potwierdza nowej promocji.
 
 <details><summary>Komunikaty obecne dziś w ofertach</summary>
 
@@ -98,12 +98,15 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | **e-domy.pl**<br>Strona główna<br>Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Promocja — Kosztorys z przedmiarem za 149 zł<br><sub>04.12.2026 09:04</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-862e38f894780d7f)<br>[Otwórz stronę](https://www.e-domy.pl/#splide03-slide02)<br>[Sprawdzone warunki](https://www.e-domy.pl/) |
 | **horyzont.com**<br>Karta projektu<br>Promocje i rabaty | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Dodatki z rabatem 50%<br><sub>04.12.2026 09:05</sub> | **Priorytet: Wysoki**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-horyzontcom.md#zdarzenie-1df59f9fb3d7fc6e)<br>[Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#:~:text=Dodatki%20z%20rabatem%2050%25) |
 
-<details><summary>Pozostałe ważne zmiany (23)</summary>
+<details><summary>Pozostałe ważne zmiany (28)</summary>
 
 | Pracownia / miejsce | Było | Jest | Ważność / weryfikacja | Dowód |
 | --- | --- | --- | --- | --- |
 | **horyzont.com**<br>Karta projektu<br>Zmiana komunikatu oferty: „Dodatki do projektu” → „Dodatki z rabatem 50%” | Dodatki do projektu<br><sub>03.12.2026 10:04</sub> | Dodatki z rabatem 50%<br><sub>04.12.2026 09:05</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-horyzontcom.md#zdarzenie-47bce3c4fa06a8b3)<br>[Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#uk-tab-4)<br>[Sprawdzone warunki](https://horyzont.com/projekty-domow/erni-2) |
 | **lipinscy.pl**<br>Strona główna<br>Nowa promocja w komunikacji: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:05</sub> | PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.<br><sub>04.12.2026 09:05</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-lipinscypl.md#zdarzenie-845df3a4d1d01f01)<br>[Otwórz stronę](https://lipinscy.pl/)<br>[Sprawdzone warunki](https://lipinscy.pl/) |
+| **opusdom.pl**<br>Strona główna<br>Promocje i rabaty | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:05</sub> | Następne promocje<br><sub>04.12.2026 19:20</sub> | **Priorytet: Wysoki**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-opusdompl.md#zdarzenie-350faa64d9d7ff61)<br>[Otwórz stronę](https://opusdom.pl/) |
+| **opusdom.pl**<br>Strona główna<br>Nowa promocja w komunikacji: „AKTUALNE PROMOCJE” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:05</sub> | AKTUALNE PROMOCJE<br><sub>04.12.2026 19:20</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-opusdompl.md#zdarzenie-3839138a36b5f0e8)<br>[Otwórz stronę](https://opusdom.pl/#opusdom-promo-title)<br>[Sprawdzone warunki](https://opusdom.pl/) |
+| **opusdom.pl**<br>Strona główna<br>Promocje i rabaty | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:05</sub> | Poprzednie promocje<br><sub>04.12.2026 19:20</sub> | **Priorytet: Wysoki**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-opusdompl.md#zdarzenie-7aeb3abeb8aec722)<br>[Otwórz stronę](https://opusdom.pl/) |
 | **pro-arte.pl**<br>Karta projektu<br>Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:06</sub> | RABAT 300 ZŁ<br><sub>04.12.2026 09:07</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-pro-artepl.md#zdarzenie-378afd63540b2076)<br>[Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)<br>[Sprawdzone warunki](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | **projektyzwizja.pl**<br>Karta projektu<br>Nowa promocja w komunikacji: „Promocja kończy się: 10.12.2026” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:07</sub> | Promocja kończy się: 10.12.2026<br><sub>04.12.2026 09:08</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-projektyzwizjapl.md#zdarzenie-6cd29701e54a30a4)<br>[Otwórz stronę](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)<br>[Sprawdzone warunki](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | **e-domy.pl**<br>Karta projektu<br>Nowy dodatek lub pakiet: „KOSZTORYS BUDOWLANY I PRZEDMIAR ROBÓT” | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | KOSZTORYS BUDOWLANY I PRZEDMIAR ROBÓT<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-d328a9fad2d98f4f)<br>[Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#dodatki)<br>[Sprawdzone warunki](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
@@ -119,9 +122,6 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-072a3661ece68178)<br>[Otwórz stronę](https://www.e-domy.pl/#splide03-slide01) |
 | **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Komfortowy dom parterowy z gabinetem<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-3ced9926f07eca1d)<br>[Otwórz stronę](https://www.e-domy.pl/#splide02-slide06) |
 | **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Prosty dom z dużym garażem<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-45e4c2d3ceeec0b4)<br>[Otwórz stronę](https://www.e-domy.pl/#splide02-slide04) |
-| **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Parterowy dom o zwartej bryle<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-646725ea1e8e4f8a)<br>[Otwórz stronę](https://www.e-domy.pl/#splide02-slide09) |
-| **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Mały dom z dwoma pokojami<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl-2.md#zdarzenie-b552083d25aec7c3)<br>[Otwórz stronę](https://www.e-domy.pl/#splide02-slide03) |
-| **e-domy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>03.12.2026 10:04</sub> | Dom namiotowy z 3 sypialniami<br><sub>04.12.2026 09:04</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-e-domypl-2.md#zdarzenie-d6698c2d98db99f3)<br>[Otwórz stronę](https://www.e-domy.pl/#splide02-slide08) |
 
 Dalsze zdarzenia: [Część 2](dashboard/zmiany-partner-2.md)
 
@@ -168,9 +168,9 @@ Dalsze zdarzenia: [Część 2](dashboard/zmiany-partner-2.md)
 
 ## Braki porównania
 
-**19 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
+**18 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
 
-### Odczyty do ponowienia lub sprawdzenia · 19 stron
+### Odczyty do ponowienia lub sprawdzenia · 17 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
@@ -187,7 +187,7 @@ Dalsze zdarzenia: [Część 2](dashboard/zmiany-partner-2.md)
 | [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [machonarchitekci.pl](dashboard/machonarchitekcipl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: machonarchitekci.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 
-[Dalsze strony 13–19](dashboard/odczyty-repair-2.md)
+[Dalsze strony 13–17](dashboard/odczyty-repair-2.md)
 
 ### Dostęp lub adres wymaga potwierdzenia · 8 stron
 
@@ -245,9 +245,9 @@ Te pracownie nie mają stron WWW; są w wykazie partnerów i nie są skanowane.
 
 </details>
 
-Komunikaty ofert w ostatnim odczycie (642): [1](dashboard/oferty-1.md) · [2](dashboard/oferty-2.md) · [3](dashboard/oferty-3.md) · [4](dashboard/oferty-4.md) · [5](dashboard/oferty-5.md) · [6](dashboard/oferty-6.md) · [7](dashboard/oferty-7.md) · [8](dashboard/oferty-8.md) · [9](dashboard/oferty-9.md) · [10](dashboard/oferty-10.md) · [11](dashboard/oferty-11.md) · [12](dashboard/oferty-12.md) · [13](dashboard/oferty-13.md) · [14](dashboard/oferty-14.md) · [15](dashboard/oferty-15.md) · [16](dashboard/oferty-16.md) · [17](dashboard/oferty-17.md) · [18](dashboard/oferty-18.md) · [19](dashboard/oferty-19.md) · [20](dashboard/oferty-20.md) · [21](dashboard/oferty-21.md) · [22](dashboard/oferty-22.md) · [23](dashboard/oferty-23.md) · [24](dashboard/oferty-24.md) · [25](dashboard/oferty-25.md) · [26](dashboard/oferty-26.md)
+Komunikaty ofert w ostatnim odczycie (647): [1](dashboard/oferty-1.md) · [2](dashboard/oferty-2.md) · [3](dashboard/oferty-3.md) · [4](dashboard/oferty-4.md) · [5](dashboard/oferty-5.md) · [6](dashboard/oferty-6.md) · [7](dashboard/oferty-7.md) · [8](dashboard/oferty-8.md) · [9](dashboard/oferty-9.md) · [10](dashboard/oferty-10.md) · [11](dashboard/oferty-11.md) · [12](dashboard/oferty-12.md) · [13](dashboard/oferty-13.md) · [14](dashboard/oferty-14.md) · [15](dashboard/oferty-15.md) · [16](dashboard/oferty-16.md) · [17](dashboard/oferty-17.md) · [18](dashboard/oferty-18.md) · [19](dashboard/oferty-19.md) · [20](dashboard/oferty-20.md) · [21](dashboard/oferty-21.md) · [22](dashboard/oferty-22.md) · [23](dashboard/oferty-23.md) · [24](dashboard/oferty-24.md) · [25](dashboard/oferty-25.md) · [26](dashboard/oferty-26.md)
 
-Historia zdarzeń (2082): [1](dashboard/historia-1.md) · [2](dashboard/historia-2.md) · [3](dashboard/historia-3.md) · [4](dashboard/historia-4.md) · [5](dashboard/historia-5.md) · [6](dashboard/historia-6.md) · [7](dashboard/historia-7.md) · [8](dashboard/historia-8.md) · [9](dashboard/historia-9.md) · [10](dashboard/historia-10.md) · [11](dashboard/historia-11.md) · [12](dashboard/historia-12.md) · [13](dashboard/historia-13.md) · [14](dashboard/historia-14.md) · [15](dashboard/historia-15.md) · [16](dashboard/historia-16.md) · [17](dashboard/historia-17.md) · [18](dashboard/historia-18.md) · [19](dashboard/historia-19.md) · [20](dashboard/historia-20.md) · [21](dashboard/historia-21.md) · [22](dashboard/historia-22.md) · [23](dashboard/historia-23.md) · [24](dashboard/historia-24.md) · [25](dashboard/historia-25.md) · [26](dashboard/historia-26.md) · [27](dashboard/historia-27.md) · [28](dashboard/historia-28.md) · [29](dashboard/historia-29.md) · [30](dashboard/historia-30.md) · [31](dashboard/historia-31.md) · [32](dashboard/historia-32.md) · [33](dashboard/historia-33.md) · [34](dashboard/historia-34.md) · [35](dashboard/historia-35.md) · [36](dashboard/historia-36.md) · [37](dashboard/historia-37.md) · [38](dashboard/historia-38.md) · [39](dashboard/historia-39.md) · [40](dashboard/historia-40.md) · [41](dashboard/historia-41.md) · [42](dashboard/historia-42.md) · [43](dashboard/historia-43.md) · [44](dashboard/historia-44.md) · [45](dashboard/historia-45.md) · [46](dashboard/historia-46.md) · [47](dashboard/historia-47.md) · [48](dashboard/historia-48.md) · [49](dashboard/historia-49.md) · [50](dashboard/historia-50.md) · [51](dashboard/historia-51.md) · [52](dashboard/historia-52.md) · [53](dashboard/historia-53.md) · [54](dashboard/historia-54.md) · [55](dashboard/historia-55.md) · [56](dashboard/historia-56.md) · [57](dashboard/historia-57.md) · [58](dashboard/historia-58.md) · [59](dashboard/historia-59.md) · [60](dashboard/historia-60.md) · [61](dashboard/historia-61.md) · [62](dashboard/historia-62.md) · [63](dashboard/historia-63.md) · [64](dashboard/historia-64.md) · [65](dashboard/historia-65.md) · [66](dashboard/historia-66.md) · [67](dashboard/historia-67.md) · [68](dashboard/historia-68.md) · [69](dashboard/historia-69.md) · [70](dashboard/historia-70.md) · [71](dashboard/historia-71.md) · [72](dashboard/historia-72.md) · [73](dashboard/historia-73.md) · [74](dashboard/historia-74.md) · [75](dashboard/historia-75.md) · [76](dashboard/historia-76.md) · [77](dashboard/historia-77.md) · [78](dashboard/historia-78.md) · [79](dashboard/historia-79.md) · [80](dashboard/historia-80.md) · [81](dashboard/historia-81.md) · [82](dashboard/historia-82.md) · [83](dashboard/historia-83.md) · [84](dashboard/historia-84.md)
+Historia zdarzeń (2087): [1](dashboard/historia-1.md) · [2](dashboard/historia-2.md) · [3](dashboard/historia-3.md) · [4](dashboard/historia-4.md) · [5](dashboard/historia-5.md) · [6](dashboard/historia-6.md) · [7](dashboard/historia-7.md) · [8](dashboard/historia-8.md) · [9](dashboard/historia-9.md) · [10](dashboard/historia-10.md) · [11](dashboard/historia-11.md) · [12](dashboard/historia-12.md) · [13](dashboard/historia-13.md) · [14](dashboard/historia-14.md) · [15](dashboard/historia-15.md) · [16](dashboard/historia-16.md) · [17](dashboard/historia-17.md) · [18](dashboard/historia-18.md) · [19](dashboard/historia-19.md) · [20](dashboard/historia-20.md) · [21](dashboard/historia-21.md) · [22](dashboard/historia-22.md) · [23](dashboard/historia-23.md) · [24](dashboard/historia-24.md) · [25](dashboard/historia-25.md) · [26](dashboard/historia-26.md) · [27](dashboard/historia-27.md) · [28](dashboard/historia-28.md) · [29](dashboard/historia-29.md) · [30](dashboard/historia-30.md) · [31](dashboard/historia-31.md) · [32](dashboard/historia-32.md) · [33](dashboard/historia-33.md) · [34](dashboard/historia-34.md) · [35](dashboard/historia-35.md) · [36](dashboard/historia-36.md) · [37](dashboard/historia-37.md) · [38](dashboard/historia-38.md) · [39](dashboard/historia-39.md) · [40](dashboard/historia-40.md) · [41](dashboard/historia-41.md) · [42](dashboard/historia-42.md) · [43](dashboard/historia-43.md) · [44](dashboard/historia-44.md) · [45](dashboard/historia-45.md) · [46](dashboard/historia-46.md) · [47](dashboard/historia-47.md) · [48](dashboard/historia-48.md) · [49](dashboard/historia-49.md) · [50](dashboard/historia-50.md) · [51](dashboard/historia-51.md) · [52](dashboard/historia-52.md) · [53](dashboard/historia-53.md) · [54](dashboard/historia-54.md) · [55](dashboard/historia-55.md) · [56](dashboard/historia-56.md) · [57](dashboard/historia-57.md) · [58](dashboard/historia-58.md) · [59](dashboard/historia-59.md) · [60](dashboard/historia-60.md) · [61](dashboard/historia-61.md) · [62](dashboard/historia-62.md) · [63](dashboard/historia-63.md) · [64](dashboard/historia-64.md) · [65](dashboard/historia-65.md) · [66](dashboard/historia-66.md) · [67](dashboard/historia-67.md) · [68](dashboard/historia-68.md) · [69](dashboard/historia-69.md) · [70](dashboard/historia-70.md) · [71](dashboard/historia-71.md) · [72](dashboard/historia-72.md) · [73](dashboard/historia-73.md) · [74](dashboard/historia-74.md) · [75](dashboard/historia-75.md) · [76](dashboard/historia-76.md) · [77](dashboard/historia-77.md) · [78](dashboard/historia-78.md) · [79](dashboard/historia-79.md) · [80](dashboard/historia-80.md) · [81](dashboard/historia-81.md) · [82](dashboard/historia-82.md) · [83](dashboard/historia-83.md) · [84](dashboard/historia-84.md)
 
 ### Nierozstrzygnięte z wcześniejszych dni
 
@@ -395,12 +395,13 @@ Historia zdarzeń (2082): [1](dashboard/historia-1.md) · [2](dashboard/historia
 <details><summary>Wcześniejsze wydania tego dnia</summary>
 
 - [04.12.2026 09:31](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-porownanie.html)
+- [04.12.2026 09:42](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-porownanie.html)
 
 </details>
 
 <details><summary>Zakres odczytów i techniczne obserwacje</summary>
 
-Strony główne: 97/112; stałe karty: 93/112; łącznie 190/224 stron z porównaniem.
+Strony główne: 98/112; stałe karty: 94/112; łącznie 192/224 stron z porównaniem.
 
 Pełna lista różnic, również przesunięć i etykiet, jest na stronach pracowni. Nie są one liczbą zdarzeń biznesowych.
 
@@ -419,17 +420,17 @@ różnice obrazu bez jednoznacznego opisu: **10 pracowni**.
 
 | Pracownia / strona | Co wykryto | Podstawa |
 | --- | --- | --- |
-| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-39-po.jpg) |
-| [eg-domy.pl](dashboard/eg-domypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-9-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-9-po.jpg) |
-| [horyzont.com](dashboard/horyzontcom.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-10-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-10-po.jpg) |
-| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-40-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-40-po.jpg) |
+| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-40-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-40-po.jpg) |
+| [eg-domy.pl](dashboard/eg-domypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-9-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-9-po.jpg) |
+| [horyzont.com](dashboard/horyzontcom.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-10-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-10-po.jpg) |
+| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [kupprojekt.pl](dashboard/kupprojektpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-18-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-18-po.jpg) |
+| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-19-po.jpg) |
 | [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [praktyczneprojekty.pl](dashboard/praktyczneprojektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [projekty.nordarchitekci.pl](dashboard/projektynordarchitekcipl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-dowod-14-po.jpg) |
+| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-15-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-dowod-15-po.jpg) |
 
 </details>
 
@@ -459,6 +460,7 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [mgprojekt.com.pl](dashboard/mgprojektcompl.md) · **WAH** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md) · **KRZ** | 1 zmian · Promocje i rabaty · obraz do obejrzenia | Bez zmian w zapisanej komunikacji |
 | [opprojekt.com.pl](dashboard/opprojektcompl.md) · **TBO** | 1 zmian · Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
+| [opusdom.pl](dashboard/opusdompl.md) · **WRY** | 5 zmian · Promocje i rabaty, Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
 | [pro-arte.pl](dashboard/pro-artepl.md) · **SLN** | Bez zmian w zapisanej komunikacji | 1 zmian · Promocje i rabaty |
 | [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md) · **SLU** | Bez zmian w zapisanej komunikacji | 1 zmian · Promocje i rabaty · obraz do obejrzenia |
 | [projektyka.pl](dashboard/projektykapl.md) · **PKT** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
@@ -506,7 +508,6 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [mjs-domy.pl](dashboard/mjs-domypl.md) · **WBD** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md) · **BBD** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [nanostudio.pl](dashboard/nanostudiopl.md) · **PZB** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [opusdom.pl](dashboard/opusdompl.md) · **WRY** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
 | [opushome.pl](dashboard/opushomepl.md) · **KZM** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
 | [partero.pl](dashboard/parteropl.md) · **ZGE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [pioroarchitekci.pl](dashboard/pioroarchitekcipl.md) · **KZN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |

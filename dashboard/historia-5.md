@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hbstudio.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Do sprawdzenia |
+| eg-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
 | dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty w promocji »”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
@@ -28,8 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Zbuduj sam dom. Pokażemy Ci, jak.”. | Potwierdzono ponownym odczytem |
 | zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Tanie w budowie projekty i instrukcje, dzięki którym zachowasz kontrolę nad każdym etapem budowy i wydatkami.”. | Potwierdzono ponownym odczytem |
 | zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zbuduj własny dom – projekty i instrukcje krok po kroku”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARDEROBĘ? PRAKTYCZNY PRZEWODNIK”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY, PIĘTROWY CZY Z PODDASZEM – KTÓRY WYBRAĆ?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM W STYLU KLASYCZNYM – ZALETY I CHARAKTERYSTYCZNE CECHY”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „POMYSŁ NA PODJAZD PRZED DOMEM – ZAPLANUJ PRZESTRZEŃ!”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „TECHNOLOGIE BUDOWY DOMÓW SZKIELETOWYCH – PORÓWNANIE ROZWIĄZAŃ”. | Potwierdzono ponownym odczytem |

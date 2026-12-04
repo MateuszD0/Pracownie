@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| zbudujsamdom.pl | Projekt domu 70 m² bez pozwolenia + instrukcja budowy domu krok po kroku – Pakiet PRO | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Kompletny pakiet dla osób, które chcą zbudować dom samodzielnie – od projektu aż po realizację krok po kroku. | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Dla kogo jest ten pakiet? | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Obie instrukcje otrzymujesz w cenie pakietu. | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Czy pakiet jest dla osoby bez doświadczenia budowlanego? | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | Ten pakiet został przygotowany dla osób planujących budowę domu 70 m², które chcą porównać dwie popularne technologie budowy i mieć pod ręką praktyczne materiały pomocne podczas realizacji. | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | W jednym zamówieniu otrzymujesz projekt domu murowanego 70 m², projekt domu szkieletowego 70 m² oraz instrukcje pokazujące kolejne etapy budowy obu wariantów. Pakiet został dodatkowo rozszerzony o projekt garażu, projekt budynku gospodarczego, instrukcje oraz dodatkowe materiały przydatne podczas przygotowania inwestycji. | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | Dla kogo jest Pakiet PRO? | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |

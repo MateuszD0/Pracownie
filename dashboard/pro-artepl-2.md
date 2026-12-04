@@ -32,7 +32,7 @@ Strony porównania: [1](pro-artepl.md) · **2**
 | --- | --- | --- | --- |
 | Zmiany wyglądu · Układ · TRYPOLIS 7 szkielet drewniany – rzut strychu | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>56 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t181956.816676-0000-7c58fc9c-porownanie.html)
 
 Strony porównania: [1](pro-artepl.md) · **2**
 

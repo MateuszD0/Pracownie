@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| slonecznedomy.pl | W projekcie zaprojektowano wentylację grawitacyjną. Możliwość zmiany na wentylację mechaniczną z rekuperatorem po zakupie dodatku do projektu (patrz dodatki do projektu). | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
+| sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://sprytnaoaza.pl/) |
+| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://sprytnaoaza.pl/) |
+| sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
+| studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | Zarejestruj się i korzystaj z dogodnych narzędzi wszędzie gdzie jesteś. Będziemy także zawiadamiać Cię o rabatach i promocjach. Dodatkowo otrzymujesz od nas 100 zł na zakup projektu domu. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | RABAT 750 | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | bezpłatną zgodę na zmiany | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://www.studioatrium.pl/) |
@@ -28,8 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | teaprojekt.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 04.12.2026 09:08 · 04.12.2026 09:09<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | teaprojekt.pl | Oświadczenie z szerokim zakresem zmian dla architekta adaptującego – w cenie projektu. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach. | Obecna w zapisie · 04.12.2026 09:08<br>[Źródło](https://teaprojekt.pl/) |
-| teaprojekt.pl | 3 egzemplarze typowego wielobranżowego projektu technicznego (architektura, konstrukcja, instalacje wewnętrzne). To najważniejsza część przeznaczona dla Twojego kierownika budowy i ekip wykonawczych. Zawiera pełne rysunki konstrukcyjne oraz instalacyjne dostosowane do wybranego przez Ciebie pakietu (STANDARD lub EKO). | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
-| teaprojekt.pl | Do każdego projektu dołączamy oficjalne, bezpłatne oświadczenie z szerokim zakresem zgody na modyfikacje. Twój lokalny architekt adaptujący może dostosować projekt do warunków gruntowych na działce, zmienić układ ścian działowych, układ okien czy technologię materiałową według Twoich wytycznych. | Obecna w zapisie · 04.12.2026 09:09<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |

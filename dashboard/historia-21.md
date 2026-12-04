@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| domy21.pl · 2026-11-24 | Nowa promocja w komunikacji: „PROMOCJA -10% na wybrane projekty” | Sprawdzono w serwisie |
+| dompp.pl · 2026-11-24 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-11-24 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
 | archstodola.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
 | 3ddom.pl · 2026-11-24 | Zmiana komunikatu oferty: „Promocja od 15.11.2026 koniec za” → „Promocja od 17.11.2026 koniec za” | Sprawdzono w serwisie |
 | lipinscy.pl · 2026-11-23 | „od 13 do 23 listopada 2026” → „od 23 do 30 listopada 2026”. | Potwierdzono ponownym odczytem |
@@ -28,8 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
 | ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
 | e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Rezydencja na wąską działkę”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Dom nowoczesny z podwójnym garażem”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-11-23 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-11-23 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| 3ddom.pl · 2026-11-23 | Zmiana komunikatu oferty: „Promocja od 13.11.2026 koniec za” → „Promocja od 15.11.2026 koniec za” | Sprawdzono w serwisie |

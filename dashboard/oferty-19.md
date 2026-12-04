@@ -8,6 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| profesjonalne-projekty-domow.pl | //profesjonalne-projekty-domow.pl/\_cms/view/13/kosztorysowanie-robot-budowlanych-.html · https://static1.redcart.pl/templates/images/rotators/4962/1792417380-slider1792417380.jpg | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://profesjonalne-projekty-domow.pl/) |
+| profesjonalne-projekty-domow.pl | Poproś o bezpłatną symulację kredytową. | Obecna w zapisie · 04.12.2026 09:07 · 04.12.2026 09:07<br>[Źródło](https://profesjonalne-projekty-domow.pl/) · [Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |
+| profesjonalne-projekty-domow.pl | Poproś o bezpłatną analizę Twojej działki i wyboru projektu. | Obecna w zapisie · 04.12.2026 09:07 · 04.12.2026 09:07<br>[Źródło](https://profesjonalne-projekty-domow.pl/) · [Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |
+| profesjonalne-projekty-domow.pl | Poproś o kupon rabatowy | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |
+| projektdomudo100m2.pl | Kosztorys budowy — 30 zł | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | kosztorys | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Kosztorys — 30 zł | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Dla każdego projektu możesz kupić kompletny pakiet: kosztorys inwestorski PDF, wersję uproszczoną oraz zestawienie materiałów XLS. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
@@ -28,8 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektdomudo100m2.pl | Projekty, kosztorysy i budowy w jednym ekosystemie. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Sam metraż nie wystarcza do oceny budżetu. Na koszt budowy wpływają m.in. konstrukcja, rodzaj dachu, garaż, standard wykonania, ceny materiałów i robocizny. Dlatego przed podjęciem decyzji warto sprawdzić kosztorys przygotowany dla konkretnego projektu. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Sprawdź kosztorysy → | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Na stronie znajdziesz gotowe projekty domów parterowych, warianty do 100 m² i większe, projekty z garażem, domy z dachem dwuspadowym i czterospadowym, a także projekty z użytkowym poddaszem. Każdy projekt możesz porównać z innymi wariantami, sprawdzić dostępny kosztorys oraz zobaczyć prawdziwe realizacje inwestorów. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Co zawiera kosztorys budowy za 30 zł? | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Jak otrzymam zakupiony kosztorys? | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Czy muszę kupić projekt, aby wcześniej sprawdzić kosztorys? | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Porównaj projekty od 76 do 145 m², wybierz odpowiedni metraż, dach i wariant, zobacz prawdziwe realizacje i sprawdź kosztorys. Wszystko, czego potrzebujesz do wyboru projektu, znajdziesz w jednym miejscu. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://www.projektdomudo100m2.pl/) |

@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-03
+2026-12-04
 
-- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Pracownia oznacza tę ofertę jako niedostępną.<br>Rabat · 50%<br>Zakres · na projekt garażu / przy zakupie projektu domu<br>„50% RABATU na projekt garażu przy zakupie projektu domu (aktualnie brak)” · 03.12.2026 10:02<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
+- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Pracownia oznacza tę ofertę jako niedostępną.<br>Rabat · 50%<br>Zakres · na projekt garażu / przy zakupie projektu domu<br>„50% RABATU na projekt garażu przy zakupie projektu domu (aktualnie brak)” · 04.12.2026 09:03<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
 
-- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>Zakres · na projekt instalacji sanitarnych / przy zakupie projektu domu<br>„50% RABATU na projekt instalacji sanitarnych przy zakupie projektu domu” · 03.12.2026 10:02<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
+- **3ddom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>Zakres · na projekt instalacji sanitarnych / przy zakupie projektu domu<br>„50% RABATU na projekt instalacji sanitarnych przy zakupie projektu domu” · 04.12.2026 09:03<br>[Karta projektu](https://3ddom.pl/produkt/dom-na-majowej/#dodatkowe-informacje)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od GURUPA” · 03.12.2026 10:11<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od GURUPA” · 04.12.2026 09:12<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„20% rabatu od PIXERS” · 03.12.2026 10:11<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>„20% rabatu od PIXERS” · 04.12.2026 09:12<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od wystroj-okien.pl” · 03.12.2026 10:11<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
+- **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od wystroj-okien.pl” · 04.12.2026 09:12<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 03.12.2026 10:11<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„KUP TERAZ 5280 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 200 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5480 zł” · 04.12.2026 09:04<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 03.12.2026 10:11<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„Promocja! Oszczędzasz 200 zł” · 04.12.2026 09:04<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 03.12.2026 10:04<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 04.12.2026 09:13<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 03.12.2026 10:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 04.12.2026 09:13<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 03.12.2026 10:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domywstylu.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 04.12.2026 09:14<br>[Strona warunków](https://www.domywstylu.pl/promocje/promocja-na-projekty-domow-400/#page-main)

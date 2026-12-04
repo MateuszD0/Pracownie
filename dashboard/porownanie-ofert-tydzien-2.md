@@ -4,23 +4,13 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
-- **domywstylu.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>6 149,00 zł → 5 649,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
+- **domideaprojekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>4 593,50 zł netto + VAT → 4 186,99 zł netto + VAT<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
 
 - **e-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>5 990,00 zł → 5 690,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
-
-- **eg-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>5 949,00 zł → 5 549,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
 - **homekoncept.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-23 · Współpracujące z nami<br>13 990,00 zł → 11 891,50 zł<br>[Źródło](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
 
 - **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-23 · Współpracujące z nami<br>15 570,00 zł → 15 370,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
-
-- **mgprojekt.com.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>6 890,00 zł → 5 167,50 zł<br>[Źródło](https://www.mgprojekt.com.pl/amber-5)
-
-- **modernhouse-projekty.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>5 890,00 zł → 5 184,00 zł<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/)
-
-- **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>3 670,00 zł brutto → 3 470,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
-
-- **pro-arte.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-20 · Współpracujące z nami<br>3 599,00 zł → 3 099,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
 
 - **projektyzwizja.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>6 740,00 zł → 5 729,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
 
@@ -28,10 +18,10 @@
 
 - **dominanta.pl · współpracująca** · Podwyżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>5 035,00 zł → 5 300,00 zł<br>[Źródło](https://www.dominanta.pl/projekty-domow/lolek-ii-n)
 
-- **planujdom.pl · współpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-20 · Współpracujące z nami<br>brak → BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;<br>[Źródło](https://planujdom.pl/#view)
-
 - **projektyka.pl · współpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-26 · Współpracujące z nami<br>brak → Kod rabatowy: BLACK8<br>[Źródło](https://projektyka.pl/#home)
 
-- **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-11-20 · Niewspółpracujące z nami<br>6 149,00 zł → 5 649,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
+- **myhome.eco · niewspółpracująca** · Obniżka ceny projektu<br>2026-11-27 · Niewspółpracujące z nami<br>6 300,00 zł brutto → 5 600,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)
 
 - **studioatrium.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-11-26 · Niewspółpracujące z nami<br>4 149,00 zł → 4 399,00 zł<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html)
+
+- **projektdomudo100m2.pl · niewspółpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-27 · Niewspółpracujące z nami<br>brak → KOD RABATOWY BF20 Dotknij, aby skopiować<br>[Źródło](https://www.projektdomudo100m2.pl/#brbf26-copy)

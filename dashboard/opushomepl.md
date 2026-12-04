@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-02 → 2026-12-03**
+**2026-12-03 → 2026-12-04**
 
 **Ten sam projekt:** [Projekt domu Relaks 2](https://opushome.pl/projekt-domu-relaks-2/)
 
@@ -14,19 +14,23 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://opushome.pl/)
+[Otwórz stronę źródłową](https://www.opushome.pl/)
 
-**Odczyty:** 30.11.2026 09:21 → 03.12.2026 10:06 (czas polski).
+**Odczyty:** brak odczytu → brak odczytu (czas polski).
 
-**Luka 3 dni · brak porównania z wczoraj**
+**Brak odczytu**
+
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://opushome.pl/projekt-domu-relaks-2/)
 
-**Odczyty:** 30.11.2026 09:22 → 03.12.2026 10:06 (czas polski).
+**Odczyty:** 03.12.2026 10:06 → brak odczytu (czas polski).
 
-**Luka 3 dni · brak porównania z wczoraj**
+**Brak odczytu**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-porownanie.html)
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-porownanie.html)
 

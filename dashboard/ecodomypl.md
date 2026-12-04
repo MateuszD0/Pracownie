@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-02 → 2026-12-03**
+**2026-12-03 → 2026-12-04**
 
 **Ten sam projekt:** [Eco 53 - ECODOMY](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53)
 
@@ -16,21 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://ecodomy.pl/)
 
-**Odczyty:** 02.12.2026 12:26 → 03.12.2026 10:04 (czas polski).
+**Odczyty:** 03.12.2026 10:04 → 04.12.2026 09:05 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-03%2Fecodomy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fecodomy.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-04%2Fecodomy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fecodomy.pl%2F%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-<details><summary>Obserwacje pomocnicze (4) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (5) — nie są ustaloną zmianą oferty</summary>
 
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+- Artykuł lub poradnik; obserwacja treści redakcyjnej, nie zmiana warunków oferty.
 
 Przykłady z zapisów:
 
-- brak → realizacji
-- brak → zaprzyjaźnionych Partnerów
-- brak → zadowolonych Klientów
+- Garaż w bliźniaku i szeregowcu – najciekawsze rozwiązania → brak
+- 29 wrzesień 2026 → brak
+- Czytaj więcej... → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -40,11 +40,25 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 [Otwórz stronę źródłową](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53)
 
-**Odczyty:** 02.12.2026 12:26 → 03.12.2026 10:04 (czas polski).
+**Odczyty:** 03.12.2026 10:04 → 04.12.2026 09:05 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-03%2Fecodomy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fecodomy.pl%2Fnasze-projekty%2Fjednorodzinne%2Feco-53%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-04%2Fecodomy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fecodomy.pl%2Fnasze-projekty%2Fjednorodzinne%2Feco-53%0A%0AOpis%3A)
 
-**Bez zmian w zapisanej komunikacji**
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-porownanie.html)
+<details><summary>Obserwacje pomocnicze (5) — nie są ustaloną zmianą oferty</summary>
+
+- Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
+
+Przykłady z zapisów:
+
+- brak → SZACUNKOWE KOSZTY BUDOWY
+- brak → ZUŻYCIE ENERGII
+- brak → SYTUACJA NA DZIAŁCE
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+
+</details>
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-porownanie.html)
 

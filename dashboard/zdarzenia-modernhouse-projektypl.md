@@ -6,31 +6,31 @@
 
 [modernhouse-projekty.pl — wszystkie odczyty](modernhouse-projektypl.md)
 
-## Zdarzenie a8bfce947d6af6dc
+## Zdarzenie 162f0c6364e265ff
 
-**Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”.**
+**W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”.**
 
-**Zaobserwowana zmiana** · —
+**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>KLIKNIJ I ODBIERZ RABAT</strong> | [Otwórz stronę](https://modernhouse-projekty.pl/#:~:text=KLIKNIJ%20I%20ODBIERZ%20RABAT) |
+| Promocje i rabaty · Opcja na stronie | <strong>KLIKNIJ I ODBIERZ RABAT</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://modernhouse-projekty.pl/) |
 
-[Strona główna](https://modernhouse-projekty.pl/#:~:text=KLIKNIJ%20I%20ODBIERZ%20RABAT)
+[Strona główna](https://modernhouse-projekty.pl/)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 02.12.2026 12:27 | Po · 03.12.2026 10:05 |
+| Przed · 03.12.2026 10:05 | Po · 04.12.2026 09:06 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-3-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-3-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-18-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-18-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-03%2Fa8bfce947d6af6dc%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%23%3A~%3Atext%3DKLIKNIJ%2520I%2520ODBIERZ%2520RABAT%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-03%2Fa8bfce947d6af6dc%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%23%3A~%3Atext%3DKLIKNIJ%2520I%2520ODBIERZ%2520RABAT%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-03%2Fa8bfce947d6af6dc%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%23%3A~%3Atext%3DKLIKNIJ%2520I%2520ODBIERZ%2520RABAT%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-04%2F162f0c6364e265ff%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-04%2F162f0c6364e265ff%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-04%2F162f0c6364e265ff%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+modernhouse-projekty.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EKLIKNIJ+I+ODBIERZ+RABAT%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fmodernhouse-projekty.pl%2F%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

@@ -4,46 +4,65 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-02 → 2026-12-03**
+**2026-12-03 → 2026-12-04**
 
 **Ten sam projekt:** [Projekt domu BOLONIA – bliźniak (dla jednego segmentu)](https://www.1001studio.pl/product/projekt-domu-bolonia-blizniak-dla-jednego-segmentu)
 
-**8 zmian w zapisanym zakresie.**
+**36 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
+
+Strony porównania: **1** · [2](1001studiopl-2.md)
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://www.1001studio.pl/)
 
-**Odczyty:** 02.12.2026 12:24 → 03.12.2026 10:02 (czas polski).
+**Odczyty:** 03.12.2026 10:02 → 04.12.2026 09:03 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-03%2F1001studio.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.1001studio.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-04%2F1001studio.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.1001studio.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>53 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>53 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>53 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>53 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>53 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>127 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>73 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
-| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>54 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1348771461) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>108 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · Zapytaj o Rabat | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>124 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#row-484899605) |
+| Zmiany wyglądu · Układ · PROJEKTY DOMÓW WEDŁUG TYPU | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>125 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_2055619074) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>73 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>125 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#image_1985297091) |
+| Zmiany wyglądu · Układ · previous | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>125 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_2055619074) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>107 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>91 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>107 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · PORTALE PARTNERSKIE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>125 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_1724144160) |
+| Zmiany wyglądu · Układ · KUP TANIEJ | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>124 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_862463911) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>124 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>107 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>108 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>91 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>91 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>91 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>108 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>107 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · element strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>108 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>107 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
+| Zmiany wyglądu · Układ · DODAJ DO KOSZYKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>73 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.1001studio.pl/#section_66696658) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-17-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-29-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 02.12.2026 12:24 | Po · 03.12.2026 10:02 |
+| Przed · 03.12.2026 10:02 | Po · 04.12.2026 09:03 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-dowod-17-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-29-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-dowod-29-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (68) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (48) — nie są ustaloną zmianą oferty</summary>
 
 - Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
 - Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
@@ -52,9 +71,9 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 Przykłady z zapisów:
 
-- Projekt domu Swen → Projekt domu Cypisek
-- Projekt domu LIDO 2 C szkielet drewniany dom mieszkalny, całoroczny z antresolą → brak
-- Projekt domu Benedykt 4 → Projekt domu Petra G2
+- Projekt domu Wisełka → Projekt domu Klif
+- brak → Projekt domu Bob
+- Projekt domu Moniczka IV (wersja A) → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -64,11 +83,13 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 [Otwórz stronę źródłową](https://www.1001studio.pl/product/projekt-domu-bolonia-blizniak-dla-jednego-segmentu)
 
-**Odczyty:** 02.12.2026 12:24 → 03.12.2026 10:02 (czas polski).
+**Odczyty:** 03.12.2026 10:02 → 04.12.2026 09:03 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-03%2F1001studio.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.1001studio.pl%2Fproduct%2Fprojekt-domu-bolonia-blizniak-dla-jednego-segmentu%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-04%2F1001studio.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.1001studio.pl%2Fproduct%2Fprojekt-domu-bolonia-blizniak-dla-jednego-segmentu%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-03/2026-12-03-2026-12-03t115934.132582-0000-f95822e4-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-porownanie.html)
+
+Strony porównania: **1** · [2](1001studiopl-2.md)
 

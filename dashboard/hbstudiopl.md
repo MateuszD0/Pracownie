@@ -16,21 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://hbstudio.pl/)
 
-**Odczyty:** 03.12.2026 10:04 → 04.12.2026 09:05 (czas polski).
+**Odczyty:** 03.12.2026 10:04 → 04.12.2026 09:36 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-04%2Fhbstudio.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhbstudio.pl%2F%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-<details><summary>Obserwacje pomocnicze (7) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (6) — nie są ustaloną zmianą oferty</summary>
 
 - Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
 
 Przykłady z zapisów:
 
-- brak → Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…
-- brak → 1. Projekt Instalacji solarnej: Dzięki zastosowaniu instalacji solarnej zmienia się energię słoneczną na cieplną. Kolektory słoneczne (sola…
-- brak → 2. Projekt pompy ciepła: Pompa ciepła to urządzenie grzewcze, które dostarcza energię ze źródeł naturalnych. Pobiera określoną ilość energi…
+- brak → – część instalacyjna tj. instalacje wewnętrzne: elektryczne, gazowe, c.o. oraz wodno-kanalizacyjne.
+- brak → – część architektoniczna wraz z rysunkami elewacji, rzutami kondygnacji, rzutami dachu i więźby dachowej, przekrojami, zestawieniem stolark…
+- brak → Do każdej dokumentacji dołączamy uprawnienia wszystkich projektantów i ich aktualne wpisy do izb branżowych.
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -46,5 +46,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 Powód braku odczytu: Witryna ogranicza liczbę odczytów (429).
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t080246.073683-0000-962a2cd0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-04/2026-12-04-2026-12-04t083608.151553-0000-377de02f-porownanie.html)
 

@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| lipinscy.pl | PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z. | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Niezawodność i komfort w dobrej cenie. Sprawdź Promocję Roku 2026 Hörmann | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Nowa oferta promocyjna firmy Hörmann jest dobrą okazją dla inwestorów, którzy rozpoczynają budowę domu lub przeprowadzają jego modernizację. W atrakcyjnych cenach dostępne są bramy garażowe z napędem, drzwi zewnętrzne i wewnętrzne, napędy do bram wjazdowych oraz domki i skrzynie ogrodowe. Zaprojektowane z myślą o wieloletnim użytkowaniu, produkty Hörmann zapewniają bezpieczeństwo i wygodę na co d… | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | 16 marca rozpoczęła się promocja na metalowe domki i skrzynie ogrodowe JUNO firmy Hörmann. W ramach akcji klienci mogą skorzystać z atrakcyjnych rabatów – 1000 zł brutto przy zakupie domku oraz 200 zł brutto przy zakupie skrzyni. | Obecna w zapisie · 04.12.2026 09:05<br>[Źródło](https://lipinscy.pl/) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl | Należy dodać, że do projektów domów MGProjekt dostępne są opcjonalne zestawy rysunków poprawiających ich efektywność energetyczną, czy ergonomię. Pakiety, takie jak wybrany projekt domu w formie elektronicznej, kosztorys inwestorski, charakterystyka energetyczna budynku, ogrzewanie podłogowe, panele fotowoltaiczne, wentylacja mechaniczna czy pompa ciepła są chętnie wybierane, ponieważ ich cena ni… | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Jeśli dopiero wybierasz projekt domu możesz liczyć na bezpłatne konsultacje u autora projektu - nasi architekci są do Twojej dyspozycji i odpowiedzą na wszystkie pytania związane z budową domu i pomogą wybrać najlepszy projekt domu oraz dodatki dopasowane do Twoich potrzeb. | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Promocja w MGProjekt · https://www.mgprojekt.com.pl/media/slider/banner/Promocja-Cenowa-MGProjekt-011226-s.jpg | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/) |
+| mgprojekt.com.pl | Dodatki do projektów | Obecna w zapisie · 04.12.2026 09:06 · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/) · [Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | DODATKI I GRATISY | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | gratis | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |

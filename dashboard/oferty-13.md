@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mgprojekt.com.pl | Dodatki do projektów | Obecna w zapisie · 04.12.2026 09:06 · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/) · [Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | DODATKI I GRATISY | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | gratis | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | PAKIET KOSZTORYS INWESTORSKI | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet kominek z DGP 500 zł | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet rysunki w wersji elektronicznej ? 600 zł | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl | Pakiet powietrzna pompa ciepła | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet wentylacja mechaniczna i kominek DGP | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet kotłownia na paliwo stałe | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet instalacja fotowoltaiczna | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet klimatyzacja w domu | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet gruntowa pompa ciepła | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |

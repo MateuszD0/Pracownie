@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mtmstyl.com.pl | Kosztorys budowlany uwzględnia wyłącznie część budowlaną robót – bez instalacji. Instalacje zostały uwzględnione jedynie wskaźnikowo w tabelach elementów zapisanych w formacie programu Excel. | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
-| mtmstyl.com.pl | Bezpłatny PAKIET DODATKÓW | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
-| mtmstyl.com.pl | Bezpłatny | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | PAKIET DODATKÓW | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Dodatki w DOBREJ CENIE | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Kosztorys budowlany | Obecna w zapisie · 04.12.2026 09:06<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | planujdom.pl | Bezpłatna charakterystyka energetyczna | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | GRATIS Tablica budowy | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | GRATIS Dziennik budowy | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna konsultacja z architektem | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatnie sprawdzimy projekt pod Twoją działkę | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| pollio.pl | Projekt budowlany i adaptacja: 0 zł w cenie generalnego wykonawstwa Projekt X35. Nowoczesna stodoła Kategoria Domy w stylu stodoły Standard Generalne wykonawstwo pod klucz | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/) |

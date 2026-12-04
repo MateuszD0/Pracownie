@@ -26,7 +26,7 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Porównano położenie na 155 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 35.
+Porównano położenie na 156 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 35.
 
 ## Od baneru do ceny projektu
 
@@ -37,9 +37,9 @@ Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochod
 - [Wpisy 1–10 · 3ddom.pl, alexanderstudio.pl, archeton.pl, archi-projekt.com.pl](porownanie-ofert-cards-1.md)
 - [Wpisy 11–20 · archipelag.pl, domenadom.pl, domy21.pl, e-domy.pl, lipinscy.pl, modernhouse-projekty.pl](porownanie-ofert-cards-2.md)
 - [Wpisy 21–30 · modernhouse-projekty.pl, partero.pl, planujdom.pl, pracowniaprojektowa.info, projektyprestige.pl, sej-pro.pl, studiokrajobrazy.pl, archdom.pl](porownanie-ofert-cards-3.md)
-- [Wpisy 31–40 · dobredomy.pl, domoweklimaty.pl, hbstudio.pl, pollio.pl](porownanie-ofert-cards-4.md)
+- [Wpisy 31–40 · dobredomy.pl, domoweklimaty.pl, pollio.pl](porownanie-ofert-cards-4.md)
 - [Wpisy 41–50 · pollio.pl, skahus.pl, slonecznedomy.pl, studioatrium.pl, teaprojekt.pl](porownanie-ofert-cards-5.md)
-- [Wpisy 51–53 · teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-6.md)
+- [Wpisy 51–52 · teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-6.md)
 
 ## Odczytane warunki ofert
 

@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| planujdom.pl | Bezpłatna konsultacja z architektem | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | Bezpłatnie sprawdzimy projekt pod Twoją działkę | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| pollio.pl | Projekt budowlany i adaptacja: 0 zł w cenie generalnego wykonawstwa Projekt X35. Nowoczesna stodoła Kategoria Domy w stylu stodoły Standard Generalne wykonawstwo pod klucz | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Superenergooszczędne pakiety trzyszybowe z ciepłą ramką dystansową TGI. Eliminują mostki termiczne, ograniczają straty ciepła i zapewniają optymalne doświetlenie pomieszczeń. | Obecna w zapisie · 04.12.2026 09:07 · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/) · [Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego (np. silikaty, beton komórkowy, wełnę drzewną, okna aluminiowe) — nasi inżynierowie bezpłatnie uwzględnią Twoje wytyczne w kosztorysie budowy. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Energooszczędna nowoczesna stodoła zrealizowana w surowym klimacie Islandii. Konstrukcja wzmocniona na wiatry do 160 km/h, pokrycie blachą na rąbek, izolacja PIR i trzyszybowe pakiety termoizolacyjne. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | pollio.pl | BEZPŁATNA WERYFIKACJA I WYCENA | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Podaj lokalizację lub numer działki, a nasi inżynierowie bezpłatnie przeanalizują Miejscowy Plan Zagospodarowania Przestrzennego (MPZP) i przygotują precyzyjną kalkulację kosztów budowy. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Otrzymaj bezpłatną wycenę budowy → | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
+| pollio.pl | Projekt 0 zł w umowie GRATIS | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
+| pollio.pl | Projekt budowlany i pozwolenie na budowę w cenie realizacji Nie ponosisz żadnych kosztów zakupu projektu ani jego adaptacji, jeśli decydujesz się na budowę z Pollio. Wszystkie procedury urzędowe realizujemy za Ciebie. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
+| pollio.pl | Pełna elastyczność materiałowa dla inwestora: Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego — nasi architekci i inżynierowie bezpłatnie uwzględnią Twoje wytyczne w projekcie i kosztorysie. | Obecna w zapisie · 04.12.2026 09:07<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |

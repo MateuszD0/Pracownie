@@ -30,8 +30,8 @@ Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochod
 - [Wpisy 11–20 · archipelag.pl, domenadom.pl, domy21.pl, e-domy.pl, lipinscy.pl, modernhouse-projekty.pl](porownanie-ofert-cards-2.md)
 - [Wpisy 21–30 · modernhouse-projekty.pl, opusdom.pl, partero.pl, planujdom.pl, pracowniaprojektowa.info, projektyprestige.pl, sej-pro.pl](porownanie-ofert-cards-3.md)
 - [Wpisy 31–40 · studiokrajobrazy.pl, archdom.pl, dobredomy.pl, domoweklimaty.pl](porownanie-ofert-cards-4.md)
-- [Wpisy 41–50 · pollio.pl, skahus.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-cards-5.md)
-- [Wpisy 51–56 · studioatrium.pl, teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-6.md)
+- [Wpisy 41–50 · hbstudio.pl, pollio.pl, skahus.pl, slonecznedomy.pl](porownanie-ofert-cards-5.md)
+- [Wpisy 51–57 · studioatrium.pl, teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-6.md)
 
 ## Odczytane warunki ofert
 

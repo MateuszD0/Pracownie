@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| praktyczneprojekty.pl | , dobrze ocieplony. Mieszkania bardzo tanie w eksploatacji. - Dodatkiem "extra" jest przestronny strych, który zaspokoi potrzeby magazynowe dla wyposażenia i artykułów sezonowych | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://praktyczneprojekty.pl/b11___75m2lok.html) |
+| pro-arte.pl | Poluj na okresowe promocje | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/) |
+| pro-arte.pl | Kup w promocji | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/) |
 | pro-arte.pl | RABAT 300 ZŁ | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | pro-arte.pl | KOSZT WYSYŁKI W CENIE PROJEKTU | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | pro-arte.pl | KOSZTORYS | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektdomudo100m2.pl | Dobry projekt to nie tylko układ pomieszczeń i wygląd domu. Przed rozpoczęciem inwestycji warto wiedzieć, jakiego budżetu może wymagać budowa wybranego projektu. Dlatego dla projektów Rodzina na Swoim przygotowaliśmy kompletne pakiety kosztorysowe. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Wybierz kosztorys swojego domu → | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | KOMPLETNY PAKIET | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Kosztorys budowy projektu Rodzina na Swoim | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | za kompletny pakiet | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Pakiet jest wysyłany na adres e-mail podany podczas zamówienia po potwierdzeniu płatności. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |

@@ -31,13 +31,13 @@ Strony porównania: **1** · [2](horyzontcom-2.md)
 | Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Slide 3</strong> | [Otwórz stronę](https://horyzont.com/) |
 | Funkcjonalności · Opcja na stronie | <strong>Slajd 1</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://horyzont.com/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-14-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-14-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 04.12.2026 09:05 | Po · 05.12.2026 09:28 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-14-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-14-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -73,13 +73,13 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 | Zmiany wyglądu · Krój pisma: treść strony | Barlow | <strong>"HZ </strong>Barlow<strong>"</strong> | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2) |
 | Zmiany wyglądu · Krój pisma: PROJEKTY domy jednorodzinne | "Barlow Semi Condensed" | "<strong>HZ </strong>Barlow Semi Condensed" | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-26-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-26-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 04.12.2026 09:17 | Po · 05.12.2026 09:40 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-26-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-26-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-26-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-26-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -100,7 +100,7 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
 
 Strony porównania: **1** · [2](horyzontcom-2.md)
 

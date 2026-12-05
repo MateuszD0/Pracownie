@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektdomudo100m2.pl | Kup kosztorys RNS100C → | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektstodola.pl | Bezpłatnie zobacz jej możliwości i przykładowe projekty, które się na niej mieszczą. | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/) |
+| projektstodola.pl | Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje. | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/) |
 | projektstodola.pl | W CENIE PROJEKTU ZYSKUJESZ: | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
 | projektstodola.pl | BEZPŁATNA DOSTAWA KURIEREM | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
 | projektstodola.pl | KOSZTORYS | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektyka.pl | Kosztorys inwestorski | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Dziennik budowy 1,- Tablica budowy 1,- Projekt wentylacji mechanicznej 1200,- Projekt pompy ciepła 800,- Kotłownia na paliwo stałe 550,- Pakiet szamba szczelnego 300,- Przydomowa oczyszczalnia ścieków 500,- Kosztorys inwestorski 550,- Dodatkowy papierowy egzemplarz projektu 600,- | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyprestige.pl | PROMOCJA - MINUS 100 PLN! | Obecna w zapisie · 05.12.2026 09:31 · 05.12.2026 09:31<br>[Źródło](https://projektyprestige.pl/) · [Źródło](https://projektyprestige.pl/projekt/projekt-domu-wilson-iii/) |
-| projektyprestige.pl | Przy składaniu zamówienia na projekt domu istnieje możliwość zamówienia szczegółowego kosztorysu. Dodatkowy koszt takiego opracowania wynosi od 400 do 600 zł brutto. Zamawiając projekt wystarczy zgłosić chęć zamówienia kosztorysu (wpisując to w polu „komentarz”). | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyprestige.pl/projekt/projekt-domu-wilson-iii/) |
-| projektyzwizja.pl | PROMOCJA KOŃCZY SIĘ ZA: 5d 14:27:40 | Obecna w zapisie · 05.12.2026 09:31 · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/) · [Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
-| projektyzwizja.pl | Promocja kończy się: 10.12.2026 | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |

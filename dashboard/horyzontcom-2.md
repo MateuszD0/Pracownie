@@ -39,7 +39,7 @@ Pozostałe strony tego porównania zawierają 6 różnic tej strony; użyj numer
 | Zmiany wyglądu · Krój pisma: Ilości | "Barlow Semi Condensed" | "<strong>HZ </strong>Barlow Semi Condensed" | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#produkt) |
 | Zmiany wyglądu · Krój pisma: SYTUACJA — WYMIARY BUDYNKU I DZIAŁKI | "Barlow Condensed" | "<strong>HZ </strong>Barlow Condensed" | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#hz-situation-117) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
 
 Strony porównania: [1](horyzontcom.md) · **2**
 

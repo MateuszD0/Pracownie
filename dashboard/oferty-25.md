@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| studioatrium.pl | POWIADOM O DODATKOWEJ PROMOCJI | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | instalacje: + ~20-25% wartości kosztorysu | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Szacunkowy kosztorys na II kwartał 2026 roku, podane ceny są cenami netto. Zobacz więcej » | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
 | studiokrajobrazy.pl | bezpłatna dostawa projektu | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://studiokrajobrazy.pl/) |
 | studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://studiokrajobrazy.pl/) |
 | studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | teaprojekt.pl | bezpłatna zgoda na zmiany zmiany w projekcie &gt;&gt; | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | uarchitekta.pl | Będziemy informować o nowych projektach, promocjach i aktualnościach | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.uarchitekta.pl/) |
 | uarchitekta.pl | PROJEKT DOMU Z KOSZTORYSEM – CO ZAWIERA I JAK KONTROLOWAĆ BUDŻET? | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.uarchitekta.pl/) |
-| uarchitekta.pl | Kosztorys do projektu pomaga porównywać rozwiązania i planować finansowanie, ale nie jest gwarancją ostatecznej ceny budowy. Zobacz, jak czytać jego zakres, kiedy go aktualizować i jak wykorzyst | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.uarchitekta.pl/) |
-| uarchitekta.pl | Możliwość dokupienia dodatków i wprowadzenia zmian w projekcie, by dopasować go do swoich potrzeb, | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.uarchitekta.pl/) |
-| uarchitekta.pl | Wybudowanie swojego wymarzonego domu może być dużym wydatkiem. Gdy liczą się jak najniższe koszty, zapraszamy do sprawdzenia projektów domów tanich w budowie. Na koszty wybudowania domu jednorodzinnego wpływa wiele czynników, między innymi metraż budynku, technologia budowy, wykorzystane materiały, liczba jego kondygnacji, rodzaj konstrukcji dachu, zastosowane instalacje. Aby obniżyć koszty reali… | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.uarchitekta.pl/) |

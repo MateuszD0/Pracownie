@@ -34,7 +34,7 @@ Pozostałe strony tego porównania zawierają 41 różnic tej strony; użyj nume
 | Zmiany wyglądu · Kolor tekstu: treść strony | #<strong>575D63</strong> | #<strong>1D1D1F</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | Zmiany wyglądu · Kolor tła: treść strony | <strong>przezroczysty</strong> | <strong>biały (#FFFFFF)</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
 
 Strony porównania: [1](planujdompl.md) · [2](planujdompl-2.md) · [3](planujdompl-3.md) · **4**
 

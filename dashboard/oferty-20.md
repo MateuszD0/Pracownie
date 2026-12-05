@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektdomudo100m2.pl | Kosztorys budowy projektu Rodzina na Swoim | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
+| projektdomudo100m2.pl | za kompletny pakiet | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
+| projektdomudo100m2.pl | Pakiet jest wysyłany na adres e-mail podany podczas zamówienia po potwierdzeniu płatności. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Znajdź kosztorys dla swojego projektu → | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Kosztorysy dopasowane do konkretnych wariantów. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Zamiast przeglądać setki przypadkowych projektów, stworzyliśmy spójną kolekcję domów o różnych metrażach i wariantach. Możesz porównać układ, rodzaj dachu, garaż, kosztorys oraz zobaczyć prawdziwe realizacje wybranych projektów. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektdomudo100m2.pl | Dla domu RNS100C z dachem czterospadowym dostępny jest osobny kosztorys uwzględniający materiały i zakres prac właściwy dla tego projektu. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
 | projektdomudo100m2.pl | pełny kosztorys inwestorski PDF | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
 | projektdomudo100m2.pl | kosztorys uproszczony PDF | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektdomudo100m2.pl | Kup kosztorys RNS100C → | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektstodola.pl | Bezpłatnie zobacz jej możliwości i przykładowe projekty, które się na niej mieszczą. | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/) |
-| projektstodola.pl | Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje. | Obecna w zapisie · 03.12.2026 10:06<br>[Źródło](https://projektstodola.pl/) |

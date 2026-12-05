@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| sej-pro.pl | Rabaty w marketach budowlanych | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| sej-pro.pl | 15% rabatu na 1 dzień zakupów | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| sej-pro.pl | 10% rabatu przez 12 mies. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Bezpłatna analiza działki | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Zamów bezpłatną analizę | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | W cenie otrzymasz | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | slonecznedomy.pl | możesz skorzystać z wielu atrakcyjnych promocji. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Dodatki, które ułatwią budowę Twojego domu. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Kosztorys projektu | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Zobacz przykładowy kosztorys który możesz kupić wraz z projektem | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | umów się na spotkanie z doradcą za naszym pośrednictwem lub skorzystaj z infolinii Expander i poinformuj doradcę, że posiadasz projekt domu Pracowni Słoneczne Domy i chcesz skorzystać z promocji „ZWROT KOSZTÓW PROJEKTU PO UZYSKANIU KREDYTU ZA POŚREDNICTWEM EXPANDER ADVISORS SP. Z O.O.”, | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.slonecznedomy.pl/) |

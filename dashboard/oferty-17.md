@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| opusdom.pl | Specjalnie dla Inwestorów, którzy chcą kupić projekt z oferty OPUSDOM i zacząć budowę na wiosnę, mamy adaptację projektu z rabatem - zapytaj o Adaptację w Promocji | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://opusdom.pl/) |
+| opusdom.pl | SUPERPROMOCJA -30% 265,8 m² Klaudia 2rodziny 4551,00 zł Pierwotna cena wynosiła: 4551,00 zł. 3185,70 zł Aktualna cena wynosi: 3185,70 zł. SUPERPROMOCJA -30% 265,8 m² Klaudia 2rodziny L 4551,00 zł Pierwotna cena wynosiła: 4551,00 zł. 3185,70 zł Aktualna cena wynosi: 3185,70 zł. -15% 217,3 m² Anita II 3936,00 zł Pierwotna cena wynosiła: 3936,00 zł. 3345,60 zł Aktualna cena wynosi: 3345,60 zł. -15%… | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://opusdom.pl/) |
+| opusdom.pl | SUPERPROMOCJA -30% | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://opusdom.pl/) |
 | opusdom.pl | bezpłatna wycena zmian i adaptacji | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://opusdom.pl/produkt/ami-ii/) |
 | partero.pl | Dołącz do klubu Partero! Zapisz się do newslettera by nie przegapić nowych projektów i promocji! Zapisz się | Obecna w zapisie · 05.12.2026 09:30 · 05.12.2026 09:30<br>[Źródło](https://www.partero.pl/) · [Źródło](https://www.partero.pl/partero-01) |
 | penthus.pl | Kosztorys | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.penthus.pl/projects/hus-167) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | pollio.pl | ZAMÓW PRECYZYJNY KOSZTORYS → | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Nie sprzedajemy projektów na papierze do samodzielnej budowy. Wznosimy domy w standardzie generalnego wykonawstwa — pełna dokumentacja, adaptacja i formalności za 0 zł w cenie umowy budowlanej z 10-letnią pisemną gwarancją. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Od projektu do odbioru kluczy: bezpłatnie przeanalizujemy Twoją działkę (MPZP, warunki gruntowe, usytuowanie), zaadaptujemy projekt architektoniczny (0 zł w umowie), uzyskamy pozwolenie na budowę i wzniesiemy dom z 10-letnią gwarancją na konstrukcję nośną. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
-| pollio.pl | Zgłoś działkę do bezpłatnej analizy | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
-| pollio.pl | Projekt budowlany i adaptacja: 0 zł w cenie generalnego wykonawstwa | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
-| pollio.pl | Pełna elastyczność materiałowa dla inwestora: Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego (np. silikaty, beton komórkowy, wełnę drzewną, okna aluminiowe) — nasi inżynierowie bezpłatnie uwzględnią Twoje wytyczne w kosztorysie budowy. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |

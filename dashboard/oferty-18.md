@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| pollio.pl | Zgłoś działkę do bezpłatnej analizy | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
+| pollio.pl | Projekt budowlany i adaptacja: 0 zł w cenie generalnego wykonawstwa | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
+| pollio.pl | Pełna elastyczność materiałowa dla inwestora: Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego (np. silikaty, beton komórkowy, wełnę drzewną, okna aluminiowe) — nasi inżynierowie bezpłatnie uwzględnią Twoje wytyczne w kosztorysie budowy. | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Pozwolenie na budowę: W cenie obsługi | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Bezpłatna analiza działki | Obecna w zapisie · 05.12.2026 09:30 · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/) · [Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | GRATIS | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | pracowniaprojektowa.info | 20.11.2026-30.11.2026 BLACK WEEK - 500 PLN RABATU NA PROJEKT DOMU, 200 PLN RABATU NA PROJEKT GARAŻU | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pracowniaprojektowa.info/) |
 | pracowniaprojektowa.info | Cieszymy się, że poświęcasz swój czas naszej ofercie. Chętnie udzielimy Ci szczegółowych odpowiedzi na pytania dotyczące prezentowanego projektu. Dostępne są również rysunki szczegółowe, które udostępniamy bezpłatnie. Jeśli chciałbyś wprowadzić w projekcie zmiany, chętnie się tego podejmiemy. Jeśli masz wątpliwości co do możliwości wybudowania prezentowanego projektu na Twojej działce, możemy wyk… | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pracowniaprojektowa.info/Projekt_garazu_BK10) |
 | praktyczneprojekty.pl | - Dwukondygnacyjność skutecznie izoluje akustycznie strefę dzienną (poziom parteru) od nocnej (poziom piętra), - Dom zaprojektowany w technologii energooszczędnej, dobrze ocieplony. Mieszkania bardzo tanie w eksploatacji. - Dodatkiem "extra" jest przestronny strych, który zaspokoi potrzeby magazynowe dla wyposażenia i artykułów sezonowych Podstawowe dane techniczne: Powierzchnia zabudowy budynku… | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://praktyczneprojekty.pl/b11___75m2lok.html) |
-| praktyczneprojekty.pl | , dobrze ocieplony. Mieszkania bardzo tanie w eksploatacji. - Dodatkiem "extra" jest przestronny strych, który zaspokoi potrzeby magazynowe dla wyposażenia i artykułów sezonowych | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://praktyczneprojekty.pl/b11___75m2lok.html) |
-| pro-arte.pl | Poluj na okresowe promocje | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/) |
-| pro-arte.pl | Kup w promocji | Obecna w zapisie · 05.12.2026 09:30<br>[Źródło](https://www.pro-arte.pl/) |

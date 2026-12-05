@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektyprestige.pl | Przy składaniu zamówienia na projekt domu istnieje możliwość zamówienia szczegółowego kosztorysu. Dodatkowy koszt takiego opracowania wynosi od 400 do 600 zł brutto. Zamawiając projekt wystarczy zgłosić chęć zamówienia kosztorysu (wpisując to w polu „komentarz”). | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyprestige.pl/projekt/projekt-domu-wilson-iii/) |
+| projektyzwizja.pl | PROMOCJA KOŃCZY SIĘ ZA: 5d 14:27:40 | Obecna w zapisie · 05.12.2026 09:31 · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/) · [Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | Promocja kończy się: 10.12.2026 | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | BEZPŁATNA ANALIZA DZIAŁKI | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Sprawdzimy bezpłatnie, czy Twoje zmiany są możliwe i proste do wprowadzenia przez lokalnego projektanta adaptującego. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Poza minimalnymi wymiarami działki oraz odpowiednim nasłonecznieniem istotne są również przypisane do nieruchomości warunki zabudowy lub ograniczenia określone w Miejscowym Planie Zagospodarowania Przestrzennego. Jeśli masz wątpliwości, oferujemy bezpłatną analizę warunków zabudowy. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | W cenie projektu 3 egzemplarze projektu, bezpłatna zgoda na zmiany, darmowa dostawa; przy zamówieniu na stronie pakiet extra dodatków | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | Extra dodatki za 1 zł | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Rabaty w marketach budowlanych | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | 15% rabatu na 1 dzień zakupów | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | 10% rabatu przez 12 mies. | Obecna w zapisie · 05.12.2026 09:31<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |

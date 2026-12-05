@@ -6,31 +6,31 @@
 
 [postawdom24.pl — wszystkie odczyty](postawdom24pl.md)
 
-## Zdarzenie 6ee39a04c4161d2f
+## Zdarzenie b2de38f4ad98e955
 
-**Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 30 listopada 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki”**
+**Nowy dodatek lub pakiet: „Dostawa i Dodatki”**
 
-**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
+**Sprawdzono w serwisie** · Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Opis i argumenty oferty | <strong>Promocja trwa do 30 listopada 2026</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
+| Dodatki i pakiety · Opis i argumenty oferty | Nie odnotowano w tym odczycie | <strong>Dostawa i Dodatki</strong> | [Otwórz stronę](https://postawdom24.pl/#footer-group-heading-2) |
 
-[Karta projektu](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
+[Strona główna](https://postawdom24.pl/#footer-group-heading-2)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 30.11.2026 09:22 | Po · 01.12.2026 11:29 |
+| Przed · 04.12.2026 09:07 | Po · 05.12.2026 09:30 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-dowod-22-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-dowod-10-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2F6ee39a04c4161d2f%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+30+listopada+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2F6ee39a04c4161d2f%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+30+listopada+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-01%2F6ee39a04c4161d2f%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+30+listopada+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2Fb2de38f4ad98e955%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nowy+dodatek+lub+pakiet%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23footer-group-heading-2%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2Fb2de38f4ad98e955%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nowy+dodatek+lub+pakiet%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23footer-group-heading-2%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2Fb2de38f4ad98e955%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nowy+dodatek+lub+pakiet%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23footer-group-heading-2%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

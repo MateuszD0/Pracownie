@@ -1,6 +1,6 @@
 <!-- pracownie-monitor:v1 -->
 
-# Odczyty do ponowienia lub sprawdzenia · 2026-12-04
+# Odczyty do ponowienia lub sprawdzenia · 2026-12-05
 
 [← Odprawa dnia](../DASHBOARD.md)
 

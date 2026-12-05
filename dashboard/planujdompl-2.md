@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-11-30 → 2026-12-01**
+**2026-12-04 → 2026-12-05**
 
 **Ten sam projekt:** [Projekt domu PLANUJDOM 072](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**81 zmian w zapisanym zakresie.**
+**78 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -18,46 +18,46 @@ Strony porównania: [1](planujdompl.md) · **2** · [3](planujdompl-3.md) · [4]
 
 [Otwórz stronę źródłową](https://planujdom.pl/)
 
-**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
+**Odczyty:** 04.12.2026 09:07 → 05.12.2026 09:30 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide02) |
-| Zmiany wyglądu · Układ · Współpraca B2B | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Adaptacja i zmiany w projekcie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>40 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów parterowych – wygoda na jednym poziomie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Dowiedz się więcej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide01) |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide03) |
-| Zmiany wyglądu · Układ · Popularne kategorie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Go to last slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide04) |
-| Zmiany wyglądu · Układ · Dodaj do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#swiper-wrapper-2430e93a9835a712) |
-| Zmiany wyglądu · Rozmiar: nagłówek strony | 1280 × <strong>187</strong> px; położenie: 0 px od lewej, 0 px od góry | 1280 × <strong>146</strong> px; położenie: 0 px od lewej, 0 px od góry | [Otwórz stronę](https://planujdom.pl/#view) |
-| Zmiany wyglądu · Układ · Open Projekty domów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9071) |
-| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#splide02) |
-| Zmiany wyglądu · Układ · Dlaczego warto wybrać nasze projekty domów? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów z garażem – wygoda i bezpieczeństwo na co dzień | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Szukaj | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#view) |
-| Zmiany wyglądu · Układ · Open Projekty garaży | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#e-n-menu-dropdown-icon-9072) |
-| Zmiany wyglądu · Układ · 0 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#view) |
-| Zmiany wyglądu · Układ · Projekty domów nowoczesne – dla miłośników współczesnej architektury | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Gotowe projekty domów prosto od architekta | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
-| Zmiany wyglądu · Układ · Projekty domów piętrowych – maksimum przestrzeni na mniejszej działce | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>344 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://planujdom.pl/#content) |
+| Komunikacja sprzedażowa · Baner | <strong>Projektygaraży</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Projektyhal</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Projekty garaży</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
+| Komunikacja sprzedażowa · Baner | <strong>Dodaj do ulubionych</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Następne</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Projekty budynków gospodarczych</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
+| Komunikacja sprzedażowa · Baner | <strong>Wsparcie doradców</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Ulubione</strong> | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Moje konto</strong> | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Kondygnacje</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Współpraca</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>\[jvmaddtowishlist\]</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Powierzchnia</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Bezpieczne zakupy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Projekty budynkówgospodarczych</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Dowiedz się więcej</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>biuro@planujdom.pl</strong> | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Kontakt</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Baner | <strong>Adaptacja</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Poprzednie</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**Odczyty:** 30.11.2026 09:22 → 01.12.2026 11:29 (czas polski).
+**Odczyty:** 04.12.2026 09:07 → 05.12.2026 09:30 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Szukaj | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#view) |
-| Zmiany wyglądu · Układ · Elewacja frontowa | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#elewacja-frontowa) |
-| Zmiany wyglądu · Układ · Next slide | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>41 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#thumb-pg_4691) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>TikTok (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>YouTube (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Negocjuj cenę</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Moje konto</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Pokaż zdjęcie 3</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#gallery-4691) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-01/2026-12-01-2026-12-01t102401.357453-0000-4c09f6ed-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t082603.966867-0000-aa9cc1fb-porownanie.html)
 
 Strony porównania: [1](planujdompl.md) · **2** · [3](planujdompl-3.md) · [4](planujdompl-4.md)
 

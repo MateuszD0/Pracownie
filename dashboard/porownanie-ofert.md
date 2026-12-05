@@ -2,23 +2,15 @@
 
 # Promocje, dodatki i ceny projektu
 
-**2026-12-03 → 2026-12-04**
+**2026-12-04 → 2026-12-05**
 
 [← Dashboard](../DASHBOARD.md)
 
 ## Zmiany warunków promocji
 
-- **dom-projekt.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „KUP TERAZ 5280 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 200 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5480 zł” · 04.12.2026 09:04<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+- **planujdom.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 05.12.2026 09:30<br>[Strona główna](https://planujdom.pl/)
 
-- **dom-projekt.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „Promocja! Oszczędzasz 200 zł” · 04.12.2026 09:04<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
-
-- **horyzont.com · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „Dodatki z rabatem 50%” · 04.12.2026 09:05<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
-
-- **pro-arte.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „RABAT 300 ZŁ” · 04.12.2026 09:07<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
-
-- **pro-arte.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „RABAT 300 ZŁ” · 04.12.2026 09:21<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
-
-- **pro-arte.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „RABAT 300 ZŁ” · 04.12.2026 09:21<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1008/trypolis-7)
+- **planujdom.pl · współpracująca** · Pojawił się komunikat · Oferta<br>Dziś · „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 05.12.2026 09:30<br>[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
 ## Co klient dostaje w cenie projektu
 
@@ -26,11 +18,11 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Porównano położenie na 157 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 35.
+Porównano położenie na 160 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 38.
 
 ## Od baneru do ceny projektu
 
-- **3ddom.pl · współpracująca** · Oferta na stronie głównej<br>Strona główna · „Tak, oczywiście. Każdy gotowy projekt można dostosować do indywidualnych potrzeb na etapie adaptacji projektu. Wszystkie nasze projekty zawierają standardową zgodę na wprowadzanie zmian, dzięki czemu architekt adaptujący może bez problemu nanieść modyfikacje. Jeśli inwestor lub architekt potrzebuje dodatkowej zgody na nietypowe modyfikacje, wystawiamy również bezpłatną pisemną zgodę na zmiany.” · 04.12.2026 09:03<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Dom na Majowej · Nie ustalono, czy kampania obejmuje stały projekt<br>Cena na karcie · Cena bez zmian: 4 199,00 zł netto + VAT<br>[Baner lub komunikat](https://3ddom.pl/#faq-answer-0) · [Stała karta projektu](https://3ddom.pl/produkt/dom-na-majowej/)
+- **3ddom.pl · współpracująca** · Oferta na stronie głównej<br>Strona główna · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 05.12.2026 09:26<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Dom na Majowej · Ten sam kod lub komunikat jest na karcie; zakres niepotwierdzony<br>Komunikat na karcie · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 05.12.2026 09:26<br>Cena na karcie · Cena bez zmian: 4 199,00 zł netto + VAT<br>[Baner lub komunikat](https://3ddom.pl/#formularz) · [Komunikat na karcie](https://3ddom.pl/produkt/dom-na-majowej/#formularz) · [Stała karta projektu](https://3ddom.pl/produkt/dom-na-majowej/)
 
 Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochodzi z osobnego pomiaru.
 
@@ -47,9 +39,9 @@ Każdy wpis podaje warunki widoczne w cytacie. Skan sprawdza stronę główną, 
 
 - [Wpisy 1–10 · 3ddom.pl, archipelag.pl, dom-projekt.pl, domdlaciebie.com.pl, domywstylu.pl](porownanie-ofert-register-1.md)
 - [Wpisy 11–20 · e-domy.pl, horyzont.com, housecollection.pl, mgprojekt.com.pl](porownanie-ofert-register-2.md)
-- [Wpisy 21–30 · modernhouse-projekty.pl, pracowniaprojektowa.info, pro-arte.pl, sej-pro.pl](porownanie-ofert-register-3.md)
-- [Wpisy 31–40 · domoweklimaty.pl, mtmstyl.com.pl, skahus.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-register-4.md)
-- [Wpisy 41–43 · studioatrium.pl](porownanie-ofert-register-5.md)
+- [Wpisy 21–30 · modernhouse-projekty.pl, planujdom.pl, pracowniaprojektowa.info, pro-arte.pl](porownanie-ofert-register-3.md)
+- [Wpisy 31–40 · pro-arte.pl, sej-pro.pl, domoweklimaty.pl, mtmstyl.com.pl, skahus.pl, slonecznedomy.pl](porownanie-ofert-register-4.md)
+- [Wpisy 41–46 · slonecznedomy.pl, studioatrium.pl](porownanie-ofert-register-5.md)
 
 ## Tydzień do tygodnia
 
@@ -57,17 +49,17 @@ Każda pracownia liczy się raz w danym wierszu i tygodniu. Po ukośniku podano 
 
 ### Współpracujące z nami
 
-| Liczba pracowni | 2026-11-21 – 2026-11-27 (7/7 dni) | 2026-11-28 – 2026-12-04 (7/7 dni) |
+| Liczba pracowni | 2026-11-22 – 2026-11-28 (7/7 dni) | 2026-11-29 – 2026-12-05 (7/7 dni) |
 | --- | ---: | ---: |
-| Obniżka ceny projektu | 7 / 44 | 7 / 46 |
-| Podwyżka ceny projektu | 1 / 44 | 17 / 46 |
+| Obniżka ceny projektu | 2 / 44 | 8 / 46 |
+| Podwyżka ceny projektu | 0 / 44 | 17 / 46 |
 | Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 1 / 67 | 0 / 67 |
 | Zmiana treści przy tych samych odczytanych warunkach | 0 / 69 | 0 / 69 |
 | Zmiana warunków dodatku na karcie projektu | 0 / 62 | 0 / 61 |
 
 ### Niewspółpracujące z nami
 
-| Liczba pracowni | 2026-11-21 – 2026-11-27 (7/7 dni) | 2026-11-28 – 2026-12-04 (7/7 dni) |
+| Liczba pracowni | 2026-11-22 – 2026-11-28 (7/7 dni) | 2026-11-29 – 2026-12-05 (7/7 dni) |
 | --- | ---: | ---: |
 | Obniżka ceny projektu | 1 / 26 | 1 / 27 |
 | Podwyżka ceny projektu | 1 / 26 | 4 / 27 |
@@ -77,5 +69,5 @@ Każda pracownia liczy się raz w danym wierszu i tygodniu. Po ukośniku podano 
 
 [Pracownie, daty i źródła · wpisy 1–30](porownanie-ofert-tydzien-1.md)
 
-[Pracownie, daty i źródła · wpisy 31–41](porownanie-ofert-tydzien-2.md)
+[Pracownie, daty i źródła · wpisy 31–36](porownanie-ofert-tydzien-2.md)
 

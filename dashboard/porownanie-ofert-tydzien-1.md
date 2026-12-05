@@ -8,6 +8,8 @@
 
 - **dom-projekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>5 480,00 zł → 5 280,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
+- **dominanta.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-05 · Współpracujące z nami<br>5 300,00 zł → 5 035,00 zł<br>[Źródło](https://www.dominanta.pl/projekty-domow/lolek-ii-n)
+
 - **domywstylu.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
 
 - **eg-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>5 949,00 zł → 5 699,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
@@ -61,5 +63,3 @@
 - **myhome.eco · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Niewspółpracujące z nami<br>5 600,00 zł brutto → 6 300,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)
 
 - **projektstodola.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-11-30 · Niewspółpracujące z nami<br>7 550,00 zł brutto → 8 100,00 zł brutto<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
-
-- **archstodola.pl · współpracująca** · Obniżka ceny projektu<br>2026-11-21 · Współpracujące z nami<br>4 800,00 zł → 4 300,00 zł<br>[Źródło](https://archstodola.pl/stodola-chalet-p-14.html)

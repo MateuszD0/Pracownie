@@ -4,174 +4,77 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-04 → 2026-12-05**
+**2026-12-05 → 2026-12-06**
 
 **Ten sam projekt:** [Projekt domu PLANUJDOM 072](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**78 zmian w zapisanym zakresie.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
-
-Strony porównania: **1** · [2](planujdompl-2.md) · [3](planujdompl-3.md) · [4](planujdompl-4.md)
 
 ## Strona główna
 
 [Otwórz stronę źródłową](https://planujdom.pl/)
 
-**Odczyty:** 04.12.2026 09:07 → 05.12.2026 09:30 (czas polski).
+**Odczyty:** 05.12.2026 09:30 → 06.12.2026 15:01 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-05%2Fplanujdom.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fplanujdom.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;</strong> | [Otwórz stronę](https://planujdom.pl/) |
-| Dodatki i pakiety · Baner | <strong>możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Dodatki i pakiety · Baner | <strong>Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Dodatki i pakiety · Nagłówek | Nie odnotowano w tym odczycie | <strong>Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
-| Dodatki i pakiety · Baner | <strong>Nasze projekty domów piętrowych łączą nowoczesną architekturę z praktycznymi rozwiązaniami, takimi jak przestronne sypialnie z garderobami, dodatkowe łazienki na piętrze czy miejsce na domowe biuro. To bardzo dobry wybór</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Warunki oferty · Baner | <strong>Darmowa dostawa</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Warunki oferty · Baner | <strong>14 dni na zwrot</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Powierzchnia Kondygnacje Pokaż filtry</strong> | [Otwórz stronę](https://planujdom.pl/#:~:text=Powierzchnia%20Kondygnacje%20Poka%C5%BC%20filtry) |
-| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Dowiedz się więcej o adaptacji projektu</strong> | [Otwórz stronę](https://planujdom.pl/#:~:text=Dowiedz%20si%C4%99%20wi%C4%99cej%20o%20adaptacji%20projektu) |
-| Funkcjonalności · Opcja na stronie | <strong>Next slide</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Dowiedz się więcej o adaptacji projektu</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>YouTube (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Koszyk, liczba produktów: 0</strong> | [Otwórz stronę](https://planujdom.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Dowiedz się więcej o współpracy B2B</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Facebook (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>TikTok (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Powierzchnia Kondygnacje Pokaż filtry</strong> | [Otwórz stronę](https://planujdom.pl/#main) |
-| Komunikacja sprzedażowa · Baner | <strong>Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawienia możliwości partnerstwa biznesowego. M</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Wynik sprawdzenia oferty:** Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://planujdom.pl/): WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;
-- [Sprawdzona strona](https://planujdom.pl/) · 05.12.2026 09:30 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) · 05.12.2026 09:30 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/) · 05.12.2026 09:43 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) · 05.12.2026 09:43 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/?promocja=1) · 05.12.2026 09:43 · odczyt poprawny
-
-Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
-
-</details>
-
-<details><summary>Rozwinięte teksty — do 600 znaków; pełna treść w plikach raportu</summary>
-
-**Baner**
-
-**Było:** Nasze projekty domów piętrowych łączą nowoczesną architekturę z praktycznymi rozwiązaniami, takimi jak przestronne sypialnie z garderobami, dodatkowe łazienki na piętrze czy miejsce na domowe biuro. To bardzo dobry wybór dla rodzin planujących dłuższą perspektywę zamieszkania i potrzebujących większej ilości pokoi.
-
-**Jest:** brak
-
-**Baner**
-
-**Było:** Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawienia możliwości partnerstwa biznesowego. My również ze swojej strony jesteśmy w stanie zaproponować warunki współpracy.
-
-**Jest:** brak
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-5-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 04.12.2026 09:07 | Po · 05.12.2026 09:30 |
+| Przed · 05.12.2026 09:30 | Po · 06.12.2026 15:01 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-5-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (223) — nie są ustaloną zmianą oferty</summary>
+### Grafika i wygląd — różnica do obejrzenia
 
-- Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
-- Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
-- Treść opinii klienta; nie jest deklaracją warunków oferty pracowni.
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
-- Ten sam tekst dodano i usunięto przy innym kluczu lub kontekście formularza; nie potwierdzono zmiany oferty.
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Przykłady z zapisów:
+Porównanie: 05.12.2026 09:30 → 06.12.2026 15:01 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-- Takie rozwiązanie pozwala odciążyć parter i piętro z funkcji gospodarczych, dzięki czemu strefy mieszkalne pozostają bardziej przestronne i… → brak
-- brak → projekty domów z piwnicą
-- brak → Bardzo profesjonalna obsługa. Architekt z dużą wiedzą i doświadczeniem
+[Otwórz stronę](https://planujdom.pl/)
 
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-38-po.jpg)
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-**Odczyty:** 04.12.2026 09:07 → 05.12.2026 09:30 (czas polski).
+**Odczyty:** 05.12.2026 09:30 → 06.12.2026 15:02 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-05%2Fplanujdom.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fplanujdom.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| Warunki oferty · Warunki zakupu | Nie odnotowano w tym odczycie | <strong>https://schema.org/InStock</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| Funkcjonalności · Opcja na stronie | <strong>Lustrzane odbicie</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| Funkcjonalności · Opcja na stronie | <strong>Next slide</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Odbicie lustrzane</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#:~:text=Odbicie%20lustrzane) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Facebook (otwiera się w nowej karcie)</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Koszyk, liczba produktów: 0</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Wynik sprawdzenia oferty:** Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://planujdom.pl/projekty-domow/projekt-domu-d-072/): WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;
-- [Sprawdzona strona](https://planujdom.pl/) · 05.12.2026 09:30 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) · 05.12.2026 09:30 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/) · 05.12.2026 09:43 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) · 05.12.2026 09:43 · odczyt poprawny
-- [Sprawdzona strona](https://planujdom.pl/projekty-domow/?promocja=1) · 05.12.2026 09:43 · odczyt poprawny
-
-Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-6-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-6-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 04.12.2026 09:07 | Po · 05.12.2026 09:30 |
+| Przed · 05.12.2026 09:30 | Po · 06.12.2026 15:02 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (109) — nie są ustaloną zmianą oferty</summary>
+### Grafika i wygląd — różnica do obejrzenia
 
-- Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
-- Ten sam tekst dodano i usunięto przy innym kluczu lub kontekście formularza; nie potwierdzono zmiany oferty.
-- Różnica podstawowej kontrolki interfejsu; nie ustalono nowej funkcjonalności.
-- Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Przykłady z zapisów:
+Porównanie: 05.12.2026 09:30 → 06.12.2026 15:02 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-- Tylna → brak
-- Dodaj do ulubionych → brak
-- brak → Pokrycie dachu: blachodachówka
+[Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-39-po.jpg)
 
-</details>
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
-
-Strony porównania: **1** · [2](planujdompl-2.md) · [3](planujdompl-3.md) · [4](planujdompl-4.md)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-porownanie.html)
 

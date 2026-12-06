@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-04 → 2026-12-05**
+**2026-12-05 → 2026-12-06**
 
 **Ten sam projekt:** [Sava B](https://www.slonecznedomy.pl/projekty/sava-b)
 
@@ -16,9 +16,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.slonecznedomy.pl/)
 
-**Odczyty:** 04.12.2026 09:08 → 05.12.2026 09:31 (czas polski).
+**Odczyty:** 05.12.2026 09:31 → 06.12.2026 15:03 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-05%2Fslonecznedomy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.slonecznedomy.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fslonecznedomy.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.slonecznedomy.pl%2F%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
@@ -26,26 +26,26 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.slonecznedomy.pl/projekty/sava-b)
 
-**Odczyty:** 04.12.2026 09:08 → 05.12.2026 09:31 (czas polski).
+**Odczyty:** 05.12.2026 09:31 → 06.12.2026 15:03 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-05%2Fslonecznedomy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.slonecznedomy.pl%2Fprojekty%2Fsava-b%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fslonecznedomy.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.slonecznedomy.pl%2Fprojekty%2Fsava-b%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-<details><summary>Obserwacje pomocnicze (9) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (18) — nie są ustaloną zmianą oferty</summary>
 
 - Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
 - Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
 
 Przykłady z zapisów:
 
-- (Projekty domów z poddaszem użytkowym) → brak
-- PROJEKT DOMU SAVA B (Projekty domów z poddaszem użytkowym) → brak
-- (Projekty domów z poddaszem użytkowym) → brak
+- brak → (Projekty domów z poddaszem użytkowym)
+- brak → PROJEKT DOMU SAVA B (Projekty domów z poddaszem użytkowym)
+- brak → PROJEKT DOMU SAVA B
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-porownanie.html)
 

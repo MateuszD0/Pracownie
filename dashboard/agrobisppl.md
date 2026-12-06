@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-04 → 2026-12-05**
+**2026-12-05 → 2026-12-06**
 
 **Ten sam projekt:** [WB-0016](https://www.agrobisp.pl/cgi-bin/store?action=display&item=433)
 
@@ -16,7 +16,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.agrobisp.pl/cgi-bin/store)
 
-**Odczyty:** brak odczytu → 05.12.2026 19:23 (czas polski).
+**Odczyty:** brak odczytu → 06.12.2026 14:57 (czas polski).
 
 **Niepełny zakres porównania**
 
@@ -24,9 +24,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.agrobisp.pl/cgi-bin/store?action=display&item=433)
 
-**Odczyty:** brak odczytu → 05.12.2026 19:24 (czas polski).
+**Odczyty:** brak odczytu → 06.12.2026 14:58 (czas polski).
 
 **Niepełny zakres porównania**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-porownanie.html)
 

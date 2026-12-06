@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE EKOLOGICZNE OGRZEWANIE DOMU JEST NAJTAŃSZE”. | Do sprawdzenia |
-| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE SĄ ZALETY PŁYTY GAZOWEJ BEZPŁOMIENIOWEJ W KUCHNI”. | Do sprawdzenia |
-| kreodom.pl · 2026-11-27 | „18 listopada 2026” → „26 listopada 2026”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-11-27 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| dobredomy.pl · 2026-11-27 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-11-27 | Nowa promocja w komunikacji: „Promocja do –1000 zł na wybrane projekty” | Sprawdzono w serwisie |
-| 3ddom.pl · 2026-11-27 | Zmiana komunikatu oferty: „Promocja od 21.11.2026 koniec za” → „Promocja od 23.11.2026 koniec za” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-11-26 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
-| studioatrium.pl · 2026-11-26 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-11-26 | Zmiana komunikatu oferty: „RABAT 250” → „RABAT 750” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-11-26 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 25-11-2026”. W sprawdzonym serwisie znaleziono również: „RABAT 750” | Do sprawdzenia |
-| studioatrium.pl · 2026-11-26 | Nie odnotowano wcześniejszego komunikatu: „RABAT 450”. W sprawdzonym serwisie znaleziono również: „RABAT 750” | Do sprawdzenia |
-| projektyka.pl · 2026-11-26 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-26 | Nowy kod rabatowy: „Kod rabatowy: BLACK8” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-26 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-11-26 | Nowa promocja w komunikacji: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem AI Brumar. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dowiedz się więcej”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | Pojawił się komunikat: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | „300” → „normalny (400)”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „SPRAWDŹ PROMOCJĘ”. | Do sprawdzenia |
+| dompp.pl · 2026-11-28 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-11-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| 3ddom.pl · 2026-11-28 | Zmiana komunikatu oferty: „Promocja od 23.11.2026 koniec za” → „Promocja od 25.11.2026 koniec za” | Sprawdzono w serwisie |
+| projektdomudo100m2.pl · 2026-11-27 | Nowy kod rabatowy: „KOD RABATOWY BF20 Dotknij, aby skopiować” | Sprawdzono w serwisie |
+| projektdomudo100m2.pl · 2026-11-27 | Nowa promocja w komunikacji: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
+| projektdomudo100m2.pl · 2026-11-27 | Nie odnotowano wcześniejszego komunikatu: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz sw…”. W sprawdzonym serwisie znaleziono również: „KOD RABATOWY” | Do sprawdzenia |
+| opprojekt.com.pl · 2026-11-27 | Pojawił się komunikat: „Nowoczesny i funkcjonalny dom parterowy – poznaj Projekt Mila, nowość w naszej bazie! 27 listopada 2026 Zapraszamy do wyboru Projektu Mila i zrealizowania swoich marzeń o własnym,…”. | Potwierdzono ponownym odczytem |

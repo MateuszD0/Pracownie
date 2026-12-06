@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | Nowy dodatek lub pakiet: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-05 | Pojawił się komunikat: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?”. | Zaobserwowana zmiana |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
-| domywstylu.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-12-05 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-05 | Pojawił się komunikat: „Актуальный 1xBet Промокод 2026 — Бонус до 32 500 руб”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „projekty w promocji »” | Sprawdzono w serwisie |
-| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-05 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| alexanderstudio.pl · 2026-12-05 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
-| alexanderstudio.pl · 2026-12-05 | Nowa promocja w komunikacji: „Promocja od 2026-12-04, koniec za:” | Sprawdzono w serwisie |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| mgprojekt.com.pl · 2026-12-05 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „Barlow” → „"HZ Barlow"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „"Barlow Condensed"” → „"HZ Barlow Condensed"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | „"Barlow Semi Condensed"” → „"HZ Barlow Semi Condensed"”. | Zaobserwowana zmiana |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Parametry”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Termoizolacja”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Orientacja”. | Do sprawdzenia |

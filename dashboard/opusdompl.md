@@ -24,13 +24,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Zadwoń</strong>: 694 220 780 | <strong>Zadzwoń</strong>: 694 220 780 | [Otwórz stronę](https://opusdom.pl/#page) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-17-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-17-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 05.12.2026 09:30 | Po · 06.12.2026 15:01 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-17-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-17-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -51,13 +51,13 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 | Zmiany wyglądu · Układ · Idź do slajdu 5 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>77 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://opusdom.pl/produkt/ami-ii/#content) |
 | Zmiany wyglądu · Układ · Idź do slajdu 6 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>77 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://opusdom.pl/produkt/ami-ii/#content) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-22-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-22-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 05.12.2026 09:30 | Po · 06.12.2026 15:01 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-dowod-22-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-dowod-22-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -81,5 +81,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-porownanie.html)
 

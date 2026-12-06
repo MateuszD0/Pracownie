@@ -45,7 +45,7 @@ Strony porównania: [1](e-domypl.md) · **2**
 | Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Wysokość budynku</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
 | Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Koszt budowy</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t135736.011405-0000-4cdba1d9-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-porownanie.html)
 
 Strony porównania: [1](e-domypl.md) · **2**
 

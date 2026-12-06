@@ -16,7 +16,7 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Porównano położenie na 152 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 40.
+Porównano położenie na 153 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 40.
 
 ## Od baneru do ceny projektu
 

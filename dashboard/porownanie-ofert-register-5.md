@@ -4,16 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-06
+2026-12-07
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 06.12.2026 15:03<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 07.12.2026 17:25<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 06.12.2026 15:17<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 07.12.2026 17:25<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 06.12.2026 15:03<br>[Strona główna](https://www.studioatrium.pl/#footer)
+- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 07.12.2026 17:31<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-400/#page-main)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 06.12.2026 15:03<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 07.12.2026 17:20<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 06.12.2026 15:17<br>[Strona warunków](https://www.studioatrium.pl/dodatki/#footer)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 07.12.2026 17:20<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 06.12.2026 15:17<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-black-week/#footer)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 07.12.2026 17:34<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
+
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 07.12.2026 17:20<br>[Strona główna](https://www.studioatrium.pl/#footer)
+
+- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 07.12.2026 17:20<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
+
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 07.12.2026 17:35<br>[Strona warunków](https://www.studioatrium.pl/dodatki/#footer)
+
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 07.12.2026 17:35<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-black-week/#footer)

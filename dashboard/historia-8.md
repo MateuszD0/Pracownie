@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| dompp.pl · 2026-12-03 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Zaplanuj ocieplenie domu z darmowym konfiguratorem Termo Organiki”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Domy parterowe 48 projektów” → „Projekty domów parterowych 48 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty domów w promocji”. W sprawdzonym serwisie znaleziono również: „Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach.” | Do sprawdzenia |
-| teaprojekt.pl · 2026-12-02 | „Nowoczesna stodoła 32 projekty” → „Projekty domów nowoczesna stodoła 32 projekty”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Biuro architektoniczne TeA Projekt”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Tanie w budowie 36 projektów” → „Projekty domów tanich w budowie 36 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Domy piętrowe 18 projektów” → „Projekty domów piętrowych 18 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Stodoła z garażem 20 projektów” → „Projekty domów nowoczesna stodoła z garażem 20 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | Pojawił się komunikat: „Gotowe projekty domów TeA Projekt”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Kod rabatowy: BLACK8”. W sprawdzonym serwisie znaleziono również: „W PROMOCJI” | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesna odsłona LA PALMY”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Małe domy z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Poluj na okresowe promocje” | Sprawdzono w serwisie |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Kup w promocji” | Sprawdzono w serwisie |
-| myhome.eco · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja!”. | Do sprawdzenia |
-| modernhouse-projekty.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-04 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-04 | Nowy dodatek lub pakiet: „KOSZTORYS BUDOWLANY I PRZEDMIAR ROBÓT” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
+| domenadom.pl · 2026-12-04 | „Domena 171 C2NOWOŚĆ” → „Domena 171 C”. | Potwierdzono ponownym odczytem |
+| domenadom.pl · 2026-12-04 | „Domena 171 CNOWOŚĆ” → „Domena 171 C5”. | Potwierdzono ponownym odczytem |
+| domenadom.pl · 2026-12-04 | „Domena 171 C5NOWOŚĆ” → „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| dom-projekt.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-04 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-04 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „LENS 2 C projekt domu mieszkalnego”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-03 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |

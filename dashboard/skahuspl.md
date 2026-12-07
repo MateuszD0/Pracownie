@@ -4,33 +4,33 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-05 → 2026-12-06**
+**2026-12-06 → 2026-12-07**
 
 **Ten sam projekt:** [Dom jednorodzinny parterowy z antresolą KRZNA 49C](https://skahus.pl/produkt/dom-jednorodzinny-parterowy-z-antresola-krzna-49c/)
 
-**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://skahus.pl/)
+[Otwórz stronę źródłową](https://skahus.pl)
 
-**Odczyty:** 05.12.2026 09:31 → 06.12.2026 15:03 (czas polski).
+**Odczyty:** brak odczytu → brak odczytu (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fskahus.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2F%0A%0AOpis%3A)
+**Brak odczytu**
 
-**Bez zmian w zapisanej komunikacji**
+Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://skahus.pl/produkt/dom-jednorodzinny-parterowy-z-antresola-krzna-49c/)
 
-**Odczyty:** 05.12.2026 09:31 → 06.12.2026 15:03 (czas polski).
+**Odczyty:** 06.12.2026 15:03 → brak odczytu (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-06%2Fskahus.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2Fprodukt%2Fdom-jednorodzinny-parterowy-z-antresola-krzna-49c%2F%0A%0AOpis%3A)
+**Brak odczytu**
 
-**Bez zmian w zapisanej komunikacji**
+Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-porownanie.html)
 

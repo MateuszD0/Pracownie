@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-06
+2026-12-07
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 06.12.2026 15:01<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 07.12.2026 17:17<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 06.12.2026 15:01<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 07.12.2026 17:17<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 06.12.2026 15:13<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 07.12.2026 17:17<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 06.12.2026 15:13<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 07.12.2026 17:17<br>[Strona warunków](https://housecollection.pl/#content)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 06.12.2026 15:01<br>[Strona główna](https://planujdom.pl/)
+- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 4 do 10 grudnia 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 07.12.2026 17:31<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
 
-- **planujdom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 06.12.2026 15:02<br>[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 07.12.2026 17:18<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 06.12.2026 15:15<br>[Strona warunków](https://planujdom.pl/projekty-domow/?promocja=1)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 07.12.2026 17:18<br>[Karta projektu](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **pracowniaprojektowa.info · współpracująca** · BLACK WEEK · Strona główna<br>Zakres · NA PROJEKT DOMU / NA PROJEKT GARAŻU<br>Termin · 30.11.2026<br>„20.11.2026-30.11.2026 BLACK WEEK - 500 PLN RABATU NA PROJEKT DOMU, 200 PLN RABATU NA PROJEKT GARAŻU” · 06.12.2026 15:02<br>[Strona główna](https://www.pracowniaprojektowa.info/#contId%3A1496932650886%2CmodId%3A106%2CmodInst%3A32333)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 07.12.2026 17:31<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **pro-arte.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 06.12.2026 15:02<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 07.12.2026 17:31<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 06.12.2026 15:16<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
+- **planujdom.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 07.12.2026 17:19<br>[Strona główna](https://planujdom.pl/)

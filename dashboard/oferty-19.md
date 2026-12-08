@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| postawdom24.pl | Cena promocyjna 3 370,00 zł | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) |
 | postawdom24.pl | Cena promocyjna 3 980,00 zł | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) |
 | postawdom24.pl | Cena promocyjna 3 430,00 zł | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) |
 | postawdom24.pl | Cena promocyjna 4 330,00 zł | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) · [Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | profesjonalne-projekty-domow.pl | //profesjonalne-projekty-domow.pl/\_cms/view/13/kosztorysowanie-robot-budowlanych-.html · https://static1.redcart.pl/templates/images/rotators/4962/1792417380-slider1792417380.jpg | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://profesjonalne-projekty-domow.pl/) |
 | profesjonalne-projekty-domow.pl | Poproś o bezpłatną symulację kredytową. | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:27<br>[Źródło](https://profesjonalne-projekty-domow.pl/) · [Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |
 | profesjonalne-projekty-domow.pl | Poproś o bezpłatną analizę Twojej działki i wyboru projektu. | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:27<br>[Źródło](https://profesjonalne-projekty-domow.pl/) · [Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |
+| profesjonalne-projekty-domow.pl | Poproś o kupon rabatowy | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html) |

@@ -33,13 +33,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2 | Projekt domu BW-<strong>49</strong> <strong>war.6</strong> <strong>z garażem lub bez</strong> - Pow. użytkowa <strong>106</strong>,<strong>60 m2</strong> | Projekt domu BW-<strong>39</strong> <strong>wariant</strong> <strong>4</strong> - Pow. użytkowa <strong>85</strong>,<strong>20m2</strong> | [Otwórz stronę](https://postawdom24.pl/#354) |
 | Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10 | Projekt domu BW-<strong>39</strong> - Pow. użytkowa <strong>72</strong>,<strong>40m2</strong> | Projekt domu BW-<strong>49 wariant 8</strong> - Pow. użytkowa <strong>99</strong>,<strong>10</strong> | [Otwórz stronę](https://postawdom24.pl/#312) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-28-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 07.12.2026 17:19 | Po · 08.12.2026 18:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-28-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-28-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -75,17 +75,17 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 | --- | --- | --- | --- |
 | Funkcjonalności · Opcja na stronie · Karta projektu · Dodaj do koszyka | <strong>Dodaj do koszyka</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://postawdom24.pl/pl/basket) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-14-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-13-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-13-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 07.12.2026 17:33 | Po · 08.12.2026 18:40 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-14-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-13-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-porownanie.html)
 

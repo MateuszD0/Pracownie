@@ -35,17 +35,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Funkcjonalny dom parterowy</strong> | [Otwórz stronę](https://domy21.pl/projekty/stodoly/#page-shop) |
 | Komunikacja sprzedażowa · Opis i argumenty oferty | Powierzchnia użytkowa: <strong>112</strong>,<strong>31</strong> m2 | Powierzchnia użytkowa: <strong>106</strong>,<strong>91</strong> m2 | [Otwórz stronę](https://domy21.pl/projekty/stodoly/#page-shop) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-22-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-21-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-21-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 07.12.2026 17:17 | Po · 08.12.2026 18:24 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-22-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-21-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-21-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-porownanie.html)
 

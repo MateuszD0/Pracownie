@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl | W cenie | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Zamów bezpłatną analizę +48 577 667 541 | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 06.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
 | skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 06.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | slonecznedomy.pl | Kosztorys uproszczony | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | W projekcie zaprojektowano wentylację grawitacyjną. Możliwość zmiany na wentylację mechaniczną z rekuperatorem po zakupie dodatku do projektu (patrz dodatki do projektu). | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://sprytnaoaza.pl/) |
+| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://sprytnaoaza.pl/) |

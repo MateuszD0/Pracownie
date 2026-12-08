@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://sprytnaoaza.pl/) |
 | sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
 | studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | Zarejestruj się i korzystaj z dogodnych narzędzi wszędzie gdzie jesteś. Będziemy także zawiadamiać Cię o rabatach i promocjach. Dodatkowo otrzymujesz od nas 100 zł na zakup projektu domu. | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://www.studioatrium.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach. | Obecna w zapisie · 08.12.2026 18:28<br>[Źródło](https://teaprojekt.pl/) |

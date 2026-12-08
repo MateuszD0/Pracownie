@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| modernhouse-projekty.pl | Kosztorys | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Szczegółowy kosztorys inwestorski | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Kosztorysy MODERN HOUSE aktualizowane są dwa razy do roku a podane koszty budowy są wartościami netto. | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | W kosztorysach domów MODERN HOUSE nie uwzględniamy elementów wykończeniowych na elewacji takich jak np. okładzin drewnianych, kamiennych czy płyt betonowych. Zakładamy ocieplenie ścian styropianem i wykończenie tynkiem, wiedząc, że każdy może chcieć zrealizować swój dom według odmiennych upodobań. | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | moj-dom-projekty.pl | Szacunkowy koszt budowy w stanie deweloperskim: 554 000 PLN Szacunkowy koszt stanu surowego zamknietego: 398 880 PLN Koszty nie obejmują budowy piwnicy. Podane koszty są szacunkowe i nie mogą zastąpić rzeczywistego kosztorysu. | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://www.moj-dom-projekty.pl/projekt/A-154/bale) |
 | mtmstyl.com.pl | Bezpłatna ANALIZA DZIAŁKI | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](http://www.mtmstyl.com.pl/) |
 | mtmstyl.com.pl | Atrakcyjne PROMOCJE | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](http://www.mtmstyl.com.pl/) |
+| mtmstyl.com.pl | Bezpłatna WYSYŁKA W 24H | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](http://www.mtmstyl.com.pl/) |

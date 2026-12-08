@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| pollio.pl | Zgłoś działkę do bezpłatnej analizy | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Projekt budowlany i adaptacja: 0 zł w cenie generalnego wykonawstwa | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Pełna elastyczność materiałowa dla inwestora: Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego (np. silikaty, beton komórkowy, wełnę drzewną, okna aluminiowe) — nasi inżynierowie bezpłatnie uwzględnią Twoje wytyczne w kosztorysie budowy. | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://pollio.pl/) |
 | pollio.pl | Pozwolenie na budowę: W cenie obsługi | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://pollio.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | postawdom24.pl | Cena promocyjna 3 570,00 zł | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) · [Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
 | postawdom24.pl | Cena promocyjna 3 770,00 zł | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) · [Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
 | postawdom24.pl | Cena promocyjna 3 630,00 zł | Obecna w zapisie · 08.12.2026 18:26 · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) · [Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
+| postawdom24.pl | Cena promocyjna 3 370,00 zł | Obecna w zapisie · 08.12.2026 18:26<br>[Źródło](https://postawdom24.pl/) |

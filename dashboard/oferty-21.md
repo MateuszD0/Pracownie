@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektdomudo100m2.pl | Czy muszę kupić projekt, aby wcześniej sprawdzić kosztorys? | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Porównaj projekty od 76 do 145 m², wybierz odpowiedni metraż, dach i wariant, zobacz prawdziwe realizacje i sprawdź kosztorys. Wszystko, czego potrzebujesz do wyboru projektu, znajdziesz w jednym miejscu. | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Zobacz kosztorysy budowy | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | CENA 30 zł za kompletny pakiet | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://www.projektdomudo100m2.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektydomow.redcart.pl | Rzetelny kosztorys budowlany pomaga zaplanować budżet inwestycji, porównać oferty wykonawców i kontrolować wydatki na każdym etapie realizacji. Oferujemy kosztorysowanie robót budowlanych dla domów jednorodzinnych oraz innych inwestycji, a także doradztwo w zakresie szacowania i planowania kosztów budowy. Przygotowujemy kosztorysy, które wspierają inwestorów już na etapie wyboru projektu i planow… | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://projektydomow.redcart.pl/) |
 | projektydomow.redcart.pl | Unikalna usługa: koncepcja kosztorysowa | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://projektydomow.redcart.pl/) |
 | projektydomow.redcart.pl | Koncepcja kosztorysowa łączy koncepcję architektoniczną z przedmiarem robót budowlanych, co pozwala już na wczesnym etapie inwestycji oszacować przewidywane koszty budowy. Dzięki temu inwestor może poznać przybliżoną wartość inwestycji, jej skalę i podstawowe parametry jeszcze przed zleceniem pełnego projektu budowlanego, który bywa kosztowny i czasochłonny. To rozwiązanie dla osób, które chcą og… | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://projektydomow.redcart.pl/) |
+| projektydomow.redcart.pl | //profesjonalne-projekty-domow.pl/\_cms/view/13/kosztorysowanie-robot-budowlanych-.html · https://static1.redcart.pl/templates/images/rotators/4962/1792417380-slider1792417380.jpg | Obecna w zapisie · 08.12.2026 18:27<br>[Źródło](https://projektydomow.redcart.pl/) |

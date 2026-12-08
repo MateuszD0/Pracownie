@@ -20,7 +20,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | galeriadomow.pl | więcej o dodatkach » | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html) |
 | gutarchitektura.pl | KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024) | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
 | gutarchitektura.pl | Zamów kosztorys - cena 600 zł | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
-| hbstudio.pl | Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamówienia który znajduje się na naszej stronie internetowej. Przy zamawianiu projektu prosimy Państwa o podanie: imienia i nazwiska (bądź nazwy firmy; ulicy, numeru domu, kodu pocztow… | Obecna w zapisie · 08.12.2026 18:24<br>[Źródło](https://hbstudio.pl/) |
 | hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 06.12.2026 15:00<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
 | hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | horyzont.com | Dodatki z rabatem 50% | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://horyzont.com/projekty-domow/erni-2) |
 | horyzont.com | Dodatki z rabatem | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://horyzont.com/projekty-domow/erni-2) |
 | kbprojekt.pl | \* gwiazdką są oznaczone w parametrach projektu zmiany nieistotne, które nie wymagają przeprojektowania do pozwolenia zamiennego. Do każdego projektu dołączamy bezpłatną zgodę na wprowadzanie zarówno zmian istotnych jak i nieistotnych. | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://www.kbprojekt.pl/projekty-domow/projekt-domu-ragon-dm-6912) |
+| kbprojekt.pl | Darmowe dodatki do projektu | Obecna w zapisie · 08.12.2026 18:25<br>[Źródło](https://www.kbprojekt.pl/projekty-domow/projekt-domu-ragon-dm-6912) |

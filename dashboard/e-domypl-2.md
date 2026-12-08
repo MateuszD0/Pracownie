@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-05 → 2026-12-06**
+**2026-12-07 → 2026-12-08**
 
 **Ten sam projekt:** [E-268a Dom parterowy na planie kwadratu](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
-**38 zmian w zapisanym zakresie.**
+**28 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -18,34 +18,23 @@ Strony porównania: [1](e-domypl.md) · **2**
 
 [Otwórz stronę źródłową](https://www.e-domy.pl/)
 
-**Odczyty:** 05.12.2026 09:28 → 06.12.2026 14:59 (czas polski).
+**Odczyty:** 07.12.2026 17:17 → 08.12.2026 18:24 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner | <strong>Powierzchnia zabudowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
-| Komunikacja sprzedażowa · Baner | <strong>czytaj dalej</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
-| Komunikacja sprzedażowa · Baner | <strong>Minimalne wymiary działki</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
-| Komunikacja sprzedażowa · Baner | <strong>Dom o tradycyjnej bryle</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
-| Komunikacja sprzedażowa · Baner | <strong>Koszt budowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
-| Komunikacja sprzedażowa · Baner | <strong>Funkcjonalny dom parterowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Cena projektu</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Koszt budowy</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Powierzchnia użytkowa</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-**Odczyty:** 05.12.2026 09:28 → 06.12.2026 14:59 (czas polski).
+**Odczyty:** 07.12.2026 17:17 → 08.12.2026 18:24 (czas polski).
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Powierzchnia zabudowy</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Minimalne wymiary działki</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Cena projektu</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Powierzchnia użytkowa</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Nowość</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide03) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Wysokość budynku</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
-| Komunikacja sprzedażowa · Baner · Karta projektu · Co zawiera zakupiony projekt i w jakiej formie go otrzymam? | Nie odnotowano w tym odczycie | <strong>Koszt budowy</strong> | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#splide03-slide01) |
+Pozostałe strony tego porównania zawierają 2 różnic tej strony; użyj numerów stron powyżej.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-06/2026-12-06-2026-12-06t181048.417217-0000-acce22d2-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-porownanie.html)
 
 Strony porównania: [1](e-domypl.md) · **2**
 

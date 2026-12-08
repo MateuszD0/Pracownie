@@ -6,6 +6,8 @@
 
 - **archeton.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>3 990,00 zł → 3 640,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
 
+- **archipelag.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-08 · Współpracujące z nami<br>6 900,00 zł → 5 520,00 zł<br>[Źródło](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
+
 - **dom-projekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>5 480,00 zł → 5 280,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
 - **dominanta.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-05 · Współpracujące z nami<br>5 300,00 zł → 5 035,00 zł<br>[Źródło](https://www.dominanta.pl/projekty-domow/lolek-ii-n)
@@ -22,6 +24,16 @@
 
 - **projektyzwizja.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 740,00 zł → 5 729,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
 
+- **sej-pro.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-08 · Współpracujące z nami<br>5 697,00 zł brutto → 5 397,00 zł brutto<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
+
+- **domideaprojekt.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Współpracujące z nami<br>4 186,99 zł netto + VAT → 5 000,00 zł netto + VAT<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
+
+- **pro-arte.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-03 · Współpracujące z nami<br>3 099,00 zł → 3 599,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
+
+- **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-12-04 · Niewspółpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
+
+- **myhome.eco · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Niewspółpracujące z nami<br>5 600,00 zł brutto → 6 300,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)
+
 - **3ddom.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>3 599,00 zł netto + VAT → 4 199,00 zł netto + VAT<br>[Źródło](https://3ddom.pl/produkt/dom-na-majowej/)
 
 - **archeton.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>3 390,00 zł → 3 990,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
@@ -33,8 +45,6 @@
 - **dom-projekt.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>5 180,00 zł → 5 480,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
 - **domdlaciebie.com.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>4 890,00 zł → 5 390,00 zł<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html)
-
-- **domideaprojekt.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Współpracujące z nami<br>4 186,99 zł netto + VAT → 5 000,00 zł netto + VAT<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
 
 - **domywstylu.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>5 649,00 zł → 6 149,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
 
@@ -50,16 +60,6 @@
 
 - **postawdom24.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>3 470,00 zł brutto → 3 670,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 
-- **pro-arte.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-03 · Współpracujące z nami<br>3 099,00 zł → 3 599,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
-
 - **projektyzwizja.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>5 729,00 zł → 6 740,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
 
 - **sej-pro.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Współpracujące z nami<br>5 097,00 zł brutto → 5 697,00 zł brutto<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
-
-- **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-12-04 · Niewspółpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
-
-- **domoweklimaty.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Niewspółpracujące z nami<br>4 500,00 zł → 5 000,00 zł<br>[Źródło](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
-
-- **mtmstyl.com.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Niewspółpracujące z nami<br>5 649,00 zł → 6 149,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
-
-- **myhome.eco · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Niewspółpracujące z nami<br>5 600,00 zł brutto → 6 300,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)

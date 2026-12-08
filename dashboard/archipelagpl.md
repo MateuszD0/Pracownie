@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-06 → 2026-12-07**
+**2026-12-07 → 2026-12-08**
 
 **Ten sam projekt:** [Alison III G2](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
 
-**2 zmian w zapisanym zakresie.**
+**3 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,50 +16,39 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.archipelag.pl/)
 
-**Odczyty:** 06.12.2026 14:58 → 07.12.2026 17:15 (czas polski).
+**Odczyty:** 07.12.2026 17:15 → 08.12.2026 18:23 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-07%2Farchipelag.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archipelag.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-08%2Farchipelag.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archipelag.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!</strong> | [Otwórz stronę](https://www.archipelag.pl/#news) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Katalog "Projekty domów parterowych i z poddaszem użytkowym" - zobacz online</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.archipelag.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>Badanie: co decyduje o komforcie na poddaszu? Polacy wskazali 6 kluczowych czynników</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.archipelag.pl/) |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Beton komórkowy w budownictwie zrównoważonym – właściwości materiału, technologia produkcji i wpływ na środowisko</strong> | [Otwórz stronę](https://www.archipelag.pl/#news) |
+| Zmiany wyglądu · Układ · TERMO ORGANIKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1185 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://www.archipelag.pl/#js_fl4l94r0c9gjn8_ArticleHome) |
 
-**Wynik sprawdzenia oferty:** Nie udało się zweryfikować zmiany oferty w serwisie.
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Sprawdzona strona](https://www.archipelag.pl/) · 07.12.2026 17:15 · odczyt częściowy
-- [Sprawdzona strona](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3) · 07.12.2026 17:16 · odczyt poprawny
-- [Sprawdzona strona](https://www.archipelag.pl/) · 07.12.2026 17:24 · odczyt częściowy
-- [Sprawdzona strona](https://www.archipelag.pl/aktualnosci?Article=%40promocja-grudniowa-20-rabatu-na-wszystkie-projekty-domow-1.html) · 07.12.2026 17:24 · odczyt poprawny
-- [Sprawdzona strona](https://www.archipelag.pl/start/promocje.html) · 07.12.2026 17:24 · odczyt poprawny
-
-—
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-dowod-2-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-16-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 06.12.2026 14:58 | Po · 07.12.2026 17:15 |
+| Przed · 07.12.2026 17:15 | Po · 08.12.2026 18:23 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-dowod-2-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-dowod-16-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (2) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (7) — nie są ustaloną zmianą oferty</summary>
 
 - Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
-- Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
+- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
+- Inny podpis grafiki w zapisie; nie ustalono zmiany jej wyglądu.
 
 Przykłady z zapisów:
 
-- brak → Mamy dla Ciebie 20% RABATU na projekt wymarzonego domu! Nowoczesne projekty domów parterowych, z poddaszem użytkowym, poddaszem do adaptacj…
-- Projekty domów parterowych i z poddaszem użytkowym - proste w budowie i tanie w późniejszym utrzymaniu. Różnorodne propozycje zarówno dla m… → brak
+- brak → Wybór materiałów do budowy domu ma znaczenie nie tylko dla konstrukcji i parametrów użytkowych budynku, ale również dla jego oddziaływania…
+- Odpowiednia temperatura podczas upałów, dostęp do naturalnego światła i wygodne wietrzenie – to trzy najważniejsze czynniki wpływające na k… → brak
+- https://www.archipelag.pl/files/Avrt/6l61n2h0moo64m/6l61n2h0moo64m.jpg → https://www.archipelag.pl/files/Avrt/nof68sd0n6tscb/nof68sd0n6tscb.jpg
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -69,11 +58,11 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 [Otwórz stronę źródłową](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
 
-**Odczyty:** 06.12.2026 14:58 → 07.12.2026 17:16 (czas polski).
+**Odczyty:** 07.12.2026 17:16 → 08.12.2026 18:23 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-07%2Farchipelag.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archipelag.pl%2Fprojekty-domow%2Falison-iii-g2%3FCategory%3Do77l35n0dtcdil%26List%3DSize3%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-08%2Farchipelag.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archipelag.pl%2Fprojekty-domow%2Falison-iii-g2%3FCategory%3Do77l35n0dtcdil%26List%3DSize3%0A%0AOpis%3A)
 
-**Bez zmian w zapisanej komunikacji**
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-07/2026-12-07-2026-12-07t161458.776430-0000-aa837bc2-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t172221.528866-0000-7a41f344-porownanie.html)
 

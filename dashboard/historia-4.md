@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o adaptacji projektu”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „14 dni na zwrot”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Facebook (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o adaptacji projektu”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nasze projekty domów piętrowych łączą nowoczesną architekturę z praktycznymi rozwiązaniami, takimi jak przestronne sypialnie z garderobami, dodatkowe łazienki na piętrze czy miejs…”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Koszyk, liczba produktów: 0”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „TikTok (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawie…”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „YouTube (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o współpracy B2B”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| mgprojekt.com.pl · 2026-12-05 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| horyzont.com · 2026-12-05 | „Barlow” → „"HZ Barlow"”. | Zaobserwowana zmiana |
-| horyzont.com · 2026-12-05 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| horyzont.com · 2026-12-05 | „"Barlow Condensed"” → „"HZ Barlow Condensed"”. | Zaobserwowana zmiana |
-| horyzont.com · 2026-12-05 | „"Barlow Semi Condensed"” → „"HZ Barlow Semi Condensed"”. | Zaobserwowana zmiana |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Parametry”. | Do sprawdzenia |
+| archi-projekt.com.pl · 2026-12-07 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” | Sprawdzono w serwisie |
+| projektydomowzbali.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowa…”. Prawdopodobnie zakończono promocję w tym miejscu: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Do sprawdzenia |
+| projektdomudo100m2.pl · 2026-12-06 | Pojawił się komunikat: „Zbudujemy dla Ciebie dom RNS100C”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-06 | Pojawił się komunikat: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
+| hbstudio.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |

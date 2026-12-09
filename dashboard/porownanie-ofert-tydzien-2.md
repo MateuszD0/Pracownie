@@ -4,13 +4,13 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
-- **projektyka.pl · współpracująca** · Nowy komunikat z rozpoznanym kodem lub nazwą kampanii<br>2026-11-26 · Współpracujące z nami<br>brak → Kod rabatowy: BLACK8<br>[Źródło](https://projektyka.pl/#home)
-
 - **myhome.eco · niewspółpracująca** · Obniżka ceny projektu<br>2026-11-27 · Niewspółpracujące z nami<br>6 300,00 zł brutto → 5 600,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)
 
 - **domoweklimaty.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Niewspółpracujące z nami<br>4 500,00 zł → 5 000,00 zł<br>[Źródło](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
 - **mtmstyl.com.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-01 · Niewspółpracujące z nami<br>5 649,00 zł → 6 149,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
+
+- **myhome.eco · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-02 · Niewspółpracujące z nami<br>5 600,00 zł brutto → 6 300,00 zł brutto<br>[Źródło](https://myhome.eco/produkt/dom-mod-1/)
 
 - **projektstodola.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-11-30 · Niewspółpracujące z nami<br>7 550,00 zł brutto → 8 100,00 zł brutto<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 06.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
-| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 06.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
-| slonecznedomy.pl | FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | możesz skorzystać z wielu atrakcyjnych promocji. | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Dodatki, które ułatwią budowę Twojego domu. | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Kosztorys projektu | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Zobacz przykładowy kosztorys który możesz kupić wraz z projektem | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | umów się na spotkanie z doradcą za naszym pośrednictwem lub skorzystaj z infolinii Expander i poinformuj doradcę, że posiadasz projekt domu Pracowni Słoneczne Domy i chcesz skorzystać z promocji „ZWROT KOSZTÓW PROJEKTU PO UZYSKANIU KREDYTU ZA POŚREDNICTWEM EXPANDER ADVISORS SP. Z O.O.”, | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | projekty domów z kosztorysem | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | Rabat za zdjęcia · https://www.slonecznedomy.pl/files/banners/1505206843\_8.jpg | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | 10% RABATU | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | po uruchomieniu kredytu na budowę domu, dokonamy częściowego zwrotu kosztów zakupu naszego projektu na zasadach opisanych w Regulaminie promocji. | Obecna w zapisie · 09.12.2026 18:27<br>[Źródło](https://www.slonecznedomy.pl/) |
-| slonecznedomy.pl | GRATISY DO PROJEKTU: | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Rabat za zdjęcia -10% | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Poinformuj nas o planowanych w projekcie domu zmianach, a my uwzględnimy je w treści dokumentu, który bezpłatnie dołączymy do zamówionego przez Ciebie projektu. | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | PŁATNE DODATKI DO PROJEKTU / RABATY | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Rabat na pompę ciepła | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Rabat na kocioł gazowy | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Kosztorys uproszczony | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | W projekcie zaprojektowano wentylację grawitacyjną. Możliwość zmiany na wentylację mechaniczną z rekuperatorem po zakupie dodatku do projektu (patrz dodatki do projektu). | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
-| studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 09.12.2026 18:28<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | RABAT 555 | Obecna w zapisie · 11.12.2026 16:53 · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | bezpłatną zgodę na zmiany | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | darmowe dodatki o wartości 1000zł | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://www.studioatrium.pl/) |
+| studioatrium.pl | Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu. | Obecna w zapisie · 11.12.2026 16:53 · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Dodatki do projektów | Obecna w zapisie · 11.12.2026 16:53 · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026 | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | POWIADOM O DODATKOWEJ PROMOCJI | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | instalacje: + ~20-25% wartości kosztorysu | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Szacunkowy kosztorys na II kwartał 2026 roku, podane ceny są cenami netto. Zobacz więcej » | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | domy tanie w budowie \| domy parterowe \| domy dla rodziny 2+2 \| domy szkieletowe \| promocje \| domy od 70 m² do 100 m² \| najlepsze parterówki \| projekty domów parterowych bez garażu \| projekty domów parterowych z dachem dwuspadowym \| najlepsze małe domy parterowe \| projekty domów do 120 m² | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studiokrajobrazy.pl | bezpłatna dostawa projektu | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://studiokrajobrazy.pl/) |
+| studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | bezpłatna zgoda na zmiany | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | aktualny kosztorys na zamówienie | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | zielony pakiet – GRATIS! | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| teaprojekt.pl | Nowoczesne domy parterowe i piętrowe, stodoły i domy tanie w budowie – kupujesz bezpośrednio u autora. Do każdego projektu bezpłatna zgoda na zmiany i pomoc w adaptacji. | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zgoda na zmiany gratis | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 11.12.2026 16:53 · 11.12.2026 16:54<br>[Źródło](https://teaprojekt.pl/) · [Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
+| teaprojekt.pl | Oświadczenie z szerokim zakresem zmian dla architekta adaptującego – w cenie projektu. | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach. | Obecna w zapisie · 11.12.2026 16:53<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | 3 egzemplarze typowego wielobranżowego projektu technicznego (architektura, konstrukcja, instalacje wewnętrzne). To najważniejsza część przeznaczona dla Twojego kierownika budowy i ekip wykonawczych. Zawiera pełne rysunki konstrukcyjne oraz instalacyjne dostosowane do wybranego przez Ciebie pakietu (STANDARD lub EKO). | Obecna w zapisie · 11.12.2026 16:54<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |

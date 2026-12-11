@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-08 → 2026-12-09**
+**2026-12-10 → 2026-12-11**
 
 **Ten sam projekt:** [TT 01 – „Merkury” – Murowany](https://tipitom.space/produkt/tt-1-merkury-murowany/)
 
@@ -16,17 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://tipitom.space/)
 
-**Odczyty:** 07.12.2026 17:20 → 09.12.2026 18:28 (czas polski).
+**Odczyty:** 07.12.2026 17:20 → 11.12.2026 16:54 (czas polski).
 
-**Luka 2 dni · brak porównania z wczoraj**
+**Luka 4 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://tipitom.space/produkt/tt-1-merkury-murowany/)
 
-**Odczyty:** 07.12.2026 17:21 → 09.12.2026 18:28 (czas polski).
+**Odczyty:** 09.12.2026 18:28 → 11.12.2026 16:54 (czas polski).
 
 **Luka 2 dni · brak porównania z wczoraj**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-09/2026-12-09-2026-12-09t172233.417760-0000-0d39b956-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-11/2026-12-11-2026-12-11t154754.208050-0000-f2018681-porownanie.html)
 

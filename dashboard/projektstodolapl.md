@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-08 → 2026-12-09**
+**2026-12-10 → 2026-12-11**
 
 **Ten sam projekt:** [Projekt Dwie Stodoły](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
@@ -16,17 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://projektstodola.pl/)
 
-**Odczyty:** 03.12.2026 10:06 → 09.12.2026 18:27 (czas polski).
+**Odczyty:** 09.12.2026 18:27 → 11.12.2026 16:53 (czas polski).
 
-**Luka 6 dni · brak porównania z wczoraj**
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
-**Odczyty:** 03.12.2026 10:06 → 09.12.2026 18:27 (czas polski).
+**Odczyty:** 09.12.2026 18:27 → 11.12.2026 16:53 (czas polski).
 
-**Luka 6 dni · brak porównania z wczoraj**
+**Luka 2 dni · brak porównania z wczoraj**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-09/2026-12-09-2026-12-09t172233.417760-0000-0d39b956-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-11/2026-12-11-2026-12-11t154754.208050-0000-f2018681-porownanie.html)
 

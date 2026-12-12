@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-10 → 2026-12-11**
+**2026-12-11 → 2026-12-12**
 
 **Ten sam projekt:** [„Ranek”](https://klimatdrewna.pl/projekt/ranek/)
 
-**Niepełne porównanie — sprawdź zakres obu stron.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,17 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://klimatdrewna.pl/)
 
-**Odczyty:** 09.12.2026 18:25 → 11.12.2026 16:51 (czas polski).
+**Odczyty:** 11.12.2026 16:51 → 12.12.2026 09:31 (czas polski).
 
-**Luka 2 dni · brak porównania z wczoraj**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fklimatdrewna.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fklimatdrewna.pl%2F%0A%0AOpis%3A)
+
+**Bez zmian w zapisanej komunikacji**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://klimatdrewna.pl/projekt/ranek-projekt-domu-drewnianego/)
 
-**Odczyty:** 09.12.2026 18:25 → 11.12.2026 16:51 (czas polski).
+**Odczyty:** 11.12.2026 16:51 → 12.12.2026 09:31 (czas polski).
 
-**Luka 2 dni · brak porównania z wczoraj**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fklimatdrewna.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fklimatdrewna.pl%2Fprojekt%2Franek-projekt-domu-drewnianego%2F%0A%0AOpis%3A)
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-11/2026-12-11-2026-12-11t154754.208050-0000-f2018681-porownanie.html)
+**Bez zmian w zapisanej komunikacji**
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-porownanie.html)
 

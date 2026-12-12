@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-10 → 2026-12-11**
+**2026-12-11 → 2026-12-12**
 
 **Ten sam projekt:** [GOTOWY PROJEKT DOMU JEDNORODZINNEGO AJR 02 B](https://ajrstudio.pl/project/projekty-gotowe/ajr-02-wersja-b-bez-garazu/)
 
-**Niepełne porównanie — sprawdź zakres obu stron.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,17 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://ajrstudio.pl/)
 
-**Odczyty:** 09.12.2026 18:22 → 11.12.2026 16:48 (czas polski).
+**Odczyty:** 11.12.2026 16:48 → 12.12.2026 09:28 (czas polski).
 
-**Luka 2 dni · brak porównania z wczoraj**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fajrstudio.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fajrstudio.pl%2F%0A%0AOpis%3A)
+
+**Bez zmian w zapisanej komunikacji**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://ajrstudio.pl/project/ajr-02-wersja-b-bez-garazu/)
 
-**Odczyty:** 09.12.2026 18:22 → 11.12.2026 16:48 (czas polski).
+**Odczyty:** 11.12.2026 16:48 → 12.12.2026 09:28 (czas polski).
 
-**Luka 2 dni · brak porównania z wczoraj**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fajrstudio.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fajrstudio.pl%2Fproject%2Fajr-02-wersja-b-bez-garazu%2F%0A%0AOpis%3A)
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-11/2026-12-11-2026-12-11t154754.208050-0000-f2018681-porownanie.html)
+**Bez zmian w zapisanej komunikacji**
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-porownanie.html)
 

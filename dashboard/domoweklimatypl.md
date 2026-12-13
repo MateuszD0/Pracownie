@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-11 → 2026-12-12**
+**2026-12-12 → 2026-12-13**
 
 **Ten sam projekt:** [PROJEKT DOMU AKORD 14 T](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-**19 zmian w zapisanym zakresie.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,9 +16,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.domoweklimaty.pl/)
 
-**Odczyty:** 11.12.2026 16:49 → 12.12.2026 09:29 (czas polski).
+**Odczyty:** 12.12.2026 09:29 → 13.12.2026 14:55 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fdomoweklimaty.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fdomoweklimaty.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
@@ -26,58 +26,33 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-**Odczyty:** 11.12.2026 16:49 → 12.12.2026 09:30 (czas polski).
+**Odczyty:** 12.12.2026 09:30 → 13.12.2026 14:55 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-12%2Fdomoweklimaty.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fdomoweklimaty.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · BEZPŁATNE DODATKI | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Rozmiar: PROJEKT DOMU AKORD 14 T | <strong>298</strong> × 51 px; położenie: 870 px od lewej, 366 px od góry | <strong>280</strong> × 51 px; położenie: 870 px od lewej, 366 px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/) |
-| Zmiany wyglądu · Układ · Najczęściej zadawane pytanie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#faq-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · ATRAKCYJNE RABATY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · KONTAKT Z AUTOREM | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Położenie i rozmiar: 5 000,00 ZŁ (9 px w lewo, 24 px w dół) | <strong>134</strong> × 28 px; położenie: <strong>1034</strong> px od lewej, <strong>703</strong> px od góry | <strong>125</strong> × 28 px; położenie: <strong>1025</strong> px od lewej, <strong>727</strong> px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/) |
-| Zmiany wyglądu · Układ · NASI PARTNERZY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Układ · POMOC W WYBORZE PROJEKTU | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · BEZPŁATNA, SZYBKA WYSYŁKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · MOŻLIWA OBSŁUGA POSPRZEDAŻNA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Układ · Co zyskujesz kupując u nas? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#additional-information-content) |
-| Zmiany wyglądu · Położenie i rozmiar: Porównaj (24 px w dół) | <strong>298</strong> × 36 px; położenie: 870 px od lewej, <strong>829</strong> px od góry | <strong>280</strong> × 36 px; położenie: 870 px od lewej, <strong>853</strong> px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/) |
-| Zmiany wyglądu · Położenie i rozmiar: CENA (24 px w dół) | <strong>134</strong> × 28 px; położenie: 870 px od lewej, <strong>703</strong> px od góry | <strong>125</strong> × 28 px; położenie: 870 px od lewej, <strong>727</strong> px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>272 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#our-partners-content) |
-| Zmiany wyglądu · Położenie i rozmiar: Zamów projekt (24 px w dół) | <strong>298</strong> × 50 px; położenie: 870 px od lewej, <strong>769</strong> px od góry | <strong>280</strong> × 50 px; położenie: 870 px od lewej, <strong>793</strong> px od góry | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#order-submit-858) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-dowod-17-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 11.12.2026 16:49 | Po · 12.12.2026 09:30 |
+| Przed · 12.12.2026 09:30 | Po · 13.12.2026 14:55 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-dowod-17-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (6) — nie są ustaloną zmianą oferty</summary>
+### Grafika i wygląd — różnica do obejrzenia
 
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Przykłady z zapisów:
+Porównanie: 12.12.2026 09:30 → 13.12.2026 14:55 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-- https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-akord-vii/Akord-VII\_vis1-1\_thumbnail.webp → brak
-- https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-akord-12/Akord-12\_vis1\_thumbnail.webp → brak
-- https://www.domoweklimaty.pl/media/image/produkty/projekt-domu-krewetka/Krewetka\_vis1\_thumbnail.webp → brak
+[Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/)
 
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-28-po.jpg)
 
-</details>
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-porownanie.html)
 

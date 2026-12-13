@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-11 → 2026-12-12**
+**2026-12-12 → 2026-12-13**
 
 **Ten sam projekt:** [Projekt Dwie Stodoły](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://projektstodola.pl)
+[Otwórz stronę źródłową](https://projektstodola.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 11.12.2026 16:53 → 13.12.2026 14:58 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Witryna blokuje dostęp ze skanera (403).
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://projektstodola.pl/produkt/projekt-dwie-stodoly/)
 
-**Odczyty:** 11.12.2026 16:53 → brak odczytu (czas polski).
+**Odczyty:** 11.12.2026 16:53 → 13.12.2026 14:58 (czas polski).
 
-**Brak odczytu**
+**Luka 2 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Witryna blokuje dostęp ze skanera (403).
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-12/2026-12-12-2026-12-12t082814.858610-0000-e97fcf09-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-porownanie.html)
 

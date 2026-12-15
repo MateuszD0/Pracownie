@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-12 → 2026-12-13**
+**2026-12-14 → 2026-12-15**
 
 **Ten sam projekt:** [Malutki 12](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
-**1 zmian w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,49 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](http://www.mtmstyl.com.pl/)
 
-**Odczyty:** 12.12.2026 09:32 → 13.12.2026 14:57 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 15.12.2026 18:10 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fmtmstyl.com.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%0A%0AOpis%3A)
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Aksamitka dr-S</strong> | [Otwórz stronę](http://www.mtmstyl.com.pl/#root-main) |
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-14-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 12.12.2026 09:32 | Po · 13.12.2026 14:57 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-dowod-14-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-<details><summary>Obserwacje pomocnicze (2) — nie są ustaloną zmianą oferty</summary>
-
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
-- Inny podpis grafiki w zapisie; nie ustalono zmiany jej wyglądu.
-
-Przykłady z zapisów:
-
-- http://www.mtmstyl.com.pl/theme/images/home-page/banners-new/artykul-maly-dom-desktop.webp?v=1 → http://www.mtmstyl.com.pl/theme/images/home-page/banners-new/aksamitka\_dr-s-desktop.webp?v=2
-- Mały dom bez kompromisów – 7 rzeczy, na które warto zwrócić uwagę przy wyborze projektu → Aksamitka dr-S
-
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
-**Odczyty:** 12.12.2026 09:32 → 13.12.2026 14:57 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 15.12.2026 18:10 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fmtmstyl.com.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpis%3A)
+**Luka 2 dni · brak porównania z wczoraj**
 
-**Bez zmian w zapisanej komunikacji**
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-15/2026-12-15-2026-12-15t170524.796546-0000-01224baa-porownanie.html)
 

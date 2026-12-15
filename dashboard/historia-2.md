@@ -14,8 +14,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
 | domdlaciebie.com.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Abora - parterówka na lata”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-13 | Pojawił się komunikat: „Abora II - ciepło domowego ogniska”. | Potwierdzono ponownym odczytem |
 | domdlaciebie.com.pl · 2026-12-13 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| domdlaciebie.com.pl · 2026-12-13 | Pojawił się komunikat: „Abora II - ciepło domowego ogniska”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-12-12 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
 | projektyka.pl · 2026-12-12 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Autorskie projekty domów szyte na miarę”. | Potwierdzono ponownym odczytem |

@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-12 → 2026-12-13**
+**2026-12-14 → 2026-12-15**
 
 **Ten sam projekt:** [D292B - WT2021](https://artinex-projekt.pl/projekty-domow/d292b-wt2021)
 
-**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,35 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://artinex-projekt.pl/)
 
-**Odczyty:** 12.12.2026 09:29 → 13.12.2026 14:54 (czas polski).
+**Odczyty:** 13.12.2026 14:54 → 15.12.2026 18:06 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fartinex-projekt.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fartinex-projekt.pl%2F%0A%0AOpis%3A)
-
-**Bez ustalonej zmiany · obserwacje w szczegółach**
-
-<details><summary>Obserwacje pomocnicze (4) — nie są ustaloną zmianą oferty</summary>
-
-- Element listy lub polecanych projektów; nie potwierdza nowej kampanii ani zmiany stałej karty.
-
-Przykłady z zapisów:
-
-- D295D WT2021 wersja drewniana → D435 wersja drewniana
-- D331A Zabudowa bliźniacza WT2021 → brak
-- brak → D210 Segment dwulokalowy WT2021
-
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://artinex-projekt.pl/projekty-domow/d292b-wt2021)
 
-**Odczyty:** 12.12.2026 09:29 → 13.12.2026 14:54 (czas polski).
+**Odczyty:** 13.12.2026 14:54 → 15.12.2026 18:06 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fartinex-projekt.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fartinex-projekt.pl%2Fprojekty-domow%2Fd292b-wt2021%0A%0AOpis%3A)
+**Luka 2 dni · brak porównania z wczoraj**
 
-**Bez zmian w zapisanej komunikacji**
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-15/2026-12-15-2026-12-15t170524.796546-0000-01224baa-porownanie.html)
 

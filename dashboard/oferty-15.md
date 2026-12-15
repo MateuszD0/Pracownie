@@ -8,6 +8,20 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| modernhouse-projekty.pl | Od 1 do 24 grudnia codziennie otwierasz jedno okno. W każdym czeka kod rabatowy na projekt domu, ważny tylko w dniu otwarcia. | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | KLIKNIJ I ODBIERZ RABAT | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 500 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 300 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 5% | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Pakiet Benefit | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 600 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 150 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 250 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 450 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 200 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | rabat 700 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Zyskaj 5% rabatu w 2 minuty | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Wszystko, czego potrzebujesz – w cenie projektu! | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Bezpłatna analiza działki i zgodności z WZ lub MPZP \* | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Bezpłatne wsparcie i kontakt z projektantem – na każdym etapie budowy | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
@@ -19,17 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | modernhouse-projekty.pl | Kupując kosztorys otrzymujesz go w wersji elektronicznej w formacie PDF oraz excel, przesyłany jest na podany w zamówieniu adres e-mail. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Cena kosztorysu: 590,00 zł | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Dodaj kosztorys do koszyka | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Kosztorys uproszczony | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Pakiet korzyści PRIME | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Pakiet korzyści COMFORT | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Pakiet korzyści BENEFIT | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Pakiet korzyści PRESTIGE | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Kosztorys projektu | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Nowoczesny parterowy dom z biało - grafitową elewacją z dodatkami drewna Modern House NewHouse 761 · https://modernhouse-projekty.pl/wp-content/uploads/2024/10/21\_Gotowy\_proejkt\_domu\_z\_dachem\_wielospadowym\_garaz\_na\_dwa\_auta\_nowoczesna\_bryla\_NewHouse\_761\_Modern\_House-1920x960.webp | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| moj-dom-projekty.pl | W przypadku zamówień realizowanych na terenie Polski jest ona całkowicie bezpłatna dla naszych klientów. Gdy przesyłka ma być dostarczona za granicę, jej koszt jest indywidualnie ustalany z klientem w zależności od lokalizacji, do której wszystkie egzemplarze projektu mają zostać wysłane. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://www.moj-dom-projekty.pl/) |
-| moj-dom-projekty.pl | PROMOCJE!!! Zadzwoń. Kupując projekt możesz otrzymać różne korzyści!!! Zobacz więcej | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://www.moj-dom-projekty.pl/) |
-| moj-dom-projekty.pl | Szacunkowy koszt budowy w stanie deweloperskim: 554 000 PLN Szacunkowy koszt stanu surowego zamknietego: 398 880 PLN Koszty nie obejmują budowy piwnicy. Podane koszty są szacunkowe i nie mogą zastąpić rzeczywistego kosztorysu. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://www.moj-dom-projekty.pl/projekt/A-154/bale) |
-| mtmstyl.com.pl | Bezpłatna ANALIZA DZIAŁKI | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](http://www.mtmstyl.com.pl/) |
-| mtmstyl.com.pl | Atrakcyjne PROMOCJE | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](http://www.mtmstyl.com.pl/) |
-| mtmstyl.com.pl | Bezpłatna WYSYŁKA W 24H | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](http://www.mtmstyl.com.pl/) |
-| mtmstyl.com.pl | GRATIS ! | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |

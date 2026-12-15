@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-12 → 2026-12-13**
+**2026-12-14 → 2026-12-15**
 
 **Ten sam projekt:** [Rota](https://www.space4u.design/rota/)
 
-**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,21 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.space4u.design/)
 
-**Odczyty:** 12.12.2026 09:33 → 13.12.2026 14:59 (czas polski).
+**Odczyty:** 13.12.2026 14:59 → 15.12.2026 18:12 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fspace4u.design%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.space4u.design%2F%0A%0AOpis%3A)
-
-**Bez zmian w zapisanej komunikacji**
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.space4u.design/rota/)
 
-**Odczyty:** 12.12.2026 09:33 → 13.12.2026 14:59 (czas polski).
+**Odczyty:** 13.12.2026 14:59 → 15.12.2026 18:12 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-13%2Fspace4u.design%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.space4u.design%2Frota%2F%0A%0AOpis%3A)
+**Luka 2 dni · brak porównania z wczoraj**
 
-**Bez zmian w zapisanej komunikacji**
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-13/2026-12-13-2026-12-13t135314.796983-0000-75028c68-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-15/2026-12-15-2026-12-15t170524.796546-0000-01224baa-porownanie.html)
 

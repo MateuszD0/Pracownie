@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-13
+2026-12-15
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 13.12.2026 15:04<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„KUP TERAZ 5280 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 200 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5480 zł” · 15.12.2026 18:07<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 13.12.2026 15:04<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„Promocja! Oszczędzasz 200 zł” · 15.12.2026 18:07<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 13.12.2026 14:55<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 500zł<br>„Rabat 500zł” · 15.12.2026 18:07<br>[Strona główna](https://www.domdlaciebie.com.pl/#slider)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 13.12.2026 15:06<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona główna<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 15.12.2026 18:07<br>[Strona główna](https://www.domdlaciebie.com.pl/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 13.12.2026 15:06<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 500ZŁ<br>„PROMOCJA - RABAT 500ZŁ” · 15.12.2026 18:07<br>[Karta projektu](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html#sec-wiz-projektu)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 13.12.2026 15:06<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 15.12.2026 18:07<br>[Karta projektu](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy Klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 13.12.2026 15:06<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 15.12.2026 18:18<br>[Strona warunków](https://www.domdlaciebie.com.pl/projekty-domow-w-promocji,407.html)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 13.12.2026 14:56<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · do 500 zł<br>Zakres · na projekty domów<br>„Rabat do 500 zł na projekty domów!” · 15.12.2026 18:18<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 13.12.2026 14:56<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 15.12.2026 18:18<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
 
-- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 13.12.2026 14:56<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 15.12.2026 18:18<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)

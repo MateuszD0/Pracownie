@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-14 → 2026-12-15**
+**2026-12-15 → 2026-12-16**
 
 **Ten sam projekt:** [Projekt domu - Dom przy Bukowej 14](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html)
 
@@ -20,7 +20,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Brak odczytu**
 
-Powód braku odczytu: Błąd komunikacji HTTP/2 z serwerem witryny.
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
 ## Karta projektu
 
@@ -30,7 +30,7 @@ Powód braku odczytu: Błąd komunikacji HTTP/2 z serwerem witryny.
 
 **Brak odczytu**
 
-Powód braku odczytu: Błąd komunikacji HTTP/2 z serwerem witryny.
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-15/2026-12-15-2026-12-15t170524.796546-0000-01224baa-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-porownanie.html)
 

@@ -2,7 +2,7 @@
 
 # Promocje, dodatki i ceny projektu
 
-**2026-12-14 → 2026-12-15**
+**2026-12-15 → 2026-12-16**
 
 [← Dashboard](../DASHBOARD.md)
 
@@ -16,11 +16,11 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Brak pary pomiarów położenia. Pierwsze porównanie wymaga odczytu tej samej strony i rozmiaru okna w dwóch kolejnych dniach.
+Porównano położenie na 153 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 36.
 
 ## Od baneru do ceny projektu
 
-- **3ddom.pl · współpracująca** · Oferta na stronie głównej<br>Strona główna · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 15.12.2026 18:05<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Dom na Majowej · Ten sam kod lub komunikat jest na karcie; zakres niepotwierdzony<br>Komunikat na karcie · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 15.12.2026 18:06<br>Cena na karcie · 4 199,00 zł netto + VAT; Brak porównania dzień do dnia<br>[Baner lub komunikat](https://3ddom.pl/#formularz) · [Komunikat na karcie](https://3ddom.pl/produkt/dom-na-majowej/#formularz) · [Stała karta projektu](https://3ddom.pl/produkt/dom-na-majowej/)
+- **3ddom.pl · współpracująca** · Oferta na stronie głównej<br>Strona główna · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 16.12.2026 09:12<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Dom na Majowej · Ten sam kod lub komunikat jest na karcie; zakres niepotwierdzony<br>Komunikat na karcie · „Zapraszamy do bezpłatnej konsultacji – wspólnie omówimy Twoje potrzeby i pomożemy dobrać projekt idealnie dopasowany do Twojej działki, budżetu i marzeń.” · 16.12.2026 09:13<br>Cena na karcie · Cena bez zmian: 4 199,00 zł netto + VAT<br>[Baner lub komunikat](https://3ddom.pl/#formularz) · [Komunikat na karcie](https://3ddom.pl/produkt/dom-na-majowej/#formularz) · [Stała karta projektu](https://3ddom.pl/produkt/dom-na-majowej/)
 
 Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochodzi z osobnego pomiaru.
 
@@ -39,7 +39,7 @@ Każdy wpis podaje warunki widoczne w cytacie. Skan sprawdza stronę główną, 
 - [Wpisy 11–20 · dom-projekt.pl, domdlaciebie.com.pl](porownanie-ofert-register-2.md)
 - [Wpisy 21–30 · domywstylu.pl, e-domy.pl, horyzont.com, housecollection.pl](porownanie-ofert-register-3.md)
 - [Wpisy 31–40 · mgprojekt.com.pl, modernhouse-projekty.pl, planujdom.pl, sej-pro.pl](porownanie-ofert-register-4.md)
-- [Wpisy 41–50 · domoweklimaty.pl, mtmstyl.com.pl, projektstodola.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-register-5.md)
+- [Wpisy 41–49 · domoweklimaty.pl, mtmstyl.com.pl, projektstodola.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-register-5.md)
 
 ## Tydzień do tygodnia
 
@@ -48,23 +48,23 @@ Brak zachowanych pomiarów · 2026-12-10, 2026-12-14
 
 ### Współpracujące z nami
 
-| Liczba pracowni | 2026-12-02 – 2026-12-08 (7/7 dni) | 2026-12-09 – 2026-12-15 (5/7 dni) |
+| Liczba pracowni | 2026-12-03 – 2026-12-09 (7/7 dni) | 2026-12-10 – 2026-12-16 (5/7 dni) |
 | --- | ---: | ---: |
-| Obniżka ceny projektu | 11 / 46 | 0 / 47 |
-| Podwyżka ceny projektu | 2 / 46 | 1 / 47 |
-| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 66 | 0 / 65 |
-| Zmiana treści przy tych samych odczytanych warunkach | 0 / 68 | 0 / 67 |
-| Zmiana warunków dodatku na karcie projektu | 0 / 60 | 0 / 60 |
+| Obniżka ceny projektu | 11 / 47 | 0 / 47 |
+| Podwyżka ceny projektu | 1 / 47 | 1 / 47 |
+| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 66 | 0 / 64 |
+| Zmiana treści przy tych samych odczytanych warunkach | 0 / 68 | 0 / 69 |
+| Zmiana warunków dodatku na karcie projektu | 0 / 60 | 0 / 62 |
 
 ### Niewspółpracujące z nami
 
-| Liczba pracowni | 2026-12-02 – 2026-12-08 (7/7 dni) | 2026-12-09 – 2026-12-15 (5/7 dni) |
+| Liczba pracowni | 2026-12-03 – 2026-12-09 (7/7 dni) | 2026-12-10 – 2026-12-16 (5/7 dni) |
 | --- | ---: | ---: |
-| Obniżka ceny projektu | 1 / 26 | 0 / 25 |
-| Podwyżka ceny projektu | 1 / 26 | 0 / 25 |
+| Obniżka ceny projektu | 1 / 26 | 0 / 26 |
+| Podwyżka ceny projektu | 0 / 26 | 0 / 26 |
 | Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 30 | 0 / 28 |
-| Zmiana treści przy tych samych odczytanych warunkach | 0 / 30 | 0 / 29 |
-| Zmiana warunków dodatku na karcie projektu | 0 / 28 | 0 / 26 |
+| Zmiana treści przy tych samych odczytanych warunkach | 0 / 30 | 0 / 30 |
+| Zmiana warunków dodatku na karcie projektu | 0 / 28 | 0 / 27 |
 
-[Pracownie, daty i źródła · wpisy 1–16](porownanie-ofert-tydzien-1.md)
+[Pracownie, daty i źródła · wpisy 1–14](porownanie-ofert-tydzien-1.md)
 

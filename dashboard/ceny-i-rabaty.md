@@ -18,6 +18,7 @@ Cena dotyczy jednego zapamiętanego projektu. Kody i rabaty pochodzą z publiczn
 | archi-projekt.com.pl<br>APS 343 POROTHERM | 4 299,00 zł | 16.12.2026 09:13 | [Karta projektu](https://archi-projekt.com.pl/product/aps-343-porotherm/) |
 | archipelag.pl<br>Alison III G2 | 5 520,00 zł | 16.12.2026 09:13 | [Karta projektu](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3) |
 | architeka.pl<br>Projekt domu TK275 | 8 910,00 zł | 16.12.2026 09:13 | [Karta projektu](https://budujdom.pl/projekty-domow/tk275/) |
+| archstodola.pl<br>STODOŁA CHALET | 4 800,00 zł | 16.12.2026 20:39 | [Karta projektu](https://archstodola.pl/stodola-chalet-p-14.html) |
 | artinex-projekt.pl<br>D292B - WT2021 | 4 899,00 zł | 16.12.2026 09:13 | [Karta projektu](https://artinex-projekt.pl/projekty-domow/d292b-wt2021) |
 | coolhouses.studio<br>Dom Aria | 15 400,00 zł netto + VAT | 16.12.2026 09:14 | [Karta projektu](https://coolhouses.studio/produkt/dom-aria/) |
 | dom-projekt.pl<br>gryfice 31 pcr | 5 280,00 zł | 16.12.2026 09:13 | [Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) |

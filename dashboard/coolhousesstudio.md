@@ -36,13 +36,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Funkcjonalności · Opcja na stronie · Karta projektu · DODAJ DO KOSZYKA | Nie odnotowano w tym odczycie | <strong>ZOBACZ KOSZYK</strong> | [Otwórz stronę](https://coolhouses.studio/produkt/dom-aria/#:~:text=ZOBACZ%20KOSZYK) |
 | Funkcjonalności · Opcja na stronie · Karta projektu · DODAJ DO KOSZYKA | Nie odnotowano w tym odczycie | <strong>Usuń Dom Aria z koszyka</strong> | [Otwórz stronę](https://coolhouses.studio/produkt/dom-aria/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-3-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-2-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 15.12.2026 18:18 | Po · 16.12.2026 09:23 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-3-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-3-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-2-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -60,5 +60,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-porownanie.html)
 

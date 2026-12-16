@@ -24,13 +24,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Przycisk / wezwanie do działania | ZOBACZ NOWY PROJEKT ECO <strong>53</strong> | ZOBACZ NOWY PROJEKT ECO <strong>52</strong> | [Otwórz stronę](https://ecodomy.pl/#btn-1619717436630) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-8-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-8-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-7-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-7-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 15.12.2026 18:08 | Po · 16.12.2026 09:15 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-8-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-7-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-7-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -69,17 +69,17 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 | Komunikacja sprzedażowa · Nagłówek | <strong>PRZEKRÓJ</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53) |
 | Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>RZUT PARTERU</strong> | [Otwórz stronę](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53#sppb-addon-1629957253729) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-13-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-13-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-12-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-12-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 15.12.2026 18:08 | Po · 16.12.2026 09:15 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-dowod-13-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-12-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-dowod-12-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-porownanie.html)
 

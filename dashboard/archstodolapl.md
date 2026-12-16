@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://archstodola.pl)
+[Otwórz stronę źródłową](https://archstodola.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:54 → 16.12.2026 20:39 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
+**Luka 3 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://archstodola.pl/stodola-chalet-p-14.html)
 
-**Odczyty:** 13.12.2026 14:54 → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:54 → 16.12.2026 20:39 (czas polski).
 
-**Brak odczytu**
+**Luka 3 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-porownanie.html)
 

@@ -32,5 +32,5 @@ Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworz
 
 Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t081227.255617-0000-4a2023dd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-porownanie.html)
 

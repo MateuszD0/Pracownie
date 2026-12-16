@@ -8,6 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| zbudujsamdom.pl | Wizualizacja 3D okładki pakietu 16 projektów domków szkieletowych 35 m² z oznaczeniem „PDF – wersja cyfrowa”. · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/okladka-budowa-domu-szkieletowego-1024x683.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
+| zbudujsamdom.pl | Pakiet 9 projektów domków murowanych 35 m² + kompendium budowy · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/okladkadobra-1024x683.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Okładka pakietu PDF z trzema projektami garaży 35 m², projektem wiaty i instrukcją budowy szklarni. 524 strony. · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/okladka-1024x683.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | PAKIET PRO | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Cena całego pakietu 333 zł | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
@@ -31,5 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | zbudujsamdom.pl | Jak wygląda dostawa Pakietu PRO? | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | Jeżeli planujesz budowę domu 70 m² i chcesz porównać wariant murowany ze szkieletowym, Pakiet PRO pozwala zebrać projekty, instrukcje i dodatkowe materiały w jednym miejscu. | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | Projekt domu 70 m² bez pozwolenia – kompletny Pakiet PRO · https://www.zbudujsamdom.pl/wp-content/uploads/2026/09/projekt-domu-70m2-bez-pozwolenia-pakiet-pro.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
-| zbudujsamdom.pl | https://www.zbudujsamdom.pl/wp-content/uploads/2026/09/projekt-domu-70m2-bez-pozwolenia-pakiet-pro.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
-| zbudujsamdom.pl | Projekt domu 70 m² bez pozwolenia – kompletny Pakiet PRO · https://www.zbudujsamdom.pl/wp-content/uploads/2026/09/projekt-domu-70m2-bez-pozwolenia-pakiet-pro-300x300.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |

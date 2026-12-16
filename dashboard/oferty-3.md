@@ -26,7 +26,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | architeka.pl | Kupon rabatowy na kolejny projekt | Obecna w zapisie · 16.12.2026 09:13<br>[Źródło](https://budujdom.pl/projekty-domow/tk275/) |
 | architeka.pl | Kosztorys inwestorski z przedmiarem robót i zestawieniem materiałów | Obecna w zapisie · 16.12.2026 09:13<br>[Źródło](https://budujdom.pl/projekty-domow/tk275/) |
 | architeka.pl | Promocja potrwa | Obecna w zapisie · 16.12.2026 09:13<br>[Źródło](https://budujdom.pl/projekty-domow/tk275/) |
-| archstodola.pl | Kosztorys | Obecna w zapisie · 13.12.2026 14:54<br>[Źródło](https://archstodola.pl/) |
+| archstodola.pl | Kosztorys | Obecna w zapisie · 16.12.2026 20:39<br>[Źródło](https://archstodola.pl/) |
 | artinex-projekt.pl | Projekt wnętrza w promocyjnej cenie! | Obecna w zapisie · 16.12.2026 09:13<br>[Źródło](https://artinex-projekt.pl/) |
 | artinex-projekt.pl | Promocje % | Obecna w zapisie · 16.12.2026 09:13 · 16.12.2026 09:13<br>[Źródło](https://artinex-projekt.pl/) · [Źródło](https://artinex-projekt.pl/projekty-domow/d292b-wt2021) |
 | artinex-projekt.pl | Poinformujemy Cię o wszystkich nowościach i promocjach: | Obecna w zapisie · 16.12.2026 09:13 · 16.12.2026 09:13<br>[Źródło](https://artinex-projekt.pl/) · [Źródło](https://artinex-projekt.pl/projekty-domow/d292b-wt2021) |

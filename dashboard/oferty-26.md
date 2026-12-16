@@ -8,6 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| teaprojekt.pl | Bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki i miejscowego planu. | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://teaprojekt.pl/) |
+| teaprojekt.pl | Koszt budowy małego domu 60–100 m2 w 2026 – kosztorys kontra realne budowy | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | Zadzwoń lub napisz – bezpłatnie sprawdzimy, czy wybrany projekt pasuje do Twojej działki. | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach. | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://teaprojekt.pl/) |
 | teaprojekt.pl | 3 egzemplarze typowego wielobranżowego projektu technicznego (architektura, konstrukcja, instalacje wewnętrzne). To najważniejsza część przeznaczona dla Twojego kierownika budowy i ekip wykonawczych. Zawiera pełne rysunki konstrukcyjne oraz instalacyjne dostosowane do wybranego przez Ciebie pakietu (STANDARD lub EKO). | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
@@ -31,5 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | zbudujsamdom.pl | Pakiet 9 projektów domków murowanych 35 m² + kompendium budowy | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Pakiet projektów garaży 35 m² i wiaty + instrukcja budowy szklarni \| PDF | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Dom 70 m² – projekt z instrukcją samodzielnej budowy · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/dom-70m2-pakiet-pro-samodzielna-budowa.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
-| zbudujsamdom.pl | Wizualizacja 3D okładki pakietu 16 projektów domków szkieletowych 35 m² z oznaczeniem „PDF – wersja cyfrowa”. · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/okladka-budowa-domu-szkieletowego-1024x683.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |
-| zbudujsamdom.pl | Pakiet 9 projektów domków murowanych 35 m² + kompendium budowy · https://www.zbudujsamdom.pl/wp-content/uploads/2026/12/okladkadobra-1024x683.webp | Obecna w zapisie · 16.12.2026 09:19<br>[Źródło](https://www.zbudujsamdom.pl/) |

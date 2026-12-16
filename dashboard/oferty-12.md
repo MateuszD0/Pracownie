@@ -8,6 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hexagreen.pl | Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz priorytetowy dostęp do premierowych projektów oraz specjalnych ofert promocyjnych, niedostępnych nigdzie indziej. To Twoje sprawdzone źródło inspiracji i technicznego wsparcia w jednym miejscu. | Obecna w zapisie · 16.12.2026 09:15<br>[Źródło](https://hexagreen.pl/) |
+| hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 16.12.2026 09:15<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 16.12.2026 09:15<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | 1x bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 16.12.2026 09:15<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | homekoncept.pl | Projekt domu w promocji | Obecna w zapisie · 16.12.2026 09:15<br>[Źródło](https://homekoncept.com.pl/) |
@@ -31,5 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | lipinscy.pl | Niezawodność i komfort w dobrej cenie. Sprawdź Promocję Roku 2026 Hörmann · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38212\_articles\_mainSection.jpeg | Obecna w zapisie · 16.12.2026 09:16<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl · https://lipinscy.pl/upload/media/projects/33855/dcp406\_detal | Obecna w zapisie · 16.12.2026 09:16<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38206\_articles\_mainSection.jpeg | Obecna w zapisie · 16.12.2026 09:16<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | WYCEŃ BEZPŁATNIE BUDOWĘ DOMU U WYKONAWCY | Obecna w zapisie · 16.12.2026 09:16<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| lipinscy.pl | Domy z kosztorysem | Obecna w zapisie · 16.12.2026 09:16<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
-| domenadom.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| architeka.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-08 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-08 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-08 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| postawdom24.pl · 2026-12-08 | „Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 - Pow. użytkowa 72,40m2” → „Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-49 war.6 z garażem lub bez - Pow. użytkowa 106,60 m2” → „Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 war.6 z garażem - Pow. użytkowa 95,70m2 lub 92,10m2” → „Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 188” → „Projekt domu PLANUJDOM 180”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Autorski nadzór i zarządzanie budową”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Porozmawiaj z architektem →”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | „Od koncepcji, przez projekt budowlany, aż po wykonawczy” → „Od koncepcji po dokumentację budowlaną i wykonawczą”. | Potwierdzono ponownym odczytem |
-| kreatywnedomy.pl · 2026-12-08 | „Autorska kolekcja domów 2024” → „Autorska kolekcja domów 2027”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-08 | Nowy dodatek lub pakiet: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| ecodomy.pl · 2026-12-16 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-16 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| dompp.pl · 2026-12-16 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz, jak nasze projekty powstają naprawdę”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie realizacje →”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | Pojawił się komunikat: „ZOBACZ CENY BUDOWY DOMÓW →”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz dziennik budowy →”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-13 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| kreodom.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Parametry”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |

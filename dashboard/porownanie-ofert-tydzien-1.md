@@ -4,6 +4,10 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
+- **homekoncept.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>13 990,00 zł → 13 490,00 zł<br>[Źródło](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
+
+- **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>3 670,00 zł brutto → 3 570,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
+
 - **e-domy.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-12 · Współpracujące z nami<br>5 690,00 zł → 5 990,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
 - **archeton.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>3 990,00 zł → 3 640,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
@@ -27,7 +31,5 @@
 - **projektyzwizja.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 740,00 zł → 5 729,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
 
 - **sej-pro.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-08 · Współpracujące z nami<br>5 697,00 zł brutto → 5 397,00 zł brutto<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
-
-- **pro-arte.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-03 · Współpracujące z nami<br>3 099,00 zł → 3 599,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
 
 - **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-12-04 · Niewspółpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)

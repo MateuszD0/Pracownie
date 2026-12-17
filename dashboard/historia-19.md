@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pom…”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
-| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „KOD RABATOWY BF20 Dotknij, aby skopiować”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
-| postawdom24.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 30 listopada 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
-| planujdom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
-| planujdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z 30 dni przed obniżką: 2960,00 zł.”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Budowa domu jednorodzinnego lub jego modernizacja, to także projektowanie przestrzeni, która ma służyć mieszkańcom. Powinna być funkcjonalna, powinna też gwarantować bezpieczeństw…”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | „15 370 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Niektóre drzwi zewnętrzne szybko przypominają o swoich niedoskonałościach – przepuszczają chłód, a przy silnym wietrze wydają niepokojące dźwięki. Są również takie drzwi, które ni…”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
+| dompp.pl · 2026-12-03 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Zaplanuj ocieplenie domu z darmowym konfiguratorem Termo Organiki”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | „Domy parterowe 48 projektów” → „Projekty domów parterowych 48 projektów”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty domów w promocji”. W sprawdzonym serwisie znaleziono również: „Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach.” | Do sprawdzenia |
+| teaprojekt.pl · 2026-12-02 | „Nowoczesna stodoła 32 projekty” → „Projekty domów nowoczesna stodoła 32 projekty”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Biuro architektoniczne TeA Projekt”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | „Tanie w budowie 36 projektów” → „Projekty domów tanich w budowie 36 projektów”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | „Domy piętrowe 18 projektów” → „Projekty domów piętrowych 18 projektów”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | „Stodoła z garażem 20 projektów” → „Projekty domów nowoczesna stodoła z garażem 20 projektów”. | Potwierdzono ponownym odczytem |
+| teaprojekt.pl · 2026-12-02 | Pojawił się komunikat: „Gotowe projekty domów TeA Projekt”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Kod rabatowy: BLACK8”. W sprawdzonym serwisie znaleziono również: „W PROMOCJI” | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesna odsłona LA PALMY”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Małe domy z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Poluj na okresowe promocje” | Sprawdzono w serwisie |
+| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Kup w promocji” | Sprawdzono w serwisie |
+| myhome.eco · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja!”. | Do sprawdzenia |
+| modernhouse-projekty.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| kreodom.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BADANIE SZCZELNOŚCI DACHU PŁASKIEGO – KIEDY JE ZLECIĆ I OD CZEGO ZALEŻY CENA”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-02 | Pojawił się komunikat: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |

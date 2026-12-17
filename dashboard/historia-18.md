@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SCHODY NA PODDASZE WYBRAĆ?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „CO MOZNA ZMIENIC W PROJEKCIE DOMU – ZAKRES I KOSZTY”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MATY GRZEWCZE – PLUSY I MINUSY, DZIAŁANIE I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| studiokrajobrazy.pl · 2026-12-01 | „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…” → „Nasza oferta obejmuje już ponad pięćset różnych wariantów autorskich projektów, wśród których, mamy nadzieję,…”. | Potwierdzono ponownym odczytem |
-| studiokrajobrazy.pl · 2026-12-01 | „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „Nasze najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
-| sej-pro.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.11.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-01 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4575,12 5199,- Najniższa cena z 30 dni przed obniżką: 5199”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4091,12 4649,- Najniższa cena z 30 dni przed obniżką: 4649”. | Potwierdzono ponownym odczytem |
-| projekty.nordarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „% PROMOCJA”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-04 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-04 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „LENS 2 C projekt domu mieszkalnego”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-03 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |

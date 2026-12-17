@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kbprojekt.pl · 2026-11-30 | „\| 795 opinii \| stan na: 23.11.2026” → „\| 795 opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 1,2 tys. opinii \| stan na: 23.11.2026” → „\| 1,2 tys. opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z 30 dni przed obniżką: 2960,00 zł.”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Budowa domu jednorodzinnego lub jego modernizacja, to także projektowanie przestrzeni, która ma służyć mieszkańcom. Powinna być funkcjonalna, powinna też gwarantować bezpieczeństw…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | „15 370 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Niektóre drzwi zewnętrzne szybko przypominają o swoich niedoskonałościach – przepuszczają chłód, a przy silnym wietrze wydają niepokojące dźwięki. Są również takie drzwi, które ni…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-01 | „Tak niską cenę gwarantujemy do 30 listopada 2026” → „Tak niską cenę gwarantujemy do 10 grudnia 2026”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł”. W sprawdzonym serwisie znaleziono również: „zamów bezpłatnie” | Do sprawdzenia |
+| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Cena promocyjna:”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Co nas wyróżnia?”. | Do sprawdzenia |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kreodom.pl · 2026-11-28 | Pojawił się komunikat: „SZYBY HARTOWANE – POZNAJ ICH WŁAŚCIWOŚCI I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-28 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „#6 zasad”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dowiedz się więcej”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | Pojawił się komunikat: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | „300” → „normalny (400)”. | Zaobserwowana zmiana |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „SPRAWDŹ PROMOCJĘ”. | Do sprawdzenia |
-| dompp.pl · 2026-11-28 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-01 | Pojawił się komunikat: „Porozmawiaj z architektem! Napisz lub zadzwoń. ›”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja: -500 zł na projekty domów! \[licznik\]”. W sprawdzonym serwisie znaleziono również: „ATRAKCYJNE RABATY” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Rabat do 500 zł na projekty domów!”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Sprawdź projekty objęte promocją”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Pojawił się komunikat: „Agawa B-ZBL - nowy projekt domu!”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-01 | Pojawił się komunikat: „Funkcjonalny bliźniak z płaskim dachem.”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| dom-projekt.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 300 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 20.11.2026 roku do dnia 30.11.2026 roku.” | Do sprawdzenia |
+| dom-projekt.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
+| archstodola.pl · 2026-12-01 | „Cena poprzednia: 4 800,00 zł” → „Cena: 4 800,00 zł”. | Potwierdzono ponownym odczytem |
+| archiportal.pl · 2026-12-01 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł3 999 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja Black Week - 20% RABATU na projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| archipelag.pl · 2026-12-01 | Pojawił się komunikat: „Katalog "Projekty domów parterowych i z poddaszem użytkowym" - zobacz online”. | Potwierdzono ponownym odczytem |
+| archi-projekt.com.pl · 2026-12-01 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 650 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionych” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 390 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 590 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 190 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 2 990 zł”. | Potwierdzono ponownym odczytem |
+| archdom.pl · 2026-12-01 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Projekty domów w promocji” | Sprawdzono w serwisie |
+| archdom.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja kończy się za:”. | Do sprawdzenia |
+| archand.pl · 2026-12-01 | „0px” → „6px”. | Zaobserwowana zmiana |
+| alexanderstudio.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-11-20, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
+| 3ddom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 29.11.2026 koniec za”. W sprawdzonym serwisie znaleziono również: „RABATY NA DODATKI” | Do sprawdzenia |

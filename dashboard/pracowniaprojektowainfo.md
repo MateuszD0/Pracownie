@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-15 → 2026-12-16**
+**2026-12-16 → 2026-12-17**
 
 **Ten sam projekt:** [Indywidualne projekty domów jednorodzinnych](https://www.pracowniaprojektowa.info/pK7cp7KSu)
 
@@ -32,5 +32,5 @@ Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworz
 
 Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-16/2026-12-16-2026-12-16t193907.321599-0000-c9045e5c-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-porownanie.html)
 

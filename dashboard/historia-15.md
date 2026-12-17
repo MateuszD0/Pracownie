@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| dompp.pl · 2026-12-03 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Zaplanuj ocieplenie domu z darmowym konfiguratorem Termo Organiki”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Domy parterowe 48 projektów” → „Projekty domów parterowych 48 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty domów w promocji”. W sprawdzonym serwisie znaleziono również: „Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach.” | Do sprawdzenia |
-| teaprojekt.pl · 2026-12-02 | „Nowoczesna stodoła 32 projekty” → „Projekty domów nowoczesna stodoła 32 projekty”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Biuro architektoniczne TeA Projekt”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Tanie w budowie 36 projektów” → „Projekty domów tanich w budowie 36 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Domy piętrowe 18 projektów” → „Projekty domów piętrowych 18 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Stodoła z garażem 20 projektów” → „Projekty domów nowoczesna stodoła z garażem 20 projektów”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | Pojawił się komunikat: „Gotowe projekty domów TeA Projekt”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Kod rabatowy: BLACK8”. W sprawdzonym serwisie znaleziono również: „W PROMOCJI” | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Odzysk ciepła”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zyski cieplne”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | Nowy dodatek lub pakiet: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-05 | Pojawił się komunikat: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-05 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| dominanta.pl · 2026-12-05 | Pojawił się komunikat: „Актуальный 1xBet Промокод 2026 — Бонус до 32 500 руб”. | Potwierdzono ponownym odczytem |

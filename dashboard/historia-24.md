@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domy21.pl · 2026-11-30 | Pojawił się komunikat: „NOWOŚĆ - PREMIERA WKRÓTCE”. | Potwierdzono ponownym odczytem |
-| 3ddom.pl · 2026-11-30 | Zmiana komunikatu oferty: „Promocja od 27.11.2026 koniec za” → „Promocja od 29.11.2026 koniec za” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-29 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektdomudo100m2.pl · 2026-11-29 | Nowa promocja w komunikacji: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
-| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
-| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „Kupiłeś ten projekt? Dodaj pierwszą opinię”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-11-29 | Pojawił się komunikat: „{'@type': 'MerchantReturnPolicy', 'applicableCountry': 'PL', 'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow', 'merchantReturnDays': 14, 'returnMethod…”. | Zaobserwowana zmiana |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-29 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-29 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-29 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| dominanta.pl · 2026-11-29 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-11-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-11-29 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-11-29 | W nowym zapisie nie ma komunikatu: „Wersja projektu Granero B z pompą ciepła.”. | Potwierdzono ponownym odczytem |
-| archiportal.pl · 2026-11-29 | Pojawił się komunikat: „Powiększona wersja projektu Tracja 2.”. | Potwierdzono ponownym odczytem |
-| 3ddom.pl · 2026-11-29 | Zmiana komunikatu oferty: „Promocja od 25.11.2026 koniec za” → „Promocja od 27.11.2026 koniec za” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-28 | Pojawił się komunikat: „Seria: realizacja Stodoły S+ Premium Etap 1: Nowoczesna Stodoła S+ Premium – realizacja projektu Etap 2: Realizacja nowoczesnej Stodoły S+ Premium (ten wpis) Etap 3: \[…\]”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Nowoczesna Stodoła S+ Premium – realizacja projektu to doskonały przykład, jak połączyć minimalistyczną formę, funkcjonalny układ oraz nowoczesne technologie w jednym domu. Ten wy…”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | „&lt;img width="768" height="432" src="https://projektstodola.pl/wp-content/uploads/2026/10/widok-dron-na-patio-r…” → „&lt;img width="768" height="432" src="https://projektstodola.pl/wp-content/uploads/2026/10/widok-dron-na-patio-r…”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-28 | Pojawił się komunikat: „Seria: realizacja Stodoły S+ Premium Etap 1: Nowoczesna Stodoła S+ Premium – realizacja projektu (ten wpis) Etap 2: Realizacja nowoczesnej Stodoły S+ Premium Etap 3: \[…\]”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „FOLIA, TAŚMA ROZPRĘŻNA CZY FARTUCH EPDM? CZYM USZCZELNIĆ OKNO NA STYKU ZE ŚCIANĄ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| eg-domy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | Pojawił się komunikat: „SPRAWDŹ PROMOCJĘ”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-01 | „normalny (400)” → „300”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-01 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |

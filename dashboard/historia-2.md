@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kreodom.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Parametry”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „2 Lokalizacja wjazdu”. | Do sprawdzenia |
-| ecodomy.pl · 2026-12-13 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Prywatna strefa rodzinna na poddaszu”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „03. Czy projekt Idealny M3 posiada otwartą strefę dzienną?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „04. Czy wysoki salon zwiększa koszty ogrzewania domu?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „09. Jakie są zalety wysokiego salonu z antresolą?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „10. Czy dom posiada garaż dwustanowiskowy?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „03. Czy Idealny M3 może mieć cztery sypialnie?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „08. Czy dom jest energooszczędny?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „01. Czy projekt Idealny M3 sprawdzi się dla rodziny 2+2?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „07. Ile sypialni ma projekt Idealny M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „04. Czy w projekcie Idealny M3 przewidziano miejsce do pracy zdalnej?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „05. Ile kosztuje budowa domu Idealny M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „06. Czy projekt Idealny M3 nadaje się na wąską działkę?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „01. Czym różni się Idealny M3 od Idealnego 1?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
+| projektstodola.pl · 2026-12-17 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-17 | „Krystian Derek 2026-12-15 \[licznik\]” → „Krzysiek Mróz 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Laura Koniak 2026-12-15 \[licznik\]” → „Zuzanna Natysiak 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Roman Krych 2026-12-15 \[licznik\]” → „Justyna Mazurek 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Aleksandra Nastawna 2026-12-15 \[licznik\]” → „Anna Nejman 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dwa budynki letniskowe w Istebnej”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |

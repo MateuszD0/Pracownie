@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| pro-arte.pl · 2026-11-20 | Nowa promocja w komunikacji: „RABAT 500 ZŁ” | Sprawdzono w serwisie |
-| postawdom24.pl · 2026-11-20 | Nowa promocja w komunikacji: „Promocja trwa do 30 listopada 2026” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-11-20 | Nowa promocja w komunikacji: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-11-20 | Pojawił się komunikat: „Najniższa cena z 30 dni przed obniżką: 2960,00 zł.”. | Potwierdzono ponownym odczytem |
-| opprojekt.com.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „Premiera w naszej bazie: Poznaj projekt Luna 2G – Twój ulubiony dom teraz w wersji z garażem! 16 października 2026 Zobacz Lunę 2G w jesiennej odsłonie.... Czytaj więcej”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-11-20 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| kreodom.pl · 2026-11-20 | Pojawił się komunikat: „JAK WYBRAĆ ROLETY ZEWNĘTRZNE NATYNKOWE DO SWOJEGO DOMU”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „ZAWÓR REGULACYJNY Z SIŁOWNIKIEM - JAK DOBRAĆ WSPÓŁCZYNNIK KVS, CHARAKTERYSTYKĘ I NAPĘD?”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-20 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-20 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| horyzont.com · 2026-11-20 | Nowa promocja w komunikacji: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł” | Sprawdzono w serwisie |
-| horyzont.com · 2026-11-20 | Nowa promocja w komunikacji: „Cena promocyjna:” | Sprawdzono w serwisie |
-| horyzont.com · 2026-11-20 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| eg-domy.pl · 2026-11-20 | Pojawił się komunikat: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-11-20 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-11-20 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-20 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-20 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Rabat do 500 zł na projekty domów!” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „PROMOCJA - RABAT 500ZŁ” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Sprawdź projekty objęte promocją” | Sprawdzono w serwisie |
-| dom-projekt.pl · 2026-11-20 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 300 zł” | Sprawdzono w serwisie |
+| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SYTUACJA NA DZIAŁCE”. | Do sprawdzenia |
+| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „TECHNOLOGIA I KONSTRUKCJA”. | Do sprawdzenia |
+| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
+| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Rezydencja na wąską działkę”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Dom nowoczesny z podwójnym garażem”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-11-23 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-11-23 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| 3ddom.pl · 2026-11-23 | Zmiana komunikatu oferty: „Promocja od 13.11.2026 koniec za” → „Promocja od 15.11.2026 koniec za” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-22 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-22 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-11-22 | Pojawił się komunikat: „Black Friday w Lipińscy Domy to doskonała okazja, aby znaleźć wymarzony projekt domu w jeszcze lepszej cenie! Tylko przez kilka dni wszystkie projekty z naszej oferty kupisz o 600…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-11-22 | Pojawił się komunikat: „Black Friday w Lipińscy Domy – tydzień wyjątkowych cen!”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Energooszczędny projekt domu Alaska w typie nowoczesna stodoła o niewielkiej powierzchni, ale bogatym programie funkcjonalnym poleca się szczególnie na wąskie działki.”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „KSZTAŁT DACHU A OCIEPLENIE PODDASZA PIANĄ PUR”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-22 | Pojawił się komunikat: „FOLIA, TAŚMA ROZPRĘŻNA CZY FARTUCH EPDM? CZYM USZCZELNIĆ OKNO NA STYKU ZE ŚCIANĄ”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-11-22 | Pojawił się komunikat: „Zachowaj koszyk na później”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „autorską kolekcję projektów”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „zrealizowanych już 150+”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „sześciu zasadach”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6 zasad projektowania”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy samowystarczalne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6-krotnie mniej energii”. | Do sprawdzenia |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesna odsłona LA PALMY”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Małe domy z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Poluj na okresowe promocje” | Sprawdzono w serwisie |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Kup w promocji” | Sprawdzono w serwisie |
-| myhome.eco · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja!”. | Do sprawdzenia |
-| modernhouse-projekty.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| kreodom.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BADANIE SZCZELNOŚCI DACHU PŁASKIEGO – KIEDY JE ZLECIĆ I OD CZEGO ZALEŻY CENA”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-02 | Pojawił się komunikat: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Zamknij pasek promocji”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Co nas wyróżnia?”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji może mieć wpływ na konieczność dokonania z…” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dostosować projekt do własnych potrzeb. Poniż…” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Do sprawdzenia |
-| eg-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty w promocji »”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
-| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
-| dominanta.pl · 2026-12-02 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł” → „Nowość domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł” | Sprawdzono w serwisie |
+| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „projekty w promocji »” | Sprawdzono w serwisie |
+| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-05 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-05 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-05 | Nowa promocja w komunikacji: „Promocja od 2026-12-04, koniec za:” | Sprawdzono w serwisie |
+| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja kończy się: 10.12.2026” | Sprawdzono w serwisie |
+| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| pro-arte.pl · 2026-12-04 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
+| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Przestronna strefa dzienna • Antresola”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Następne promocje”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-04 | Nowa promocja w komunikacji: „AKTUALNE PROMOCJE” | Sprawdzono w serwisie |
+| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Reprezentacyjny dom dla całej rodziny”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Poprzednie promocje”. | Zaobserwowana zmiana |
+| opprojekt.com.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Nowość w naszej bazie: Poznaj projekt Grala – elegancki dom z poddaszem użytkowym i garażem! 30 października 2026 Szukasz domu z poddaszem, który połączy tradycyjny urok z nowocze…”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
+| modernhouse-projekty.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Sprawdzono w serwisie |
+| kbprojekt.pl · 2026-12-04 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| horyzont.com · 2026-12-04 | Pojawił się komunikat: „Dodatki z rabatem 50%”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-04 | Zmiana komunikatu oferty: „Dodatki do projektu” → „Dodatki z rabatem 50%” | Sprawdzono w serwisie |
+| horyzont.com · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |

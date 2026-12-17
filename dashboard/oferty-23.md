@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyzwizja.pl | ZAMÓW BEZPŁATNĄ ANALIZĘ | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
-| projektyzwizja.pl | Kosztorys | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Szacunkowy koszt do stanu surowego zamkniętego, obliczony na podstawie rzeczywistych kosztorysów naszych projektów. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | POBIERZ UPROSZCZONY KOSZTORYS W SYSTEMIE GOSPODARCZYM | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | KOSZTORYS (450 ZŁ) | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | W cenie otrzymasz | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Pakiet extra dodatków o wartości 4100 zł za 1 zł | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Dodatki oznaczone PDF wysyłamy e-mailem na adres podany w zamówieniu. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| sej-pro.pl | Pakiet extra dodatków 1 zł | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| sej-pro.pl | Kosztorys inwestorski 600 zł | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |

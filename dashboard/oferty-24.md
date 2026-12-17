@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl | Pakiet extra dodatków 1 zł | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Kosztorys inwestorski 600 zł | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Kosztorys inwestorski | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Extra dodatki i rabaty Pakiet dodatków o wartości 4100 zł za 1 zł i rabaty do marketów budowlanych. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | 15% rabatu na 1 dzień zakupów 10% rabatu przez 12 mies. 10% zwrotu na kartę OBI | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | slonecznedomy.pl | 10% RABATU | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | po uruchomieniu kredytu na budowę domu, dokonamy częściowego zwrotu kosztów zakupu naszego projektu na zasadach opisanych w Regulaminie promocji. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | GRATISY DO PROJEKTU: | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
+| slonecznedomy.pl | Rabat za zdjęcia -10% | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
+| slonecznedomy.pl | Poinformuj nas o planowanych w projekcie domu zmianach, a my uwzględnimy je w treści dokumentu, który bezpłatnie dołączymy do zamówionego przez Ciebie projektu. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |

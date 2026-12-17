@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mgprojekt.com.pl | Pakiet klimatyzacja w domu ? 550 zł | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | Pakiet gruntowa pompa ciepła ? 750 zł | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet odkurzacz centralny ? 550 zł | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet płaszcz wodny ? 550 zł | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet instalacja solarna ? 550 zł | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | modernhouse-projekty.pl | Idea „mniej znaczy więcej” wymaga od nas dyscypliny oraz świadomości. Intencjonalnie rezygnując ze zbędnych elementów, unikamy taniej efektowności. W zamian, zbliżamy się do rzeczywistego piękna, które nie potrzebuje żadnych dodatków ani ozdób. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) |
 | modernhouse-projekty.pl | Każdy gotowy projekt domu zawiera katalog dopuszczalnych zmiany w projekcie niewymagających dodatkowej zgody projektanta. Jeżeli chcesz wprowadzić zmiany, których nie ma na poniższej liście skontaktuj się z nami a wystawimy Ci bezpłatnie dodatkową zgodę na zmiany. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) |
 | modernhouse-projekty.pl | Aby skorzystać ze zwrotu lub wymiany, należy w wymaganym terminie poinformować nas o swojej decyzji drogą mailową, a następnie postępować zgodnie z procedurą opisaną w regulaminie oraz formularzu zwrotu lub wymiany. Kosztorysy przekazywane w formie elektronicznej nie podlegają zwrotowi. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) |
+| modernhouse-projekty.pl | Od 1 do 24 grudnia codziennie otwierasz jedno okno. W każdym czeka kod rabatowy na projekt domu, ważny tylko w dniu otwarcia. | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | KLIKNIJ I ODBIERZ RABAT | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |

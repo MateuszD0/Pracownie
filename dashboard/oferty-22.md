@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projekty.nordarchitekci.pl | Jeśli chcesz otrzymać bezpłatnie rysunki szczegółowe projektu ODYN (G), wypełnij formularz. Po jego przesłaniu otrzymasz wiadomość e-mail z linkiem do pobrania pliku PDF. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
-| projekty.nordarchitekci.pl | Pobierz bezpłatnie | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
 | projekty.nordarchitekci.pl | Dane techniczne i kosztorys | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
 | projekty.nordarchitekci.pl | Kosztorys | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
 | projekty.nordarchitekci.pl | Dodatkowa opcja Dostępność Cena BIOZ Natychmiast BEZPŁATNIE Charakterystyka energetyczna Natychmiast BEZPŁATNIE Zgoda na zmiany w projekcie Natychmiast BEZPŁATNIE | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
@@ -22,7 +20,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektydomow.redcart.pl | Poproś o bezpłatną symulację kredytową. | Obecna w zapisie · 17.12.2026 15:24 · 17.12.2026 15:24<br>[Źródło](https://projektydomow.redcart.pl/) · [Źródło](https://projektydomow.redcart.pl/p/23/9883/projekt-domu-pasywnego-light-dom-w-bronowicach-o-pow-158-30-m2-projekty-domow-nf40.html) |
 | projektydomow.redcart.pl | Poproś o bezpłatną analizę Twojej działki i wyboru projektu. | Obecna w zapisie · 17.12.2026 15:24 · 17.12.2026 15:24<br>[Źródło](https://projektydomow.redcart.pl/) · [Źródło](https://projektydomow.redcart.pl/p/23/9883/projekt-domu-pasywnego-light-dom-w-bronowicach-o-pow-158-30-m2-projekty-domow-nf40.html) |
 | projektydomowzbali.pl | Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy). | Obecna w zapisie · 17.12.2026 15:24 · 17.12.2026 15:24<br>[Źródło](https://www.projektydomowzbali.pl/) · [Źródło](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) |
-| projektyka.pl | W PROMOCJI | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyka.pl/) |
+| projektyka.pl | W PROMOCJI | Obecna w zapisie · 17.12.2026 17:01<br>[Źródło](https://projektyka.pl/) |
 | projektyka.pl | Pakiet szamba szczelnego | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Kosztorys inwestorski | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Dziennik budowy 1,- Tablica budowy 1,- Projekt wentylacji mechanicznej 1200,- Projekt pompy ciepła 800,- Kotłownia na paliwo stałe 550,- Pakiet szamba szczelnego 300,- Przydomowa oczyszczalnia ścieków 500,- Kosztorys inwestorski 550,- Dodatkowy papierowy egzemplarz projektu 600,- | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektyzwizja.pl | Bezpłatna weryfikacja dopasowania projektu | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Sprawdzimy bezpłatnie, czy Twoje zmiany są możliwe i proste do wprowadzenia przez lokalnego projektanta adaptującego. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Poza minimalnymi wymiarami działki oraz odpowiednim nasłonecznieniem istotne są również przypisane do nieruchomości warunki zabudowy lub ograniczenia określone w Miejscowym Planie Zagospodarowania Przestrzennego. Jeśli masz wątpliwości, oferujemy bezpłatną analizę warunków zabudowy. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | ZAMÓW BEZPŁATNĄ ANALIZĘ | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | Kosztorys | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |

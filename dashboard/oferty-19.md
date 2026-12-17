@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| pollio.pl | Otrzymaj bezpłatną wycenę budowy → | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
-| pollio.pl | Projekt 0 zł w umowie GRATIS | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Projekt budowlany i pozwolenie na budowę w cenie realizacji Nie ponosisz żadnych kosztów zakupu projektu ani jego adaptacji, jeśli decydujesz się na budowę z Pollio. Wszystkie procedury urzędowe realizujemy za Ciebie. | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Pełna elastyczność materiałowa dla inwestora: Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego — nasi architekci i inżynierowie bezpłatnie uwzględnią Twoje wytyczne w projekcie i kosztorysie. | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | polskiedomki.pl | Największy w Polsce pakiet rabatów i dodatków! | Obecna w zapisie · 17.12.2026 15:23 · 17.12.2026 15:23<br>[Źródło](https://www.polskiedomki.pl/) · [Źródło](https://www.polskiedomki.pl/produkt/lk1322_4124.html) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | pro-arte.pl | Poluj na okresowe promocje | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.pro-arte.pl/) |
 | pro-arte.pl | Kup w promocji | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.pro-arte.pl/) |
 | pro-arte.pl | KOSZT WYSYŁKI W CENIE PROJEKTU | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
+| pro-arte.pl | KOSZTORYS | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
+| pro-arte.pl | Kosztorys orientacyjny brutto | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |

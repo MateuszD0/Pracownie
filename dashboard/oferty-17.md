@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mtmstyl.com.pl | Kosztorys budowlany | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
-| mtmstyl.com.pl | Budowa domu - bezpłatna wycena firmy Wolf Haus | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | BEZPŁATNA WYCENA | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Bezpłatna wycena poszczególnych etapów budowy | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Projekty domów w cenie mieszkania | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | planujdom.pl | Bezpłatna zgoda na zmiany w projekcie | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | Bezpłatna charakterystyka energetyczna | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | GRATIS Tablica budowy | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | GRATIS Dziennik budowy | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna konsultacja z architektem | Obecna w zapisie · 17.12.2026 15:23<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |

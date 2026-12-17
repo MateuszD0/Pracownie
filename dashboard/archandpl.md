@@ -22,13 +22,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 16.12.2026 09:13 | Po · 17.12.2026 15:20 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -42,7 +42,7 @@ Porównanie: 16.12.2026 09:13 → 17.12.2026 15:20 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://www.archand.pl/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-36-po.jpg)
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-36-po.jpg)
 
 ## Karta projektu
 
@@ -63,17 +63,17 @@ Porównanie: 16.12.2026 09:13 → 17.12.2026 15:20 (czas polski). Różnica zrzu
 | Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | <strong>Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
 | Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | <strong>Odbicie lustrzane</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-2-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-2-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 16.12.2026 09:23 | Po · 17.12.2026 15:27 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-dowod-2-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-dowod-2-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-porownanie.html)
 

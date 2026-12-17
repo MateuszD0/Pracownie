@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| slonecznedomy.pl | Rabat za zdjęcia -10% | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| slonecznedomy.pl | Poinformuj nas o planowanych w projekcie domu zmianach, a my uwzględnimy je w treści dokumentu, który bezpłatnie dołączymy do zamówionego przez Ciebie projektu. | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | PŁATNE DODATKI DO PROJEKTU / RABATY | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | Rabat na pompę ciepła | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | Rabat na kocioł gazowy | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | studiokrajobrazy.pl | z kosztorysem | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://studiokrajobrazy.pl/) |
 | studiokrajobrazy.pl | dostawa kurier 48h - GRATIS! | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
 | studiokrajobrazy.pl | bezpłatna zgoda na zmiany | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | aktualny kosztorys na zamówienie | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
+| studiokrajobrazy.pl | zielony pakiet – GRATIS! | Obecna w zapisie · 17.12.2026 15:24<br>[Źródło](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |

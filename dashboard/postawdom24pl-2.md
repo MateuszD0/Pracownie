@@ -37,7 +37,7 @@ Strony porównania: [1](postawdom24pl.md) · **2**
 | Zmiany wyglądu · Układ · Następne produkty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>85 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416#slider-related-3597) |
 | Zmiany wyglądu · Układ · bw-36 w15 front 1.jpg | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>54 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416#385) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t141944.414658-0000-03cec886-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-17/2026-12-17-2026-12-17t160129.860875-0000-d4663e52-porownanie.html)
 
 Strony porównania: [1](postawdom24pl.md) · **2**
 

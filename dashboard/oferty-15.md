@@ -8,6 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| modernhouse-projekty.pl | Aby skorzystać ze zwrotu lub wymiany, należy w wymaganym terminie poinformować nas o swojej decyzji drogą mailową, a następnie postępować zgodnie z procedurą opisaną w regulaminie oraz formularzu zwrotu lub wymiany. Kosztorysy przekazywane w formie elektronicznej nie podlegają zwrotowi. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) |
+| modernhouse-projekty.pl | Od 1 do 24 grudnia codziennie otwierasz jedno okno. W każdym czeka kod rabatowy na projekt domu, ważny tylko w dniu otwarcia. | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | KLIKNIJ I ODBIERZ RABAT | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | rabat 500 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | rabat 300 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | rabat 5% | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
@@ -30,6 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | modernhouse-projekty.pl | W kosztorysach domów MODERN HOUSE nie uwzględniamy elementów wykończeniowych na elewacji takich jak np. okładzin drewnianych, kamiennych czy płyt betonowych. Zakładamy ocieplenie ścian styropianem i wykończenie tynkiem, wiedząc, że każdy może chcieć zrealizować swój dom według odmiennych upodobań. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Kupując kosztorys otrzymujesz go w wersji elektronicznej w formacie PDF oraz excel, przesyłany jest na podany w zamówieniu adres e-mail. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Cena kosztorysu: 590,00 zł | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Dodaj kosztorys do koszyka | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Kosztorys uproszczony | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Pakiet korzyści PRIME | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |

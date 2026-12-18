@@ -6,30 +6,16 @@
 
 - **homekoncept.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>13 990,00 zł → 13 490,00 zł<br>[Źródło](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
 
+- **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
+
 - **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>3 670,00 zł brutto → 3 570,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 
 - **e-domy.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-12 · Współpracujące z nami<br>5 690,00 zł → 5 990,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
-- **archeton.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>3 990,00 zł → 3 640,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
-
 - **archipelag.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-08 · Współpracujące z nami<br>6 900,00 zł → 5 520,00 zł<br>[Źródło](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
-
-- **dom-projekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>5 480,00 zł → 5 280,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
 - **dominanta.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-05 · Współpracujące z nami<br>5 300,00 zł → 5 035,00 zł<br>[Źródło](https://www.dominanta.pl/projekty-domow/lolek-ii-n)
 
-- **domywstylu.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
-
-- **eg-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>5 949,00 zł → 5 699,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
-
-- **mgprojekt.com.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 890,00 zł → 5 512,00 zł<br>[Źródło](https://www.mgprojekt.com.pl/amber-5)
-
 - **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-07 · Współpracujące z nami<br>3 670,00 zł brutto → 3 570,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 
-- **pro-arte.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>3 599,00 zł → 3 299,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
-
-- **projektyzwizja.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-04 · Współpracujące z nami<br>6 740,00 zł → 5 729,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
-
 - **sej-pro.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-08 · Współpracujące z nami<br>5 697,00 zł brutto → 5 397,00 zł brutto<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
-
-- **mtmstyl.com.pl · niewspółpracująca** · Obniżka ceny projektu<br>2026-12-04 · Niewspółpracujące z nami<br>6 149,00 zł → 5 749,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)

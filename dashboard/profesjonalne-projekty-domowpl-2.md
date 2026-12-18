@@ -41,7 +41,7 @@ Strony porównania: [1](profesjonalne-projekty-domowpl.md) · **2**
 | Zmiany wyglądu · Układ · STROP NAD PARTEREM | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1766 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html#tab-1) |
 | Zmiany wyglądu · Układ · PODDASZE – PRYWATNA STREFA DOMOWNIKÓW | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1766 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://profesjonalne-projekty-domow.pl/p/34/9905/dom-mistrza-aleksandra-murowany--domy-mistrzow.html#tab-1) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-18/2026-12-18-2026-12-18t132156.199285-0000-d5e0c8e8-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-18/2026-12-18-2026-12-18t155811.151893-0000-88a79a6b-porownanie.html)
 
 Strony porównania: [1](profesjonalne-projekty-domowpl.md) · **2**
 

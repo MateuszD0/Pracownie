@@ -43,7 +43,7 @@ Pozostałe strony tego porównania zawierają 1 różnic tej strony; użyj numer
 | Zmiany wyglądu · Układ · OPIS PROJEKTU | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://lipinscy.pl/projekt/annecy/) |
 | Zmiany wyglądu · Układ · Gotowy projekt domu Santander | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>113 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://lipinscy.pl/projekt/annecy/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-18/2026-12-18-2026-12-18t132156.199285-0000-d5e0c8e8-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-18/2026-12-18-2026-12-18t155811.151893-0000-88a79a6b-porownanie.html)
 
 Strony porównania: [1](lipinscypl.md) · **2**
 

@@ -56,5 +56,5 @@ Porównanie: 18.12.2026 14:26 → 19.12.2026 14:19 (czas polski). Różnica zrzu
 
 
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-porownanie.html)
 

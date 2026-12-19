@@ -8,7 +8,7 @@
 
 **Ten sam projekt:** [Ka288](https://projektyka.pl/projekty/ka288)
 
-**12 zmian w zapisanym zakresie.**
+**2 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,48 +16,37 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://projektyka.pl/)
 
-**Odczyty:** 18.12.2026 16:58 → 19.12.2026 14:21 (czas polski).
+**Odczyty:** 18.12.2026 16:58 → 19.12.2026 16:10 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-19%2Fprojektyka.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektyka.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>w atrakcyjnych cenach</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
 | Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>GARAŻE</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · KA251 4399,- | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1410 px</strong> w <strong>prawo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Kolor tła: Go to slide 2 | #<strong>F1F1F1</strong> | #<strong>1DCD1C</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Kolor tła: Go to slide 1 | #<strong>1DCD1C</strong> | #<strong>F1F1F1</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · Ka251 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1410 px</strong> w <strong>prawo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · Ka291 Sz | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>816 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · 500 zł taniej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>816 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · WIĘCEJ INFORMACJI | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1410 px</strong> w <strong>prawo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · 98.71m2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>816 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · parterowy | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>816 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Zmiany wyglądu · Układ · Ka291 Sz | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>816 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>w atrakcyjnych cenach</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-dowod-15-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-dowod-15-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-dowod-15-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-dowod-15-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 18.12.2026 16:58 | Po · 19.12.2026 14:21 |
+| Przed · 18.12.2026 16:58 | Po · 19.12.2026 16:10 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-dowod-15-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-dowod-15-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (18) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (4) — nie są ustaloną zmianą oferty</summary>
 
 - Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
 - Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
-- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
 
 Przykłady z zapisów:
 
-- BEZ GARAŻU → brak
+- Gdzie kupić projekt? → brak
+- SKONTAKTUJ SIĘ → brak
 - brak → Projekty domów
-- SZEREGOWE → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -73,5 +62,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 Powód braku odczytu: Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t131513.628295-0000-f07404fe-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-19/2026-12-19-2026-12-19t151032.820794-0000-5e6e30f3-porownanie.html)
 

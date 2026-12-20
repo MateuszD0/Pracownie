@@ -8,6 +8,22 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Tanie w budowie projekty i instrukcje, dzięki którym zachowasz kontrolę nad każdym etapem budowy i wydatkami.”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Zbuduj własny dom – projekty i instrukcje krok po kroku”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARDEROBĘ? PRAKTYCZNY PRZEWODNIK”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY, PIĘTROWY CZY Z PODDASZEM – KTÓRY WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM W STYLU KLASYCZNYM – ZALETY I CHARAKTERYSTYCZNE CECHY”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „POMYSŁ NA PODJAZD PRZED DOMEM – ZAPLANUJ PRZESTRZEŃ!”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „TECHNOLOGIE BUDOWY DOMÓW SZKIELETOWYCH – PORÓWNANIE ROZWIĄZAŃ”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARAŻ? WYMIARY, UKŁAD I WENTYLACJA”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SĄ MINIMALNE WYMIARY I POWIERZCHNIA MINIMALNEJ WIELKOŚCI DZIAŁKI BUDOWLANEJ NA WSI?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM PARTEROWY NA WĄSKĄ DZIAŁKĘ – JAKIE PROPORCJE I UKŁAD WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | Pojawił się komunikat: „JAK WYBRAĆ NOWOCZESNY PROJEKT DOMU?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „DOM 80M2 - PRAKTYCZNE ROZWIĄZANIA DLA MAŁYCH PRZESTRZENI MIESZKALNYCH”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK WYGLĄDAJĄ DOMY W STYLU ŚRÓDZIEMNOMORSKIM?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SCHODY NA PODDASZE WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „CO MOZNA ZMIENIC W PROJEKCIE DOMU – ZAKRES I KOSZTY”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MATY GRZEWCZE – PLUSY I MINUSY, DZIAŁANIE I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
 | studiokrajobrazy.pl · 2026-12-01 | „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…” → „Nasza oferta obejmuje już ponad pięćset różnych wariantów autorskich projektów, wśród których, mamy nadzieję,…”. | Potwierdzono ponownym odczytem |
 | studiokrajobrazy.pl · 2026-12-01 | „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „Nasze najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
 | sej-pro.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
@@ -17,19 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
 | projektyka.pl · 2026-12-01 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
 | projektyka.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4575,12 5199,- Najniższa cena z 30 dni przed obniżką: 5199”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4091,12 4649,- Najniższa cena z 30 dni przed obniżką: 4649”. | Potwierdzono ponownym odczytem |
-| projekty.nordarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „% PROMOCJA”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |

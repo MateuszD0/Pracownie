@@ -15,7 +15,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mtmstyl.com.pl | Projekty domów w cenie mieszkania | Obecna w zapisie · 19.12.2026 14:19<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Najniższa cena 30 dni przed promocją 5649 zł | Obecna w zapisie · 19.12.2026 14:19<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Do końca PROMOCJI pozostało | Obecna w zapisie · 19.12.2026 14:19<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
-| nowoczesne-projektydomow.pl | Dopuszczamy zmiany zastosowanych materiałów, zmianę funkcji domu jak również gabarytów budynku. Do projektu dołączona jest bezpłatna zgoda Autorów domu na wprowadzenie dowolnych zmian. | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](http://www.nowoczesne-projektydomow.pl/projekty,10,0,223) |
+| nowoczesne-projektydomow.pl | Dopuszczamy zmiany zastosowanych materiałów, zmianę funkcji domu jak również gabarytów budynku. Do projektu dołączona jest bezpłatna zgoda Autorów domu na wprowadzenie dowolnych zmian. | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](http://www.nowoczesne-projektydomow.pl/projekty,10,0,223) |
 | opusdom.pl | AKTUALNE PROMOCJE | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/) |
 | opusdom.pl | SUPERPROMOCJA -30% 229,7 m² Rino II 5650,00 zł Pierwotna cena wynosiła: 5650,00 zł. 3955,00 zł Aktualna cena wynosi: 3955,00 zł. | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/) |
 | opusdom.pl | PROMOCJA NA ADAPTACJĘ | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/) |
@@ -23,13 +23,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | opusdom.pl | SUPERPROMOCJA -30% 229,7 m² Rino II 5650,00 zł Pierwotna cena wynosiła: 5650,00 zł. 3955,00 zł Aktualna cena wynosi: 3955,00 zł. -15% 224,2 m² Bergamo 8100,00 zł Pierwotna cena wynosiła: 8100,00 zł. 6885,00 zł Aktualna cena wynosi: 6885,00 zł. -15% 124,5 m² Karmel BL 4950,00 zł Pierwotna cena wynosiła: 4950,00 zł. 4207,50 zł Aktualna cena wynosi: 4207,50 zł. -15% 174 m² Magnolia 4850,00 zł Pierwo… | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/) |
 | opusdom.pl | SUPERPROMOCJA -30% | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/) |
 | opusdom.pl | bezpłatna wycena zmian i adaptacji | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://opusdom.pl/produkt/ami-ii/) |
-| partero.pl | Dołącz do klubu Partero! Zapisz się do newslettera by nie przegapić nowych projektów i promocji! Zapisz się | Obecna w zapisie · 19.12.2026 14:20 · 19.12.2026 14:20<br>[Źródło](https://www.partero.pl/) · [Źródło](https://www.partero.pl/partero-01) |
-| penthus.pl | Kosztorys | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://www.penthus.pl/projects/hus-167) |
-| penthus.pl | Rzuty Dane techniczne Opis Kosztorys Dodatki Pliki do pobrania Analiza | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://www.penthus.pl/projects/hus-167) |
+| partero.pl | Dołącz do klubu Partero! Zapisz się do newslettera by nie przegapić nowych projektów i promocji! Zapisz się | Obecna w zapisie · 20.12.2026 12:16 · 20.12.2026 12:16<br>[Źródło](https://www.partero.pl/) · [Źródło](https://www.partero.pl/partero-01) |
+| penthus.pl | Kosztorys | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://www.penthus.pl/projects/hus-167) |
+| penthus.pl | Rzuty Dane techniczne Opis Kosztorys Dodatki Pliki do pobrania Analiza | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://www.penthus.pl/projects/hus-167) |
 | pioroarchitekci.pl | KOSZTORYS | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://www.pioroarchitekci.pl/projekty-domow/8-pa-10.html) |
-| planujdom.pl | WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt; | Obecna w zapisie · 19.12.2026 14:20 · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/) · [Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | Do końca promocji: 03 dni 09 godz. 38 min. 30 sek. | Obecna w zapisie · 19.12.2026 14:20 · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/) · [Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | Bezpłatna wymiana do 30 dni, zwrot do 14 dni | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | Bezpłatna zgoda na zmiany w projekcie | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | Bezpłatna charakterystyka energetyczna | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-| planujdom.pl | GRATIS Tablica budowy | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt; | Obecna w zapisie · 20.12.2026 12:16 · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/) · [Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Do końca promocji: 02 dni 11 godz. 42 min. 39 sek. | Obecna w zapisie · 20.12.2026 12:16 · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/) · [Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna wymiana do 30 dni, zwrot do 14 dni | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna zgoda na zmiany w projekcie | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna charakterystyka energetyczna | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | GRATIS Tablica budowy | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |

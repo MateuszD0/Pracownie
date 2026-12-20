@@ -22,18 +22,6 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 19.12.2026 14:19 | Po · 20.12.2026 12:15 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
 <details><summary>Obserwacje pomocnicze (5) — nie są ustaloną zmianą oferty</summary>
 
 - Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
@@ -56,7 +44,7 @@ Porównanie: 19.12.2026 14:19 → 20.12.2026 12:15 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://www.moj-dom-projekty.pl/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-28-po.jpg)
+
 
 ## Karta projektu
 
@@ -68,18 +56,6 @@ Porównanie: 19.12.2026 14:19 → 20.12.2026 12:15 (czas polski). Różnica zrzu
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 19.12.2026 14:19 | Po · 20.12.2026 12:15 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
 ### Grafika i wygląd — różnica do obejrzenia
 
 **Różnica zrzutów: górna część strony — przyczyna nieustalona**
@@ -88,7 +64,7 @@ Porównanie: 19.12.2026 14:19 → 20.12.2026 12:15 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://www.moj-dom-projekty.pl/projekt/A-154/bale)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-29-po.jpg)
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-porownanie.html)
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-porownanie.html)
 

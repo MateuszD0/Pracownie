@@ -22,13 +22,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 19.12.2026 14:16 | Po · 20.12.2026 12:11 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -56,7 +56,7 @@ Porównanie: 19.12.2026 14:16 → 20.12.2026 12:11 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://www.dom-projekt.pl/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-dowod-23-po.jpg)
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-32-po.jpg)
 
 ## Karta projektu
 
@@ -68,5 +68,5 @@ Porównanie: 19.12.2026 14:16 → 20.12.2026 12:11 (czas polski). Różnica zrzu
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-porownanie.html)
 

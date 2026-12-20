@@ -8,6 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hbstudio.pl | 4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://hbstudio.pl/) |
+| hbstudio.pl | Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji może mieć wpływ na konieczność dokonania zmian w projekcie katalogowym. Dodatkowe pakiety instalacji są wykonywane jako usługa i nie podlegają zwrotowi oraz wymianie. | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://hbstudio.pl/) |
+| hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
+| hexagreen.pl | Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz priorytetowy dostęp do premierowych projektów oraz specjalnych ofert promocyjnych, niedostępnych nigdzie indziej. To Twoje sprawdzone źródło inspiracji i technicznego wsparcia w jednym miejscu. | Obecna w zapisie · 20.12.2026 12:13<br>[Źródło](https://hexagreen.pl/) |
 | hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | 1x bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
@@ -29,7 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | 16 marca rozpoczęła się promocja na metalowe domki i skrzynie ogrodowe JUNO firmy Hörmann. W ramach akcji klienci mogą skorzystać z atrakcyjnych rabatów – 1000 zł brutto przy zakupie domku oraz 200 zł brutto przy zakupie skrzyni. | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Niezawodność i komfort w dobrej cenie. Sprawdź Promocję Roku 2026 Hörmann · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38212\_articles\_mainSection.jpeg | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl · https://lipinscy.pl/upload/media/projects/33855/dcp406\_detal | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38206\_articles\_mainSection.jpeg | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | WYCEŃ BEZPŁATNIE BUDOWĘ DOMU U WYKONAWCY | Obecna w zapisie · 20.12.2026 12:14<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |

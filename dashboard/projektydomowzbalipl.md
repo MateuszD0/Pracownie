@@ -8,7 +8,7 @@
 
 **Ten sam projekt:** [L-188 PROJEKT DOMU CAŁOROCZNEGO](https://www.projektydomowzbali.pl/product/169,l-188)
 
-**Niepełne porównanie — sprawdź zakres obu stron.**
+**1 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,21 +16,49 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.projektydomowzbali.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 19.12.2026 14:21 → 20.12.2026 16:29 (czas polski).
 
-**Brak odczytu**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-20%2Fprojektydomowzbali.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2F%0A%0AOpis%3A)
 
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | <strong>BAZA WIEDZY</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.projektydomowzbali.pl/) |
+
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-17-po.jpg)
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 19.12.2026 14:21 | Po · 20.12.2026 16:29 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-17-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+<details><summary>Obserwacje pomocnicze (7) — nie są ustaloną zmianą oferty</summary>
+
+- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+
+Przykłady z zapisów:
+
+- ZAJRZYJ TAKŻE DO NASZEJ BAZY WIEDZY → brak
+- Masz jeszcze pytania lub wątpliwości dotyczące wyboru? → brak
+- Potrzebujesz dodatkowych informacji - jesteśmy do Twojej dyspozycji! → brak
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+
+</details>
 
 ## Karta projektu
 
-[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/product/169,l-188)
+[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188)
 
-**Odczyty:** 19.12.2026 14:21 → brak odczytu (czas polski).
+**Odczyty:** 19.12.2026 14:21 → 20.12.2026 16:29 (czas polski).
 
-**Brak odczytu**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-20%2Fprojektydomowzbali.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2Fprojekty-domow-calorocznych%2F169%2Cl-188%0A%0AOpis%3A)
 
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+**Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-porownanie.html)
 

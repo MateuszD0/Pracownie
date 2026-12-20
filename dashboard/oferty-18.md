@@ -8,6 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| planujdom.pl | Bezpłatna wymiana do 30 dni, zwrot do 14 dni | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna zgoda na zmiany w projekcie | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | Bezpłatna charakterystyka energetyczna | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
+| planujdom.pl | GRATIS Tablica budowy | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | GRATIS Dziennik budowy | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | Bezpłatna konsultacja z architektem | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
 | planujdom.pl | Bezpłatnie sprawdzimy projekt pod Twoją działkę | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
@@ -29,7 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | pollio.pl | Przemyślany podział na strefę dzienną, sypialną oraz gospodarczą. Możliwość bezpłatnych modyfikacji ścian działowych. | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Standardy realizacji i pakiety budowy | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
 | pollio.pl | Kierownik budowy i dziennik budowy w cenie | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
-| pollio.pl | Powyższe zestawienie to nasza rekomendowana baza projektowa. Jeśli preferujesz innych producentów materiałów ściennych, izolacyjnych, stolarki lub pokrycia dachowego — nasi architekci i inżynierowie bezpłatnie uwzględnią Twoje wytyczne w projekcie i kosztorysie. | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
-| pollio.pl | Szczegółowy kosztorys inwestorski jest wiążący przez cały okres realizacji, chroniąc Cię przed inflacją i wzrostem cen materiałów. | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
-| pollio.pl | BEZPŁATNA WERYFIKACJA I WYCENA | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |
-| pollio.pl | Podaj lokalizację lub numer działki, a nasi inżynierowie bezpłatnie przeanalizują Miejscowy Plan Zagospodarowania Przestrzennego (MPZP) i przygotują precyzyjną kalkulację kosztów budowy. | Obecna w zapisie · 20.12.2026 12:16<br>[Źródło](https://pollio.pl/projekty-domow/projekt/xb8/) |

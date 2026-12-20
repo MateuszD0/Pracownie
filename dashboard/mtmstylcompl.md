@@ -8,7 +8,7 @@
 
 **Ten sam projekt:** [Malutki 12](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
-**Niepełne porównanie — sprawdź zakres obu stron.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,7 +16,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](http://www.mtmstyl.com.pl/)
 
-**Odczyty:** 19.12.2026 14:19 → 20.12.2026 12:15 (czas polski).
+**Odczyty:** 19.12.2026 14:19 → 20.12.2026 16:29 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-20%2Fmtmstyl.com.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%0A%0AOpis%3A)
 
@@ -26,9 +26,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
-**Odczyty:** 19.12.2026 14:19 → 20.12.2026 12:15 (czas polski).
+**Odczyty:** 19.12.2026 14:19 → 20.12.2026 16:29 (czas polski).
 
-**Częściowe · 146 zgodnych tekstów**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-20%2Fmtmstyl.com.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpis%3A)
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t110955.329573-0000-56e9cd8d-porownanie.html)
+**Bez ustalonej zmiany · obserwacje w szczegółach**
+
+### Grafika i wygląd — różnica do obejrzenia
+
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
+
+Porównanie: 19.12.2026 14:19 → 20.12.2026 16:29 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+
+[Otwórz stronę](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
+
+
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-porownanie.html)
 

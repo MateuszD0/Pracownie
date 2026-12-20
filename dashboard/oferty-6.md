@@ -8,13 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| domdlaciebie.com.pl | Cena promocyjna do: 22.12.2026 | Obecna w zapisie · 19.12.2026 14:17<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html) |
-| domdlaciebie.com.pl | DODATKI (12) | Obecna w zapisie · 19.12.2026 14:17<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html) |
+| domdlaciebie.com.pl | Cena promocyjna do: 22.12.2026 | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html) |
+| domdlaciebie.com.pl | DODATKI (12) | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html) |
 | domenadom.pl | PROMOCJA -250 zł DO KOŃCA PROMOCJI POZOSTAŁO: | Obecna w zapisie · 20.12.2026 12:12 · 20.12.2026 12:12<br>[Źródło](https://domenadom.pl/) · [Źródło](https://domenadom.pl/p/domena-169-a1-i532) |
 | domenadom.pl | PROMOCJA -250 zł | Obecna w zapisie · 20.12.2026 12:12 · 20.12.2026 12:12<br>[Źródło](https://domenadom.pl/) · [Źródło](https://domenadom.pl/p/domena-169-a1-i532) |
 | domenadom.pl | Kosztorys | Obecna w zapisie · 20.12.2026 12:12<br>[Źródło](https://domenadom.pl/p/domena-169-a1-i532) |
 | domenadom.pl | Szczegóły Opis Kosztorys Technologie Pliki do pobrania Dodatki | Obecna w zapisie · 20.12.2026 12:12<br>[Źródło](https://domenadom.pl/p/domena-169-a1-i532) |
-| domideaprojekt.pl | W cenie projektu: | Obecna w zapisie · 19.12.2026 14:17<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/) |
+| domideaprojekt.pl | W cenie projektu: | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://domideaprojekt.pl/projekt/domidea-1-w-6/) |
 | dominanta.pl | projekty w promocji | Obecna w zapisie · 20.12.2026 12:12<br>[Źródło](https://www.dominanta.pl/) |
 | dominanta.pl | BEZPŁATNY KATALOG ! | Obecna w zapisie · 20.12.2026 12:12<br>[Źródło](https://www.dominanta.pl/) |
 | dominanta.pl | TO JEST GRATIS! | Obecna w zapisie · 20.12.2026 12:12 · 20.12.2026 12:12<br>[Źródło](https://www.dominanta.pl/) · [Źródło](https://www.dominanta.pl/projekty-domow/lolek-ii-n) |

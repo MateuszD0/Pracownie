@@ -8,6 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektyzwizja.pl | Promocja kończy się: 22.12.2026 | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | Bezpłatna weryfikacja dopasowania projektu | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | Sprawdzimy bezpłatnie, czy Twoje zmiany są możliwe i proste do wprowadzenia przez lokalnego projektanta adaptującego. | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
+| projektyzwizja.pl | Poza minimalnymi wymiarami działki oraz odpowiednim nasłonecznieniem istotne są również przypisane do nieruchomości warunki zabudowy lub ograniczenia określone w Miejscowym Planie Zagospodarowania Przestrzennego. Jeśli masz wątpliwości, oferujemy bezpłatną analizę warunków zabudowy. | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | ZAMÓW BEZPŁATNĄ ANALIZĘ | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Kosztorys | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | projektyzwizja.pl | Szacunkowy koszt do stanu surowego zamkniętego, obliczony na podstawie rzeczywistych kosztorysów naszych projektów. | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
@@ -29,7 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Rabaty w marketach budowlanych | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | 15% rabatu na 1 dzień zakupów | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | 10% rabatu przez 12 mies. | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Bezpłatna analiza działki | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | Zamów bezpłatną analizę | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| sej-pro.pl | W cenie otrzymasz | Obecna w zapisie · 20.12.2026 12:18<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |

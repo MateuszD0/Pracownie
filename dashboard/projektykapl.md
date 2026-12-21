@@ -16,21 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://projektyka.pl/)
 
-**Odczyty:** 20.12.2026 16:29 → 21.12.2026 17:19 (czas polski).
+**Odczyty:** 20.12.2026 16:29 → 21.12.2026 20:25 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-21%2Fprojektyka.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektyka.pl%2F%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-<details><summary>Obserwacje pomocnicze (3) — nie są ustaloną zmianą oferty</summary>
+<details><summary>Obserwacje pomocnicze (5) — nie są ustaloną zmianą oferty</summary>
 
 - Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
 
 Przykłady z zapisów:
 
 - Gdzie kupić projekt? → brak
-- SKONTAKTUJ SIĘ → brak
 - Znalazłeś już wymarzony dom? Może masz pytania i potrzebujesz żeby ktoś Ci doradził? Nasza pracownia współpracuje z wieloma firmami. Jeśli… → brak
+- PORADNIK PROJEKTYKI → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -46,5 +46,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 Powód braku odczytu: Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-porownanie.html)
 

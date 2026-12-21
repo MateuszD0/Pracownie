@@ -8,6 +8,17 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Poprzednie promocje”. | Zaobserwowana zmiana |
+| opprojekt.com.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Nowość w naszej bazie: Poznaj projekt Grala – elegancki dom z poddaszem użytkowym i garażem! 30 października 2026 Szukasz domu z poddaszem, który połączy tradycyjny urok z nowocze…”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
+| modernhouse-projekty.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Sprawdzono w serwisie |
+| kbprojekt.pl · 2026-12-04 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| horyzont.com · 2026-12-04 | Pojawił się komunikat: „Dodatki z rabatem 50%”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-04 | Zmiana komunikatu oferty: „Dodatki do projektu” → „Dodatki z rabatem 50%” | Sprawdzono w serwisie |
+| horyzont.com · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
 | eg-domy.pl · 2026-12-04 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
@@ -22,14 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-04 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-04 | Nowy dodatek lub pakiet: „KOSZTORYS BUDOWLANY I PRZEDMIAR ROBÓT” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| domenadom.pl · 2026-12-04 | „Domena 171 C2NOWOŚĆ” → „Domena 171 C”. | Potwierdzono ponownym odczytem |
-| domenadom.pl · 2026-12-04 | „Domena 171 CNOWOŚĆ” → „Domena 171 C5”. | Potwierdzono ponownym odczytem |
-| domenadom.pl · 2026-12-04 | „Domena 171 C5NOWOŚĆ” → „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |

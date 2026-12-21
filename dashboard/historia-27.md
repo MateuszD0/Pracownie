@@ -8,6 +8,17 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK WYGLĄDAJĄ DOMY W STYLU ŚRÓDZIEMNOMORSKIM?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SCHODY NA PODDASZE WYBRAĆ?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „CO MOZNA ZMIENIC W PROJEKCIE DOMU – ZAKRES I KOSZTY”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MATY GRZEWCZE – PLUSY I MINUSY, DZIAŁANIE I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2026-12-01 | „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…” → „Nasza oferta obejmuje już ponad pięćset różnych wariantów autorskich projektów, wśród których, mamy nadzieję,…”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2026-12-01 | „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „Nasze najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.11.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
 | projektyka.pl · 2026-12-01 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
 | projektyka.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „4575,12 5199,- Najniższa cena z 30 dni przed obniżką: 5199”. | Potwierdzono ponownym odczytem |
@@ -22,14 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pom…”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
-| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „KOD RABATOWY BF20 Dotknij, aby skopiować”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
-| postawdom24.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 30 listopada 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
-| planujdom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |

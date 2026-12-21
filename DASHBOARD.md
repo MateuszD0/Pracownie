@@ -4,11 +4,11 @@
 
 **2026-12-20 → 2026-12-21** · strona główna i ta sama karta projektu.
 
-**Porównano obie strony: 71/112 pracowni.** · [Braki porównania (41)](#braki-porównania)
+**Porównano obie strony: 91/112 pracowni.** · [Braki porównania (21)](#braki-porównania)
 
 ## Najważniejsze zmiany dnia
 
-Obniżki **0** · podwyżki **0** · porównane ceny **57/112 projektów**.
+Obniżki **0** · podwyżki **0** · porównane ceny **69/112 projektów**.
 
 W porównanych odczytach brak zweryfikowanej zmiany komunikatu z kodem, konkretnym rabatem lub dodatkiem.
 
@@ -21,17 +21,17 @@ W porównanych odczytach brak zweryfikowanej zmiany komunikatu z kodem, konkretn
 
 <!-- delivery:2026-12-21 -->Planowany start skanu: 09:00 · Pierwsza publikacja: 17:41 · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
 
-Dzisiejsze odczyty: 152/224 stron (w tym częściowe: 8). Bez odczytu: 72. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
+Dzisiejsze odczyty: 199/224 stron (w tym częściowe: 13). Bez odczytu: 25. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
 
 Dla 4 stron dostępny jest tekst, ale ocena grafiki jest ograniczona przez brak czcionek.
 
-Odczyty: 21.12.2026 17:11 – 21.12.2026 17:20, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
+Odczyty: 21.12.2026 17:11 – 21.12.2026 20:26, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
 
 </details>
 
 <details><summary>Oceny trafności alertów</summary>
 
-Oceny alertów z ostatnich 180 dni: brak ocen trafny/nietrafny; oceniono 0/2591 zapisanych alertów; nie wiem: 0; zgłoszenia pominiętych zmian: 0.
+Oceny alertów z ostatnich 180 dni: brak ocen trafny/nietrafny; oceniono 0/2602 zapisanych alertów; nie wiem: 0; zgłoszenia pominiętych zmian: 0.
 
 Wynik dotyczy tylko ocenionych alertów; nie mierzy pominiętych zmian. Oceny zapisuje się w publicznych zgłoszeniach GitHub; pojawią się w kolejnym raporcie.
 
@@ -39,7 +39,7 @@ Wynik dotyczy tylko ocenionych alertów; nie mierzy pominiętych zmian. Oceny za
 
 ## Ceny, kody i rabaty
 
-Porównywalne ceny dzień do dnia: **57/112 projektów**. Dzisiejsze jednoznaczne ceny: **58**. Brak ceny nie oznacza braku zmian.
+Porównywalne ceny dzień do dnia: **69/112 projektów**. Dzisiejsze jednoznaczne ceny: **70**. Brak ceny nie oznacza braku zmian.
 
 | Pracownia / ten sam projekt | Cena wczoraj | Cena dziś | Zmiana zł / % | Źródło |
 | --- | --- | --- | --- | --- |
@@ -47,7 +47,7 @@ Porównywalne ceny dzień do dnia: **57/112 projektów**. Dzisiejsze jednoznaczn
 
 [Wszystkie odczytane ceny, kody i warunki rabatów](dashboard/ceny-i-rabaty.md)
 
-Zapisane komunikaty z kodem lub konkretnym rabatem: **46**. Dostępne w tabeli pod linkiem powyżej; sama obecność nie potwierdza nowej promocji.
+Zapisane komunikaty z kodem lub konkretnym rabatem: **68**. Dostępne w tabeli pod linkiem powyżej; sama obecność nie potwierdza nowej promocji.
 
 <details><summary>Komunikaty obecne dziś w ofertach</summary>
 
@@ -59,7 +59,7 @@ Zapisane komunikaty z kodem lub konkretnym rabatem: **46**. Dostępne w tabeli p
 | sej-pro.pl | SWIETA500 | Projekty domów taniej o 300 zł, a z kodem SWIETA500 jeszcze o 500 zł 🔥 | Obecna w zapisie<br>21.12.2026 17:19 | [Oferta](https://www.sej-pro.pl/) |
 | 3ddom.pl | Nie podano | 50% RABATU na projekt garażu przy zakupie projektu domu (aktualnie brak) | Obecna w zapisie<br>21.12.2026 17:11 | [Oferta](https://3ddom.pl/produkt/dom-na-majowej/) |
 | 3ddom.pl | Nie podano | 50% RABATU na projekt instalacji sanitarnych przy zakupie projektu domu | Obecna w zapisie<br>21.12.2026 17:11 | [Oferta](https://3ddom.pl/produkt/dom-na-majowej/) |
-| archi-projekt.com.pl | Nie podano | Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł | Obecna w zapisie<br>21.12.2026 17:11 | [Oferta](https://archi-projekt.com.pl/) |
+| archeton.pl | Nie podano | PROMOCJA -350 zł | Obecna w zapisie<br>21.12.2026 20:24 | [Oferta](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
 
 ### Niewspółpracujące z nami
 
@@ -90,16 +90,23 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 
 | Pracownia / miejsce | Było | Jest | Ważność / weryfikacja | Dowód |
 | --- | --- | --- | --- | --- |
+| **projektydomowzbali.pl**<br>Strona główna<br>Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapyt… | Nie odnotowano w tym zapisie<br><sub>20.12.2026 16:29</sub> | Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrz…<br><sub>21.12.2026 20:25</sub> | **Priorytet: Wysoki**<br>**Sprawdzono w serwisie**<br>Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia. | [Przed / po →](dashboard/zdarzenia-projektydomowzbalipl.md#zdarzenie-ab8ee56e268b2204)<br>[Otwórz stronę](https://www.projektydomowzbali.pl/)<br>[Sprawdzone warunki](https://www.projektydomowzbali.pl/) |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | wnętrze salonu jadalni kuchni – w domu wakacyjnym<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-1673bf632577969d)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
 | **mgprojekt.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Anna Nejman 2026-12-17 \[licznik\]<br><sub>20.12.2026 12:15</sub> | Julia Kostrzewa 2026-12-21 \[licznik\]<br><sub>21.12.2026 17:16</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-mgprojektcompl.md#zdarzenie-1d3a996a0e7a6974)<br>[Otwórz stronę](https://www.mgprojekt.com.pl/#home) |
 | **planujdom.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Projekt domu PLANUJDOM 198<br><sub>20.12.2026 12:16</sub> | Projekt domu PLANUJDOM 169<br><sub>21.12.2026 17:17</sub> | **Priorytet: Standardowy**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-planujdompl.md#zdarzenie-0693da5a0047472a)<br>[Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
 | **archand.pl**<br>Karta projektu<br>Funkcjonalności | Więcej o: Kosztorys na roboty budowlane<br><sub>20.12.2026 12:23</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 17:25</sub> | **Priorytet: Standardowy**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-archandpl.md#zdarzenie-130ca98d44cd070b)<br>[Otwórz stronę](https://www.archand.pl/zamowienie/) |
-| **mgprojekt.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Justyna Mazurek 2026-12-17 \[licznik\]<br><sub>20.12.2026 12:15</sub> | Olka Sobczak 2026-12-21 \[licznik\]<br><sub>21.12.2026 17:16</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-mgprojektcompl.md#zdarzenie-a96226917bcfa7b4)<br>[Otwórz stronę](https://www.mgprojekt.com.pl/#home) |
-| **mgprojekt.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Zuzanna Natysiak 2026-12-17 \[licznik\]<br><sub>20.12.2026 12:15</sub> | Waldemar Witkowski 2026-12-21 \[licznik\]<br><sub>21.12.2026 17:16</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-mgprojektcompl.md#zdarzenie-b00a0e35d76a279b)<br>[Otwórz stronę](https://www.mgprojekt.com.pl/#home) |
 
-<details><summary>Pozostałe ważne zmiany (8)</summary>
+<details><summary>Pozostałe ważne zmiany (15)</summary>
 
 | Pracownia / miejsce | Było | Jest | Ważność / weryfikacja | Dowód |
 | --- | --- | --- | --- | --- |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Dom 31 – Łodygowice / Żywiec<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-35a2929c1ab75882)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | letniskowy 12 – nad Narwią<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-389ea97f99941071)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | dom 28 – Zawoja / Sucha B.<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-439807207961d7f1)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Osiedle domów jednorodzinnych w górach<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-c67c98da439b45e1)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
+| **machonarchitekci.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Dom 20 – Lachowice – Sucha Besk<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-machonarchitekcipl.md#zdarzenie-dfaf9e1d334e77c5)<br>[Otwórz stronę](https://machonarchitekci.pl/) |
+| **mgprojekt.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Justyna Mazurek 2026-12-17 \[licznik\]<br><sub>20.12.2026 12:15</sub> | Olka Sobczak 2026-12-21 \[licznik\]<br><sub>21.12.2026 17:16</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-mgprojektcompl.md#zdarzenie-a96226917bcfa7b4)<br>[Otwórz stronę](https://www.mgprojekt.com.pl/#home) |
+| **mgprojekt.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Zuzanna Natysiak 2026-12-17 \[licznik\]<br><sub>20.12.2026 12:15</sub> | Waldemar Witkowski 2026-12-21 \[licznik\]<br><sub>21.12.2026 17:16</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-mgprojektcompl.md#zdarzenie-b00a0e35d76a279b)<br>[Otwórz stronę](https://www.mgprojekt.com.pl/#home) |
 | **planujdom.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Projekt domu PLANUJDOM 203<br><sub>20.12.2026 12:16</sub> | Projekt domu PLANUJDOM 202<br><sub>21.12.2026 17:17</sub> | **Priorytet: Standardowy**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-planujdompl.md#zdarzenie-1fa8f3c9201061b0)<br>[Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
 | **planujdom.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Projekt domu PLANUJDOM 179<br><sub>20.12.2026 12:16</sub> | Projekt domu PLANUJDOM 193<br><sub>21.12.2026 17:17</sub> | **Priorytet: Standardowy**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-planujdompl.md#zdarzenie-4690408521cbeded)<br>[Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
 | **planujdom.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Projekt domu PLANUJDOM 214<br><sub>20.12.2026 12:16</sub> | Projekt domu PLANUJDOM 212<br><sub>21.12.2026 17:17</sub> | **Priorytet: Standardowy**<br>**Zaobserwowana zmiana** | [Przed / po →](dashboard/zdarzenia-planujdompl.md#zdarzenie-97c70c7a328ccfb2)<br>[Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
@@ -136,6 +143,7 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 
 | Pracownia / miejsce | Było | Jest | Ważność / weryfikacja | Dowód |
 | --- | --- | --- | --- | --- |
+| **e-domy.pl**<br>Karta projektu<br>Nie odnotowano wcześniejszego komunikatu: „ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%”. W sprawdzonym serwisie znaleziono również: „PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ” | ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Wysoki**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-e-domypl.md#zdarzenie-62d0e78d4dc9abb1)<br>[Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)<br>[Sprawdzone warunki](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/#dodatki) |
 | **archand.pl**<br>Karta projektu<br>Dodatki i pakiety | Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł<br><sub>20.12.2026 12:23</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 17:25</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-archandpl.md#zdarzenie-63788776192595d6)<br>[Otwórz stronę](https://www.archand.pl/zamowienie/) |
 | **archand.pl**<br>Karta projektu<br>Dodatki i pakiety | Więcej o: Dodatkowy 4 egzemplarz projektu<br><sub>20.12.2026 12:23</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 17:25</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-archandpl.md#zdarzenie-9731b8be80f0830b)<br>[Otwórz stronę](https://www.archand.pl/zamowienie/) |
 | **archstodola.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | STODOŁA Z WIDOKIEM<br><sub>20.12.2026 12:22</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 17:24</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Nie zakończono dodatkowego odczytu komunikacji. | [Przed / po →](dashboard/zdarzenia-archstodolapl.md#zdarzenie-b75c8cb246a44383)<br>[Otwórz stronę](https://archstodola.pl/stodola-chalet-p-14.html) |
@@ -147,40 +155,51 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 
 | Pracownia / miejsce | Było | Jest | Ważność / weryfikacja | Dowód |
 | --- | --- | --- | --- | --- |
+| **hbstudio.pl**<br>Strona główna<br>Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy… | Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych ins…<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Wysoki**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-hbstudiopl.md#zdarzenie-5da905d2dcc48546)<br>[Otwórz stronę](https://hbstudio.pl/)<br>[Sprawdzone warunki](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/#kosztorysy) |
+| **hbstudio.pl**<br>Strona główna<br>Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | 4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-hbstudiopl.md#zdarzenie-738bd5e7fc2a8042)<br>[Otwórz stronę](https://hbstudio.pl/)<br>[Sprawdzone warunki](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/#kosztorysy) |
+| **hbstudio.pl**<br>Strona główna<br>Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy… | Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Pań…<br><sub>20.12.2026 16:28</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 20:24</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia. | [Przed / po →](dashboard/zdarzenia-hbstudiopl.md#zdarzenie-9de0abf9f6db1856)<br>[Otwórz stronę](https://hbstudio.pl/)<br>[Sprawdzone warunki](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/#kosztorysy) |
 | **hexagreen.pl**<br>Strona główna<br>Komunikacja sprzedażowa | HG Premium<br><sub>20.12.2026 12:26</sub> | Nie odnotowano w tym zapisie<br><sub>21.12.2026 17:27</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Nie zakończono dodatkowego odczytu komunikacji. | [Przed / po →](dashboard/zdarzenia-hexagreenpl.md#zdarzenie-7aa26fda2b63b407)<br>[Otwórz stronę](https://hexagreen.pl/) |
 | **hexagreen.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>20.12.2026 12:26</sub> | Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjn…<br><sub>21.12.2026 17:27</sub> | **Priorytet: Standardowy**<br>**Do sprawdzenia**<br>Nie zakończono dodatkowego odczytu komunikacji. | [Przed / po →](dashboard/zdarzenia-hexagreenpl.md#zdarzenie-7d597d095fd85f94)<br>[Otwórz stronę](https://hexagreen.pl/#swiper-wrapper-99b94e353797bb45) |
 
 
 ## Braki porównania
 
-**41 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
+**21 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
 
-### Odczyty do ponowienia lub sprawdzenia · 58 stron
+### Odczyt działa — potrzebna historia · 2 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
-| [1001studio.pl](dashboard/1001studiopl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "https://1001studio.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [1001studio.pl](dashboard/1001studiopl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "https://www.1001studio.pl/product/projekt-domu-bolonia-blizniak-dla-jednego-segmentu", "title": "Proszę czekać…", "text\_length": 37, "text\_ | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [opushome.pl](dashboard/opushomepl.md#strona-główna)<br>Strona główna | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 2 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
+| [opushome.pl](dashboard/opushomepl.md#karta-projektu)<br>Karta projektu | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 2 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
+
+### Odczyty do ponowienia lub sprawdzenia · 16 stron
+
+| Pracownia / strona | Stan odczytu | Co dalej |
+| --- | --- | --- |
 | [agrobisp.pl](dashboard/agrobisppl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.agrobisp.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [agrobisp.pl](dashboard/agrobisppl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.agrobisp.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [archbb.pl](dashboard/archbbpl.md#strona-główna)<br>Strona główna | **Błąd serwera pracowni**<br>Przejściowy błąd HTTP 500 | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [archeton.pl](dashboard/archetonpl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [archeton.pl](dashboard/archetonpl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [archetyp.pl](dashboard/archetyppl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezgodny adres, zakres, przeglądarka lub niepełny zapis komunikacji; nie ustalono zmian. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
-| [archiportal.pl](dashboard/archiportalpl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [archiportal.pl](dashboard/archiportalpl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [architeka.pl](dashboard/architekapl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [architeka.pl](dashboard/architekapl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [birylo.pl](dashboard/birylopl.md#karta-projektu)<br>Karta projektu | **Nie wybrano stałej karty**<br>Nie ustalono poprawnej karty projektu. | Zweryfikować pojedynczy projekt w katalogu pracowni i zapisać jego stały adres. |
+| [fortecaklimatyczna.pl](dashboard/fortecaklimatycznapl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Witryna ogranicza liczbę odczytów (429). | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [galeriadomow.pl](dashboard/galeriadomowpl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Błąd komunikacji HTTP/2 z serwerem witryny. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [galeriadomow.pl](dashboard/galeriadomowpl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Błąd komunikacji HTTP/2 z serwerem witryny. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [housecollection.pl](dashboard/housecollectionpl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl; Wykryto niezaładowane obrazy; porównanie wizualne może być niepełne. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 
-[Dalsze strony 13–36](dashboard/odczyty-repair-2.md) · [Dalsze strony 37–58](dashboard/odczyty-repair-3.md)
+[Dalsze strony 13–16](dashboard/odczyty-repair-2.md)
 
-### Dostęp lub adres wymaga potwierdzenia · 11 stron
+### Dostęp lub adres wymaga potwierdzenia · 12 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
 | [archido.pl](dashboard/archidopl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
 | [domyciekawe.pl](dashboard/domyciekawepl.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 | [domyigaraze.pl](dashboard/domyigarazepl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
+| [domyzmieta.pl](dashboard/domyzmietapl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
 | [improjekty.pl](dashboard/improjektypl.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 | [lk-projekt.pl](dashboard/lk-projektpl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
 | [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
@@ -190,13 +209,12 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | [skahus.pl](dashboard/skahuspl.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 | [skahus.pl](dashboard/skahuspl.md#karta-projektu)<br>Karta projektu | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 
-### Wybór karty zależy od odczytu strony głównej · 8 stron
+### Wybór karty zależy od odczytu strony głównej · 7 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
 | [archbb.pl](dashboard/archbbpl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
 | [archido.pl](dashboard/archidopl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
-| [birylo.pl](dashboard/birylopl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
 | [domyciekawe.pl](dashboard/domyciekawepl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
 | [domyigaraze.pl](dashboard/domyigarazepl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
 | [domyzmieta.pl](dashboard/domyzmietapl.md#karta-projektu)<br>Karta projektu | **Wybór karty wstrzymany**<br>Wybór stałego projektu wymaga odczytu strony głównej lub potwierdzonego adresu karty. | Najpierw przywrócić odczyt strony głównej. |
@@ -234,9 +252,9 @@ Te pracownie nie mają stron WWW; są w wykazie partnerów i nie są skanowane.
 
 </details>
 
-Komunikaty ofert w ostatnim odczycie (690): [1](dashboard/oferty-1.md) · [2](dashboard/oferty-2.md) · [3](dashboard/oferty-3.md) · [4](dashboard/oferty-4.md) · [5](dashboard/oferty-5.md) · [6](dashboard/oferty-6.md) · [7](dashboard/oferty-7.md) · [8](dashboard/oferty-8.md) · [9](dashboard/oferty-9.md) · [10](dashboard/oferty-10.md) · [11](dashboard/oferty-11.md) · [12](dashboard/oferty-12.md) · [13](dashboard/oferty-13.md) · [14](dashboard/oferty-14.md) · [15](dashboard/oferty-15.md) · [16](dashboard/oferty-16.md) · [17](dashboard/oferty-17.md) · [18](dashboard/oferty-18.md) · [19](dashboard/oferty-19.md) · [20](dashboard/oferty-20.md) · [21](dashboard/oferty-21.md) · [22](dashboard/oferty-22.md) · [23](dashboard/oferty-23.md) · [24](dashboard/oferty-24.md) · [25](dashboard/oferty-25.md) · [26](dashboard/oferty-26.md) · [27](dashboard/oferty-27.md) · [28](dashboard/oferty-28.md)
+Komunikaty ofert w ostatnim odczycie (686): [1](dashboard/oferty-1.md) · [2](dashboard/oferty-2.md) · [3](dashboard/oferty-3.md) · [4](dashboard/oferty-4.md) · [5](dashboard/oferty-5.md) · [6](dashboard/oferty-6.md) · [7](dashboard/oferty-7.md) · [8](dashboard/oferty-8.md) · [9](dashboard/oferty-9.md) · [10](dashboard/oferty-10.md) · [11](dashboard/oferty-11.md) · [12](dashboard/oferty-12.md) · [13](dashboard/oferty-13.md) · [14](dashboard/oferty-14.md) · [15](dashboard/oferty-15.md) · [16](dashboard/oferty-16.md) · [17](dashboard/oferty-17.md) · [18](dashboard/oferty-18.md) · [19](dashboard/oferty-19.md) · [20](dashboard/oferty-20.md) · [21](dashboard/oferty-21.md) · [22](dashboard/oferty-22.md) · [23](dashboard/oferty-23.md) · [24](dashboard/oferty-24.md) · [25](dashboard/oferty-25.md) · [26](dashboard/oferty-26.md) · [27](dashboard/oferty-27.md) · [28](dashboard/oferty-28.md)
 
-Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia-2.md) · [3](dashboard/historia-3.md) · [4](dashboard/historia-4.md) · [5](dashboard/historia-5.md) · [6](dashboard/historia-6.md) · [7](dashboard/historia-7.md) · [8](dashboard/historia-8.md) · [9](dashboard/historia-9.md) · [10](dashboard/historia-10.md) · [11](dashboard/historia-11.md) · [12](dashboard/historia-12.md) · [13](dashboard/historia-13.md) · [14](dashboard/historia-14.md) · [15](dashboard/historia-15.md) · [16](dashboard/historia-16.md) · [17](dashboard/historia-17.md) · [18](dashboard/historia-18.md) · [19](dashboard/historia-19.md) · [20](dashboard/historia-20.md) · [21](dashboard/historia-21.md) · [22](dashboard/historia-22.md) · [23](dashboard/historia-23.md) · [24](dashboard/historia-24.md) · [25](dashboard/historia-25.md) · [26](dashboard/historia-26.md) · [27](dashboard/historia-27.md) · [28](dashboard/historia-28.md) · [29](dashboard/historia-29.md) · [30](dashboard/historia-30.md) · [31](dashboard/historia-31.md) · [32](dashboard/historia-32.md) · [33](dashboard/historia-33.md) · [34](dashboard/historia-34.md) · [35](dashboard/historia-35.md) · [36](dashboard/historia-36.md) · [37](dashboard/historia-37.md) · [38](dashboard/historia-38.md) · [39](dashboard/historia-39.md) · [40](dashboard/historia-40.md) · [41](dashboard/historia-41.md) · [42](dashboard/historia-42.md) · [43](dashboard/historia-43.md) · [44](dashboard/historia-44.md) · [45](dashboard/historia-45.md) · [46](dashboard/historia-46.md) · [47](dashboard/historia-47.md) · [48](dashboard/historia-48.md) · [49](dashboard/historia-49.md) · [50](dashboard/historia-50.md) · [51](dashboard/historia-51.md) · [52](dashboard/historia-52.md) · [53](dashboard/historia-53.md) · [54](dashboard/historia-54.md) · [55](dashboard/historia-55.md) · [56](dashboard/historia-56.md) · [57](dashboard/historia-57.md) · [58](dashboard/historia-58.md) · [59](dashboard/historia-59.md) · [60](dashboard/historia-60.md) · [61](dashboard/historia-61.md) · [62](dashboard/historia-62.md) · [63](dashboard/historia-63.md) · [64](dashboard/historia-64.md) · [65](dashboard/historia-65.md) · [66](dashboard/historia-66.md) · [67](dashboard/historia-67.md) · [68](dashboard/historia-68.md) · [69](dashboard/historia-69.md) · [70](dashboard/historia-70.md) · [71](dashboard/historia-71.md) · [72](dashboard/historia-72.md) · [73](dashboard/historia-73.md) · [74](dashboard/historia-74.md) · [75](dashboard/historia-75.md) · [76](dashboard/historia-76.md) · [77](dashboard/historia-77.md) · [78](dashboard/historia-78.md) · [79](dashboard/historia-79.md) · [80](dashboard/historia-80.md) · [81](dashboard/historia-81.md) · [82](dashboard/historia-82.md) · [83](dashboard/historia-83.md) · [84](dashboard/historia-84.md) · [85](dashboard/historia-85.md) · [86](dashboard/historia-86.md) · [87](dashboard/historia-87.md) · [88](dashboard/historia-88.md) · [89](dashboard/historia-89.md) · [90](dashboard/historia-90.md) · [91](dashboard/historia-91.md) · [92](dashboard/historia-92.md) · [93](dashboard/historia-93.md) · [94](dashboard/historia-94.md) · [95](dashboard/historia-95.md) · [96](dashboard/historia-96.md) · [97](dashboard/historia-97.md) · [98](dashboard/historia-98.md) · [99](dashboard/historia-99.md) · [100](dashboard/historia-100.md) · [101](dashboard/historia-101.md) · [102](dashboard/historia-102.md) · [103](dashboard/historia-103.md) · [104](dashboard/historia-104.md)
+Historia zdarzeń (2602): [1](dashboard/historia-1.md) · [2](dashboard/historia-2.md) · [3](dashboard/historia-3.md) · [4](dashboard/historia-4.md) · [5](dashboard/historia-5.md) · [6](dashboard/historia-6.md) · [7](dashboard/historia-7.md) · [8](dashboard/historia-8.md) · [9](dashboard/historia-9.md) · [10](dashboard/historia-10.md) · [11](dashboard/historia-11.md) · [12](dashboard/historia-12.md) · [13](dashboard/historia-13.md) · [14](dashboard/historia-14.md) · [15](dashboard/historia-15.md) · [16](dashboard/historia-16.md) · [17](dashboard/historia-17.md) · [18](dashboard/historia-18.md) · [19](dashboard/historia-19.md) · [20](dashboard/historia-20.md) · [21](dashboard/historia-21.md) · [22](dashboard/historia-22.md) · [23](dashboard/historia-23.md) · [24](dashboard/historia-24.md) · [25](dashboard/historia-25.md) · [26](dashboard/historia-26.md) · [27](dashboard/historia-27.md) · [28](dashboard/historia-28.md) · [29](dashboard/historia-29.md) · [30](dashboard/historia-30.md) · [31](dashboard/historia-31.md) · [32](dashboard/historia-32.md) · [33](dashboard/historia-33.md) · [34](dashboard/historia-34.md) · [35](dashboard/historia-35.md) · [36](dashboard/historia-36.md) · [37](dashboard/historia-37.md) · [38](dashboard/historia-38.md) · [39](dashboard/historia-39.md) · [40](dashboard/historia-40.md) · [41](dashboard/historia-41.md) · [42](dashboard/historia-42.md) · [43](dashboard/historia-43.md) · [44](dashboard/historia-44.md) · [45](dashboard/historia-45.md) · [46](dashboard/historia-46.md) · [47](dashboard/historia-47.md) · [48](dashboard/historia-48.md) · [49](dashboard/historia-49.md) · [50](dashboard/historia-50.md) · [51](dashboard/historia-51.md) · [52](dashboard/historia-52.md) · [53](dashboard/historia-53.md) · [54](dashboard/historia-54.md) · [55](dashboard/historia-55.md) · [56](dashboard/historia-56.md) · [57](dashboard/historia-57.md) · [58](dashboard/historia-58.md) · [59](dashboard/historia-59.md) · [60](dashboard/historia-60.md) · [61](dashboard/historia-61.md) · [62](dashboard/historia-62.md) · [63](dashboard/historia-63.md) · [64](dashboard/historia-64.md) · [65](dashboard/historia-65.md) · [66](dashboard/historia-66.md) · [67](dashboard/historia-67.md) · [68](dashboard/historia-68.md) · [69](dashboard/historia-69.md) · [70](dashboard/historia-70.md) · [71](dashboard/historia-71.md) · [72](dashboard/historia-72.md) · [73](dashboard/historia-73.md) · [74](dashboard/historia-74.md) · [75](dashboard/historia-75.md) · [76](dashboard/historia-76.md) · [77](dashboard/historia-77.md) · [78](dashboard/historia-78.md) · [79](dashboard/historia-79.md) · [80](dashboard/historia-80.md) · [81](dashboard/historia-81.md) · [82](dashboard/historia-82.md) · [83](dashboard/historia-83.md) · [84](dashboard/historia-84.md) · [85](dashboard/historia-85.md) · [86](dashboard/historia-86.md) · [87](dashboard/historia-87.md) · [88](dashboard/historia-88.md) · [89](dashboard/historia-89.md) · [90](dashboard/historia-90.md) · [91](dashboard/historia-91.md) · [92](dashboard/historia-92.md) · [93](dashboard/historia-93.md) · [94](dashboard/historia-94.md) · [95](dashboard/historia-95.md) · [96](dashboard/historia-96.md) · [97](dashboard/historia-97.md) · [98](dashboard/historia-98.md) · [99](dashboard/historia-99.md) · [100](dashboard/historia-100.md) · [101](dashboard/historia-101.md) · [102](dashboard/historia-102.md) · [103](dashboard/historia-103.md) · [104](dashboard/historia-104.md) · [105](dashboard/historia-105.md)
 
 ### Nierozstrzygnięte z wcześniejszych dni
 
@@ -244,10 +262,10 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **mgprojekt.com.pl**: brak · od 2026-10-28; następna próba: 2026-12-22
 - **alexanderstudio.pl**: Promocja od 2026-11-03, koniec za: · od 2026-11-06; następna próba: 2026-12-22
 - **sprytnaoaza.pl**: brak · od 2026-11-17; następna próba: 2026-12-22
-- **projektdomudo100m2.pl**: 🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem… · od 2026-11-27; następna próba: 2026-12-21
+- **projektdomudo100m2.pl**: 🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem… · od 2026-11-27; następna próba: 2026-12-22
 - **studioatrium.pl**: Zakup projektu domu w Studio Atrium to przejrzysty i łatwy proces, który składa się z kilku etapów. Aby wybrać idealny projekt domu, warto zapoznać się z ofertą projektów znajdują… · od 2026-11-13; następna próba: 2026-12-22
 - **dobredomy.pl**: Promocja do –1000 zł na wybrane projekty · od 2026-12-02; następna próba: 2026-12-22
-- **pro-arte.pl**: Kup taniej, okresowe promocje · od 2026-11-19; następna próba: 2026-12-21
+- **pro-arte.pl**: Kup taniej, okresowe promocje · od 2026-11-19; następna próba: 2026-12-22
 - **sej-pro.pl**: Bezpłatne pozwolenie na zmiany · od 2026-11-14; następna próba: 2026-12-22
 - **alexanderstudio.pl**: Promocja jeszcze się nie rozpoczęła. · od 2026-10-27; następna próba: 2026-12-22
 - **horyzont.com**: Zamknij pasek promocji · od 2026-12-02; następna próba: 2026-12-22
@@ -255,8 +273,8 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **projektstodola.pl**: RZUT WERSJA LUSTRZANE ODBICIE: · od 2026-11-11; następna próba: 2026-12-20
 - **kreodom.pl**: NOWOCZESNA PRODUKCJA PANELI SIP I WARSTWOWYCH – JAK TECHNOLOGIA GLUESTREAM WSPIERA ROZWÓJ PREFABRYKACJI? · od 2026-11-25; następna próba: 2026-12-22
 - **hexagreen.pl**: 4 Optymalne ustawienie domu · od 2026-11-19; następna próba: 2026-12-22
+- **hbstudio.pl**: Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dosto… · od 2026-11-14; następna próba: 2026-12-22
 - **archstodola.pl**: STODOŁA Z WIDOKIEM · od 2026-11-12; następna próba: 2026-12-22
-- **e-domy.pl**: Cena projektu · od 2026-11-30; następna próba: 2026-12-21
 - **hexagreen.pl**: brak · od 2026-11-18; następna próba: 2026-12-22
 - **homekoncept.pl**: brak · od 2026-11-17; następna próba: 2026-12-22
 - **studioatrium.pl**: RABAT 450 · od 2026-11-26; następna próba: 2026-12-22
@@ -267,7 +285,7 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **kreodom.pl**: brak · od 2026-11-19; następna próba: 2026-12-22
 - **projektstodola.pl**: brak · od 2026-11-10; następna próba: 2026-12-20
 - **zbudujsamdom.pl**: Najniższa cena pakietu z 30 dni przed obniżką: 499 zł. · od 2026-10-27; następna próba: 2026-12-22
-- **projektdomudo100m2.pl**: 🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc? · od 2026-12-01; następna próba: 2026-12-21
+- **projektdomudo100m2.pl**: 🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pomóc? · od 2026-12-01; następna próba: 2026-12-22
 - **projektyzwizja.pl**: Promocja kończy się: 29.10.2026 · od 2026-10-30; następna próba: 2026-12-22
 - **sej-pro.pl**: PDF · bezpłatnie · od 2026-11-14; następna próba: 2026-12-22
 - **horyzont.com**: WYŚWIETL PRODUKTY · od 2026-11-28; następna próba: 2026-12-22
@@ -277,23 +295,21 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **sprytnaoaza.pl**: Kontynuuj zakupy · od 2026-11-16; następna próba: 2026-12-22
 - **archipelag.pl**: brak · od 2026-11-06; następna próba: 2026-12-22
 - **alexanderstudio.pl**: Promocja od 2026-11-10, koniec za: · od 2026-11-13; następna próba: 2026-12-22
-- **e-domy.pl**: Powierzchnia użytkowa · od 2026-11-30; następna próba: 2026-12-21
 - **hexagreen.pl**: brak · od 2026-11-18; następna próba: 2026-12-22
 - **kreodom.pl**: brak · od 2026-11-25; następna próba: 2026-12-22
 - **archipelag.pl**: Promocja październikowa! 20% RABATU na projekty domów · od 2026-10-30; następna próba: 2026-12-22
 - **homekoncept.pl**: brak · od 2026-11-17; następna próba: 2026-12-22
 - **myhome.eco**: Promocja! · od 2026-12-02; następna próba: 2026-12-22
 - **archipelag.pl**: brak · od 2026-12-07; następna próba: 2026-12-22
-- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-21
+- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-22
 - **domoweklimaty.pl**: Promocja: -500 zł na projekty domów! 10d:14h:34m:58s · od 2026-11-21; następna próba: 2026-12-22
 - **hexagreen.pl**: brak · od 2026-11-18; następna próba: 2026-12-22
 - **planujdom.pl**: Darmowa dostawa · od 2026-12-05; następna próba: 2026-12-22
-- **pro-arte.pl**: RABAT 500 ZŁ · od 2026-12-03; następna próba: 2026-12-21
+- **pro-arte.pl**: RABAT 500 ZŁ · od 2026-12-03; następna próba: 2026-12-22
 - **planujdom.pl**: 14 dni na zwrot · od 2026-12-05; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: PROMOCJA DO PONIEDZIAŁKU · od 2026-10-27; następna próba: 2026-12-22
-- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-21
+- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-22
 - **studioatrium.pl**: Projekty domów są rezultatem pracy grupy specjalistów, w której skład wchodzą eksperci z różnych dziedzin: architektury, budownictwa, instalacji elektrycznych oraz wodnokanalizacy… · od 2026-11-13; następna próba: 2026-12-22
-- **e-domy.pl**: Koszt budowy · od 2026-11-30; następna próba: 2026-12-21
 - **kreodom.pl**: brak · od 2026-11-27; następna próba: 2026-12-22
 - **dom-projekt.pl**: Promocja! Oszczędzasz 300 zł · od 2026-12-01; następna próba: 2026-12-22
 - **kreodom.pl**: JAKIE ZBIORNIKI NA GAZ PŁYNNY WYBRAĆ DO OGRZEWANIA DOMU · od 2026-11-27; następna próba: 2026-12-22
@@ -308,11 +324,12 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **planujdom.pl**: BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt; · od 2026-12-01; następna próba: 2026-12-22
 - **archstodola.pl**: STODOŁA CHALET Z BALA · od 2026-11-15; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: Najczęściej wybierane projekty i pakiety · od 2026-10-27; następna próba: 2026-12-22
+- **hbstudio.pl**: Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji mo… · od 2026-11-14; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: KUP PAKIET – 333 ZŁ · od 2026-10-27; następna próba: 2026-12-22
 - **kreodom.pl**: KIEDY KOCIOŁ NA PELLET Z ZEWNĘTRZNYM PALNIKIEM SPRAWDZI SIĘ LEPIEJ NIŻ TRADYCYJNY PIEC? · od 2026-11-27; następna próba: 2026-12-22
 - **projektstodola.pl**: Promocja · od 2026-11-30; następna próba: 2026-12-20
 - **lipinscy.pl**: Rozwiązania do domu w promocji Hörmann · od 2026-12-09; następna próba: 2026-12-22
-- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-21
+- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-22
 - **archstodola.pl**: brak · od 2026-11-17; następna próba: 2026-12-22
 - **studioatrium.pl**: PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 25-11-2026 · od 2026-11-26; następna próba: 2026-12-22
 - **lipinscy.pl**: Promocja firmy Hörmann od miesięcy cieszy się zainteresowaniem inwestorów i właścicieli domów. Wszyscy, którzy nie zdążyli z niej skorzystać mają jeszcze szansę, ponieważ oferta z… · od 2026-12-09; następna próba: 2026-12-22
@@ -320,28 +337,23 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **projekty.nordarchitekci.pl**: Nasze kosztorysy opracowywane są na podstawie porojektów technicznych w oparciu o ceny publikowane kwartalnie w Sekocenbud. Przyjmujemy stawki średnie w systemie zleconym z podzia… · od 2026-10-30; następna próba: 2026-12-22
 - **archipelag.pl**: Promocja listopadowa! 15% RABATU na projekty domów · od 2026-11-13; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: Do końca promocji zostało: · od 2026-10-27; następna próba: 2026-12-22
-- **e-domy.pl**: Wysokość budynku · od 2026-11-30; następna próba: 2026-12-21
 - **hexagreen.pl**: brak · od 2026-11-13; następna próba: 2026-12-22
 - **studioatrium.pl**: W tej sekcji zaprezentowano projekty domów parterowych z poddaszem. Grupa tych konceptów zalicza się do najbardziej popularnych na rynku i co za tym idzie, najliczniejszej. Ich br… · od 2026-11-13; następna próba: 2026-12-22
-- **e-domy.pl**: Dom namiotowy z 2 sypialniami · od 2026-11-30; następna próba: 2026-12-21
 - **postawdom24.pl**: Promocja trwa do 12 listopada 2026 · od 2026-11-13; następna próba: 2026-12-22
 - **kreodom.pl**: JAKI SYSTEM SMART HOME WYBRAĆ I DLACZEGO? · od 2026-11-19; następna próba: 2026-12-22
-- **e-domy.pl**: Dom parterowy z pokojem na froncie · od 2026-11-30; następna próba: 2026-12-21
 - **kreodom.pl**: 27 lipca 2026 · od 2026-11-24; następna próba: 2026-12-22
 - **hexagreen.pl**: Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow… · od 2026-11-14; następna próba: 2026-12-22
 - **planujdom.pl**: WYBRANE PROJEKTY Z RABATEM -15% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt; · od 2026-10-26; następna próba: 2026-12-22
 - **alexanderstudio.pl**: Promocja od 2026-10-27, koniec za: · od 2026-10-30; następna próba: 2026-12-22
 - **domoweklimaty.pl**: Promocja: -500 zł na projekty domów! 10d:14h:35m:13s · od 2026-11-21; następna próba: 2026-12-22
-- **e-domy.pl**: Nowość · od 2026-11-30; następna próba: 2026-12-21
 - **domoweklimaty.pl**: brak · od 2026-11-20; następna próba: 2026-12-22
-- **e-domy.pl**: Minimalne wymiary działki · od 2026-11-30; następna próba: 2026-12-21
 - **teaprojekt.pl**: projekty domów w promocji · od 2026-12-02; następna próba: 2026-12-22
 - **postawdom24.pl**: Promocja trwa do 30 listopada 2026 · od 2026-12-01; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: WYBIERAM PAKIET PRO ZA 333 ZŁ → · od 2026-10-27; następna próba: 2026-12-22
 - **studioatrium.pl**: PROJEKTY DOMÓW Z KOSZTORYSEM · od 2026-11-13; następna próba: 2026-12-22
 - **studioatrium.pl**: Zespół architektów i specjalistów Studia Atrium z pełną świadomością podchodzi do spersonalizowanych potrzeb klienta. Oferujemy gotowe projekty domów - jeśli jest taka konieczność… · od 2026-11-13; następna próba: 2026-12-22
 - **dompp.pl**: brak · od 2026-12-18; następna próba: 2026-12-22
-- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-21
+- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-22
 - **kreodom.pl**: brak · od 2026-11-27; następna próba: 2026-12-22
 - **studioatrium.pl**: Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. · od 2026-10-30; następna próba: 2026-12-22
 - **archand.pl**: Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł · od 2026-12-17; następna próba: 2026-12-22
@@ -352,15 +364,13 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **projekty.nordarchitekci.pl**: Kosztorys w opracowaniu. · od 2026-10-30; następna próba: 2026-12-22
 - **projektyzwizja.pl**: Projekt energooszczędny z rekuperacją w standardzie i szeroką opcją dodatków poprawiających bilans energetyczny. · od 2026-12-17; następna próba: 2026-12-22
 - **pollio.pl**: Budujemy domy wyłącznie według własnych projektów autorskich Projekt X12. Ekskluzywny dom parterowy Kategoria Domy parterowe Gwarancja 10 lat na konstrukcję nośną · od 2026-12-09; następna próba: 2026-12-22
-- **e-domy.pl**: Dom namiotowy z 3 sypialniami · od 2026-11-30; następna próba: 2026-12-21
 - **nowoczesne-projektydomow.pl**: Projekt Architektoniczno-Konstrukcyjny Domu B651 - wersja bez instalacji - Gratis Dodatki · od 2026-11-06; następna próba: 2026-12-22
 - **hexagreen.pl**: Zapisz się · od 2026-11-19; następna próba: 2026-12-22
 - **zbudujsamdom.pl**: Cena pakietu: · od 2026-10-27; następna próba: 2026-12-22
 - **sprytnaoaza.pl**: Pozycję dodano do koszyka · od 2026-11-16; następna próba: 2026-12-22
 - **mtmstyl.com.pl**: Nowa oferta promocyjna firmy Hörmann jest dobrą okazją dla inwestorów, którzy rozpoczynają budowę domu lub przeprowadzają jego modernizację. · od 2026-11-14; następna próba: 2026-12-22
-- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-21
-- **e-domy.pl**: Powierzchnia zabudowy · od 2026-11-30; następna próba: 2026-12-21
-- **projektdomudo100m2.pl**: KOD RABATOWY BF20 Dotknij, aby skopiować · od 2026-12-01; następna próba: 2026-12-21
+- **e-domy.pl**: brak · od 2026-12-03; następna próba: 2026-12-22
+- **projektdomudo100m2.pl**: KOD RABATOWY BF20 Dotknij, aby skopiować · od 2026-12-01; następna próba: 2026-12-22
 - **projekty.nordarchitekci.pl**: Kosztorys nie obejmuje kosztów zagospodarowania działki. · od 2026-10-30; następna próba: 2026-12-22
 - **archand.pl**: Więcej o: Dodatkowy 4 egzemplarz projektu · od 2026-12-17; następna próba: 2026-12-22
 - **hexagreen.pl**: brak · od 2026-11-18; następna próba: 2026-12-22
@@ -374,11 +384,19 @@ Historia zdarzeń (2591): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **zbudujsamdom.pl**: CENA PROMOCYJNA PAKIETU PRO · od 2026-10-27; następna próba: 2026-12-22
 - **kreodom.pl**: brak · od 2026-11-24; następna próba: 2026-12-22
 - **sprytnaoaza.pl**: Realizuj zakup · od 2026-11-16; następna próba: 2026-12-22
+- **hbstudio.pl**: 4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto · od 2026-11-14; następna próba: 2026-12-22
 - **hexagreen.pl**: 2 Lokalizacja wjazdu · od 2026-11-19; następna próba: 2026-12-22
 - **mgprojekt.com.pl**: Promocja w MGPROJEKT · od 2026-10-30; następna próba: 2026-12-22
+
+<details><summary>Wcześniejsze wydania tego dnia</summary>
+
+- [21.12.2026 17:40](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-porownanie.html)
+
+</details>
+
 <details><summary>Zakres odczytów i techniczne obserwacje</summary>
 
-Strony główne: 74/112; stałe karty: 73/112; łącznie 147/224 stron z porównaniem.
+Strony główne: 94/112; stałe karty: 93/112; łącznie 187/224 stron z porównaniem.
 
 Pełna lista różnic, również przesunięć i etykiet, jest na stronach pracowni. Nie są one liczbą zdarzeń biznesowych.
 
@@ -391,24 +409,29 @@ Pełna lista różnic, również przesunięć i etykiet, jest na stronach pracow
 
 Opisane zmiany wyglądu są powyżej; przesunięcia sekcji w rozwijanych szczegółach. Poniżej dodatkowe różnice zrzutów, dla których nie ustalono zmiany komunikatu lub oferty.
 
-różnice obrazu bez jednoznacznego opisu: **11 pracowni**.
+różnice obrazu bez jednoznacznego opisu: **15 pracowni**.
 
 <details><summary>Rozwiń dodatkowe obserwacje wyglądu</summary>
 
 | Pracownia / strona | Co wykryto | Podstawa |
 | --- | --- | --- |
-| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-21-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-21-po.jpg) |
-| [archi-projekt.com.pl](dashboard/archi-projektcompl.md#karta-projektu) · stały projekt | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-23-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-23-po.jpg) |
-| [dobredomy.pl](dashboard/dobredomypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-26-po.jpg) |
-| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-27-po.jpg) |
+| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-27-po.jpg) |
+| [archi-projekt.com.pl](dashboard/archi-projektcompl.md#karta-projektu) · stały projekt | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-29-po.jpg) |
+| [dobredomy.pl](dashboard/dobredomypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-32-po.jpg) |
+| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-33-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-33-po.jpg) |
+| [domato.pl](dashboard/domatopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-34-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-34-po.jpg) |
+| [domdlaciebie.com.pl](dashboard/domdlaciebiecompl.md#karta-projektu) · stały projekt | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-36-po.jpg) |
 | [horyzont.com](dashboard/horyzontcom.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [kbprojekt.pl](dashboard/kbprojektpl.md#karta-projektu) · stały projekt | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-14-po.jpg) |
-| [mtmstyl.com.pl](dashboard/mtmstylcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-29-po.jpg) |
-| [planujdom.pl](dashboard/planujdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-30-po.jpg) |
-| [projektygebala.com](dashboard/projektygebalacom.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-32-po.jpg) |
-| [projektyszkieletowe.pl](dashboard/projektyszkieletowepl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-33-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-33-po.jpg) |
-| [uarchitekta.pl](dashboard/uarchitektapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-36-po.jpg) |
-| [uarchitekta.pl](dashboard/uarchitektapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-37-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-dowod-37-po.jpg) |
+| [kbprojekt.pl](dashboard/kbprojektpl.md#karta-projektu) · stały projekt | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-19-po.jpg) |
+| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-38-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-38-po.jpg) |
+| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-39-po.jpg) |
+| [mtmstyl.com.pl](dashboard/mtmstylcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-40-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-40-po.jpg) |
+| [planujdom.pl](dashboard/planujdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
+| [praktyczneprojekty.pl](dashboard/praktyczneprojektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
+| [projektygebala.com](dashboard/projektygebalacom.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
+| [projektyszkieletowe.pl](dashboard/projektyszkieletowepl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
+| [uarchitekta.pl](dashboard/uarchitektapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
+| [uarchitekta.pl](dashboard/uarchitektapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 
 </details>
 
@@ -426,44 +449,46 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [archi-projekt.com.pl](dashboard/archi-projektcompl.md) · **LUA** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [archstodola.pl](dashboard/archstodolapl.md) · **KRY** | Bez zmian w zapisanej komunikacji | 1 zmian · Komunikacja sprzedażowa |
 | [coolhouses.studio](dashboard/coolhousesstudio.md) · **POZ** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
+| [e-domy.pl](dashboard/e-domypl.md) · **WAX** | Bez ustalonej zmiany · obserwacje w szczegółach | 1 zmian · Promocje i rabaty |
 | [homekoncept.pl](dashboard/homekonceptpl.md) · **KRX** | Bez zmian w zapisanej komunikacji | 2 zmian · Komunikacja sprzedażowa |
 | [horyzont.com](dashboard/horyzontcom.md) · **WRD** | Bez ustalonej zmiany · obserwacje w szczegółach | 1 zmian · Komunikacja sprzedażowa · obraz do obejrzenia |
+| [machonarchitekci.pl](dashboard/machonarchitekcipl.md) · **SBM** | 6 zmian · Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
 | [mgprojekt.com.pl](dashboard/mgprojektcompl.md) · **WAH** | 3 zmian · Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
 | [partero.pl](dashboard/parteropl.md) · **ZGE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [planujdom.pl](dashboard/planujdompl.md) · **ABP** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | 5 zmian · Komunikacja sprzedażowa |
 | [postawdom24.pl](dashboard/postawdom24pl.md) · **JGC** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
+| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md) · **SLU** | 1 zmian · Promocje i rabaty | Bez zmian w zapisanej komunikacji |
 | [3ddom.pl](dashboard/3ddompl.md) · **WBF** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [agrobisp.pl](dashboard/agrobisppl.md) · **KRA** | Niepełny zakres porównania | Niepełny zakres porównania |
 | [ajrstudio.pl](dashboard/ajrstudiopl.md) · **WOJ** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [alexanderstudio.pl](dashboard/alexanderstudiopl.md) · **WRR** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [archbb.pl](dashboard/archbbpl.md) · **BBH** | Brak odczytu · Przejściowy błąd HTTP 500 | Brak odczytu · Nie ustalono poprawnej karty projektu. |
-| [archeton.pl](dashboard/archetonpl.md) · **KRD** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [archeton.pl](dashboard/archetonpl.md) · **KRD** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [archetyp.pl](dashboard/archetyppl.md) · **BSE** | Częściowe · 2 zgodnych tekstów | Bez zmian w zapisanej komunikacji |
 | [archipelag.pl](dashboard/archipelagpl.md) · **WRC** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
-| [archiportal.pl](dashboard/archiportalpl.md) · **WOE** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
-| [architeka.pl](dashboard/architekapl.md) · **WBE** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [archiportal.pl](dashboard/archiportalpl.md) · **WOE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
+| [architeka.pl](dashboard/architekapl.md) · **WBE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [artinex-projekt.pl](dashboard/artinex-projektpl.md) · **WAI** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [birylo.pl](dashboard/birylopl.md) · **ZGD** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "http://birylo.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length": 11 | Brak odczytu · Nie ustalono poprawnej karty projektu. |
+| [birylo.pl](dashboard/birylopl.md) · **ZGD** | Bez zmian w zapisanej komunikacji | Brak odczytu · Nie ustalono poprawnej karty projektu. |
 | [dom-projekt.pl](dashboard/dom-projektpl.md) · **KRP** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez zmian w zapisanej komunikacji |
-| [domato.pl](dashboard/domatopl.md) · **KZB** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.domato.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://domato.pl/projekt/51/dopasowany-04", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żąd |
-| [domdlaciebie.com.pl](dashboard/domdlaciebiecompl.md) · **WRF** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [domato.pl](dashboard/domatopl.md) · **KZB** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez zmian w zapisanej komunikacji |
+| [domdlaciebie.com.pl](dashboard/domdlaciebiecompl.md) · **WRF** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [domek.net.pl](dashboard/domeknetpl.md) · **SLF** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [domenadom.pl](dashboard/domenadompl.md) · **WRW** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [domideaprojekt.pl](dashboard/domideaprojektpl.md) · **WAC** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://domideaprojekt.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_le | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://domideaprojekt.pl/projekt/domidea-1-w-6/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikac |
+| [domideaprojekt.pl](dashboard/domideaprojektpl.md) · **WAC** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [dominanta.pl](dashboard/dominantapl.md) · **BSB** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [dompasja.pl](dashboard/dompasjapl.md) · **BBE** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [dompp.pl](dashboard/dompppl.md) · **WRG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [domtodom.pl](dashboard/domtodompl.md) · **SKA** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "http://domtodom.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length": | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "http://domtodom.pl/projekty-domow/projekt/20", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację ż |
+| [domtodom.pl](dashboard/domtodompl.md) · **SKA** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [domy21.pl](dashboard/domy21pl.md) · **WSA** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [domyciekawe.pl](dashboard/domyciekawepl.md) · **GDA** | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Brak odczytu · Nie ustalono poprawnej karty projektu. |
 | [domydlanas.pl](dashboard/domydlanaspl.md) · **KKG** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [domyigaraze.pl](dashboard/domyigarazepl.md) · **PKA** | Brak odczytu · Witryna blokuje dostęp ze skanera (403). | Brak odczytu · Nie ustalono poprawnej karty projektu. |
 | [domywstylu.pl](dashboard/domywstylupl.md) · **BSA** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [domywzieleni.pl](dashboard/domywzielenipl.md) · **KKF** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [domyzmieta.pl](dashboard/domyzmietapl.md) · **KKD** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "http://domyzmieta.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length" | Brak odczytu · Nie ustalono poprawnej karty projektu. |
+| [domyzmieta.pl](dashboard/domyzmietapl.md) · **KKD** | Brak odczytu · Witryna blokuje dostęp ze skanera (403). | Brak odczytu · Nie ustalono poprawnej karty projektu. |
 | [domyzweranda.pl](dashboard/domyzwerandapl.md) · **DZW** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [drewnex.biz](dashboard/drewnexbiz.md) · **KDX** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [e-domy.pl](dashboard/e-domypl.md) · **WAX** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
 | [ecodomy.pl](dashboard/ecodomypl.md) · **WOZ** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [eg-domy.pl](dashboard/eg-domypl.md) · **WWB** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [ekoarchitekci.pl](dashboard/ekoarchitekcipl.md) · **KKE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
@@ -472,49 +497,47 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [galeriadomow.pl](dashboard/galeriadomowpl.md) · **KRK** | Brak odczytu · Błąd komunikacji HTTP/2 z serwerem witryny. | Brak odczytu · Błąd komunikacji HTTP/2 z serwerem witryny. |
 | [gutarchitektura.pl](dashboard/gutarchitekturapl.md) · **KNT** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [hgatelier.com.pl](dashboard/hgateliercompl.md) · **KRM** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [housecollection.pl](dashboard/housecollectionpl.md) · **BHC** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [housecollection.pl](dashboard/housecollectionpl.md) · **BHC** | Niepełny zakres porównania | Niepełny zakres porównania |
 | [improjekty.pl](dashboard/improjektypl.md) · **SLO** | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Brak odczytu · Nie ustalono poprawnej karty projektu. |
-| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md) · **LUB** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md) · **LUB** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [kupprojekt.pl](dashboard/kupprojektpl.md) · **PRA** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [lipinscy.pl](dashboard/lipinscypl.md) · **WOB** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [lk-projekt.pl](dashboard/lk-projektpl.md) · **LKP** | Brak odczytu · Witryna blokuje dostęp ze skanera (403). | Brak odczytu · Nie ustalono poprawnej karty projektu. |
-| [machonarchitekci.pl](dashboard/machonarchitekcipl.md) · **SBM** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://machonarchitekci.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_ | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://machonarchitekci.pl/dom-na-zgloszenie-70m2/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfi |
 | [mjs-domy.pl](dashboard/mjs-domypl.md) · **WBD** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md) · **KRZ** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.modernhouse-projekty.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…" | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://modernhouse-projekty.pl/projekt/newhouse-761/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na wery |
+| [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md) · **KRZ** | Luka 8 dni · brak porównania z wczoraj | Luka 8 dni · brak porównania z wczoraj |
 | [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md) · **BBD** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [nanostudio.pl](dashboard/nanostudiopl.md) · **PZB** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [opprojekt.com.pl](dashboard/opprojektcompl.md) · **TBO** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [opusdom.pl](dashboard/opusdompl.md) · **WRY** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
-| [opushome.pl](dashboard/opushomepl.md) · **KZM** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
-| [pioroarchitekci.pl](dashboard/pioroarchitekcipl.md) · **KZN** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [opusdom.pl](dashboard/opusdompl.md) · **WRY** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
+| [opushome.pl](dashboard/opushomepl.md) · **KZM** | Luka 2 dni · brak porównania z wczoraj | Luka 2 dni · brak porównania z wczoraj |
+| [pioroarchitekci.pl](dashboard/pioroarchitekcipl.md) · **KZN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md) · **WWC** | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. |
-| [pro-arte.pl](dashboard/pro-artepl.md) · **SLN** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [pro-arte.pl](dashboard/pro-artepl.md) · **SLN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [projekty.nordarchitekci.pl](dashboard/projektynordarchitekcipl.md) · **GDH** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
-| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md) · **SLU** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
 | [projektyka.pl](dashboard/projektykapl.md) · **PKT** | Bez ustalonej zmiany · obserwacje w szczegółach | Brak odczytu · Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia |
 | [projektymalachit.pl](dashboard/projektymalachitpl.md) · **SLS** | Niepełny zakres porównania | Niepełny zakres porównania |
 | [projektyprestige.pl](dashboard/projektyprestigepl.md) · **BBG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [projektyzwizja.pl](dashboard/projektyzwizjapl.md) · **WAW** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [sej-pro.pl](dashboard/sej-propl.md) · **ELW** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [space4u.design](dashboard/space4udesign.md) · **BBI** | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.space4u.design/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_l | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.space4u.design/rota/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "h |
-| [studioarchitektury.com.pl](dashboard/studioarchitekturycompl.md) · **BSG** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [space4u.design](dashboard/space4udesign.md) · **BBI** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
+| [studioarchitektury.com.pl](dashboard/studioarchitekturycompl.md) · **BSG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [studiokrajobrazy.pl](dashboard/studiokrajobrazypl.md) · **WRN** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Brak odczytu · Strona blokady lub weryfikacji zamiast oferty | Bez zmian w zapisanej komunikacji |
+| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Częściowe · 10 zgodnych tekstów | Bez zmian w zapisanej komunikacji |
 | [uarchitekta.pl](dashboard/uarchitektapl.md) · **WCB** | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [witekarchitekci.pl](dashboard/witekarchitekcipl.md) · **BSL** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | **Niewspółpracujące z nami** · 32 serwisów | | |
+| [1001studio.pl](dashboard/1001studiopl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [dobredomy.pl](dashboard/dobredomypl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
 | [domoweklimaty.pl](dashboard/domoweklimatypl.md) | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
+| [hbstudio.pl](dashboard/hbstudiopl.md) | 3 zmian · Dodatki i pakiety | Bez zmian w zapisanej komunikacji |
 | [hexagreen.pl](dashboard/hexagreenpl.md) | 2 zmian · Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
 | [kbprojekt.pl](dashboard/kbprojektpl.md) | 2 zmian · Komunikacja sprzedażowa | 1 zmian · Komunikacja sprzedażowa · obraz do obejrzenia |
 | [kreodom.pl](dashboard/kreodompl.md) | 2 zmian · Komunikacja sprzedażowa | Bez zmian w zapisanej komunikacji |
 | [studioatrium.pl](dashboard/studioatriumpl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [zbudujsamdom.pl](dashboard/zbudujsamdompl.md) | 1 zmian · Komunikacja sprzedażowa | 1 zmian · Komunikacja sprzedażowa |
-| [1001studio.pl](dashboard/1001studiopl.md) | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://1001studio.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.1001studio.pl/product/projekt-domu-bolonia-blizniak-dla-jednego-segmentu", "title": "Proszę czekać…", "text\_length": 37, "text\_ |
 | [archdesign.pl](dashboard/archdesignpl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [archdom.pl](dashboard/archdompl.md) | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [archido.pl](dashboard/archidopl.md) | Brak odczytu · Witryna blokuje dostęp ze skanera (403). | Brak odczytu · Nie ustalono poprawnej karty projektu. |
-| [hbstudio.pl](dashboard/hbstudiopl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Brak odczytu · Witryna ogranicza liczbę odczytów (429). |
 | [klimatdrewna.pl](dashboard/klimatdrewnapl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [kreatywnedomy.pl](dashboard/kreatywnedomypl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [mtmstyl.com.pl](dashboard/mtmstylcompl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia |
@@ -524,9 +547,9 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [penthus.pl](dashboard/penthuspl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [pollio.pl](dashboard/polliopl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [polskiedomki.pl](dashboard/polskiedomkipl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [praktyczneprojekty.pl](dashboard/praktyczneprojektypl.md) | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://praktyczneprojekty.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "htm | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://praktyczneprojekty.pl/b11\_\_\_75m2lok.html", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikac |
+| [praktyczneprojekty.pl](dashboard/praktyczneprojektypl.md) | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez zmian w zapisanej komunikacji |
 | [profesjonalne-projekty-domow.pl](dashboard/profesjonalne-projekty-domowpl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [projektdomudo100m2.pl](dashboard/projektdomudo100m2pl.md) | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://projektdomudo100m2.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "htm | Brak odczytu · Niekompletny dokument HTTP 200: {"url": "https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę cz |
+| [projektdomudo100m2.pl](dashboard/projektdomudo100m2pl.md) | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [projektstodola.pl](dashboard/projektstodolapl.md) | Brak odczytu · Witryna blokuje dostęp ze skanera (403). | Brak odczytu · Witryna blokuje dostęp ze skanera (403). |
 | [projektydomow.redcart.pl](dashboard/projektydomowredcartpl.md) | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [projektygebala.com](dashboard/projektygebalacom.md) | Bez ustalonej zmiany · obserwacje w szczegółach · obraz do obejrzenia | Bez zmian w zapisanej komunikacji |

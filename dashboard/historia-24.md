@@ -8,6 +8,17 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
@@ -22,14 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | teaprojekt.pl · 2026-12-02 | „Stodoła z garażem 20 projektów” → „Projekty domów nowoczesna stodoła z garażem 20 projektów”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | Pojawił się komunikat: „Gotowe projekty domów TeA Projekt”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Kod rabatowy: BLACK8”. W sprawdzonym serwisie znaleziono również: „W PROMOCJI” | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesna odsłona LA PALMY”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Pojawił się komunikat: „Małe domy z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Poluj na okresowe promocje” | Sprawdzono w serwisie |
-| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Kup w promocji” | Sprawdzono w serwisie |
-| myhome.eco · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja!”. | Do sprawdzenia |
-| modernhouse-projekty.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| kreodom.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BADANIE SZCZELNOŚCI DACHU PŁASKIEGO – KIEDY JE ZLECIĆ I OD CZEGO ZALEŻY CENA”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-02 | Pojawił się komunikat: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Zamknij pasek promocji”. | Do sprawdzenia |

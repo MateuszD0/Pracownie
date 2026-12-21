@@ -8,6 +8,17 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Orientacja”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Odzysk ciepła”. | Do sprawdzenia |
@@ -22,14 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
-| domywstylu.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-12-05 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-05 | Pojawił się komunikat: „Актуальный 1xBet Промокод 2026 — Бонус до 32 500 руб”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „projekty w promocji »” | Sprawdzono w serwisie |

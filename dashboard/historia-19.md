@@ -8,6 +8,17 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o adaptacji projektu”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nasze projekty domów piętrowych łączą nowoczesną architekturę z praktycznymi rozwiązaniami, takimi jak przestronne sypialnie z garderobami, dodatkowe łazienki na piętrze czy miejs…”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Koszyk, liczba produktów: 0”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „TikTok (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawie…”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „YouTube (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o współpracy B2B”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
 | mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
 | mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
 | modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
@@ -22,14 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Termoizolacja”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Orientacja”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Energooszczędna pompa ciepła”. | Do sprawdzenia |

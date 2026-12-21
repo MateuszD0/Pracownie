@@ -8,7 +8,9 @@
 
 ## Zmiany warunków promocji
 
-Brak udokumentowanej różnicy warunków w porównanych cytatach.
+- **e-domy.pl · współpracująca** · Komunikat zniknął z tej strony · Oferta<br>Wczoraj · „ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%” · 20.12.2026 16:28<br>Dostępność promocji w pozostałych miejscach wymaga odrębnego potwierdzenia.<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
+
+- **e-domy.pl · współpracująca** · Komunikat zniknął z tej strony · Oferta<br>Wczoraj · „ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10% ×” · 20.12.2026 16:28<br>Dostępność promocji w pozostałych miejscach wymaga odrębnego potwierdzenia.<br>[Strona warunków](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
 ## Co klient dostaje w cenie projektu
 
@@ -16,7 +18,7 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Porównano położenie na 117 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 32.
+Porównano położenie na 149 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 36.
 
 ## Od baneru do ceny projektu
 
@@ -24,20 +26,23 @@ Porównano położenie na 117 stronach. Ten sam komunikat ofertowy udało się z
 
 Zestawienie dotyczy ofert obecnych w dzisiejszym odczycie. Cena na karcie pochodzi z osobnego pomiaru.
 
-- [Wpisy 1–10 · sej-pro.pl, 3ddom.pl, alexanderstudio.pl, archi-projekt.com.pl](porownanie-ofert-cards-1.md)
-- [Wpisy 11–20 · archi-projekt.com.pl, archipelag.pl, domenadom.pl, domy21.pl, lipinscy.pl, partero.pl, planujdom.pl](porownanie-ofert-cards-2.md)
-- [Wpisy 21–30 · projektyka.pl, projektyprestige.pl, studiokrajobrazy.pl, archdom.pl, dobredomy.pl](porownanie-ofert-cards-3.md)
-- [Wpisy 31–40 · domoweklimaty.pl, pollio.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-cards-4.md)
-- [Wpisy 41–46 · studioatrium.pl, teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-5.md)
+- [Wpisy 1–10 · sej-pro.pl, 3ddom.pl, alexanderstudio.pl, archeton.pl](porownanie-ofert-cards-1.md)
+- [Wpisy 11–20 · archi-projekt.com.pl, archipelag.pl, domdlaciebie.com.pl, domenadom.pl, domy21.pl, e-domy.pl](porownanie-ofert-cards-2.md)
+- [Wpisy 21–30 · e-domy.pl, lipinscy.pl, opusdom.pl, partero.pl, planujdom.pl, projektyka.pl](porownanie-ofert-cards-3.md)
+- [Wpisy 31–40 · projektyprestige.pl, studiokrajobrazy.pl, archdom.pl, dobredomy.pl, domoweklimaty.pl](porownanie-ofert-cards-4.md)
+- [Wpisy 41–50 · domoweklimaty.pl, pollio.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-cards-5.md)
+- [Wpisy 51–55 · studioatrium.pl, teaprojekt.pl, zbudujsamdom.pl](porownanie-ofert-cards-6.md)
 
 ## Odczytane warunki ofert
 
 Każdy wpis podaje warunki widoczne w cytacie. Skan sprawdza stronę główną, kartę projektu i maksymalnie dwie powiązane strony HTML. Warunki dostępne wyłącznie w PDF lub koszyku pozostają niezweryfikowane.
 
 - [Wpisy 1–10 · 3ddom.pl, archipelag.pl](porownanie-ofert-register-1.md)
-- [Wpisy 11–20 · dom-projekt.pl, domywstylu.pl, horyzont.com, mgprojekt.com.pl, planujdom.pl, sej-pro.pl](porownanie-ofert-register-2.md)
-- [Wpisy 21–30 · sej-pro.pl, domoweklimaty.pl, mtmstyl.com.pl, slonecznedomy.pl](porownanie-ofert-register-3.md)
-- [Wpisy 31–35 · studioatrium.pl](porownanie-ofert-register-4.md)
+- [Wpisy 11–20 · dom-projekt.pl, domdlaciebie.com.pl](porownanie-ofert-register-2.md)
+- [Wpisy 21–30 · domywstylu.pl, e-domy.pl, horyzont.com, housecollection.pl, mgprojekt.com.pl, modernhouse-projekty.pl](porownanie-ofert-register-3.md)
+- [Wpisy 31–40 · modernhouse-projekty.pl, planujdom.pl, sej-pro.pl](porownanie-ofert-register-4.md)
+- [Wpisy 41–50 · domoweklimaty.pl, mtmstyl.com.pl, slonecznedomy.pl, studioatrium.pl](porownanie-ofert-register-5.md)
+- [Wpisy 51–53 · studioatrium.pl](porownanie-ofert-register-6.md)
 
 ## Tydzień do tygodnia
 
@@ -62,7 +67,7 @@ Brak zachowanych pomiarów · 2026-12-10, 2026-12-14
 | Podwyżka ceny projektu | 0 / 25 | 0 / 26 |
 | Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 28 | 0 / 29 |
 | Zmiana treści przy tych samych odczytanych warunkach | 0 / 29 | 0 / 30 |
-| Zmiana warunków dodatku na karcie projektu | 0 / 26 | 0 / 27 |
+| Zmiana warunków dodatku na karcie projektu | 0 / 26 | 0 / 28 |
 
 [Pracownie, daty i źródła · wpisy 1–6](porownanie-ofert-tydzien-1.md)
 

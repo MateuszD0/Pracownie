@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://www.opushome.pl/)
+[Otwórz stronę źródłową](https://opushome.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 19.12.2026 14:20 → 21.12.2026 20:25 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+**Luka 2 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://opushome.pl/projekt-domu-relaks-2/)
 
-**Odczyty:** 19.12.2026 14:20 → brak odczytu (czas polski).
+**Odczyty:** 19.12.2026 14:20 → 21.12.2026 20:25 (czas polski).
 
-**Brak odczytu**
+**Luka 2 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-porownanie.html)
 

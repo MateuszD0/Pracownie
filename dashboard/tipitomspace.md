@@ -14,23 +14,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://www.tipitom.space/)
+[Otwórz stronę źródłową](https://tipitom.space/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 20.12.2026 16:29 → 21.12.2026 20:25 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Strona blokady lub weryfikacji zamiast oferty
+**Częściowe · 10 zgodnych tekstów**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://tipitom.space/produkt/tt-1-merkury-murowany/)
 
-**Odczyty:** 20.12.2026 16:30 → 21.12.2026 17:20 (czas polski).
+**Odczyty:** 20.12.2026 16:30 → 21.12.2026 20:26 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-21%2Ftipitom.space%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Ftipitom.space%2Fprodukt%2Ftt-1-merkury-murowany%2F%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-porownanie.html)
 

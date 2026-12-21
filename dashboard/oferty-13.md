@@ -8,10 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| lipinscy.pl | WYCEŃ BEZPŁATNIE BUDOWĘ DOMU U WYKONAWCY | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| lipinscy.pl | Domy z kosztorysem | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| lipinscy.pl | Domy jednorodzinne z kosztorysem | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| machonarchitekci.pl | szacunkowy kosztorys budowy stan surowy otwarty : 175 000 stan deweloperski: 475 000 | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://machonarchitekci.pl/dom-na-zgloszenie-70m2/) |
 | mgprojekt.com.pl | Jako autorska pracownia architektoniczna możemy zagwarantować najniższe ceny projektów. Dodatkowo, do każdego zamówionego bezpośrednio projektu domu dołączamy bezpłatnie zestaw dodatków o wartości ponad 2000 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Czasem wystarczy drobna modyfikacja projektu domu – niewielka zmiana kąta nachylenia dachu, przesunięcie okna czy ograniczenie wysokości budynku – aby nowy dom spełniał wymagania urzędu, a my mogli spać spokojnie. Każda gmina ma swoje specyficzne reguły, więc nie istnieje jeden uniwersalny sposób na realizację projektu domu bez zaglądania w przepisy. Doskonale to rozumiemy, dlatego do każdego got… | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Sam projekt domu powinien być także oceniany przez pryzmat kosztów budowy domu. Nawet jeśli sam projekt budowlany wydaje się stosunkowo tani, ostateczny koszt inwestycji może być wysoki, jeśli bryła budynku jest zbyt złożona lub zastosowane rozwiązania techniczne okazują się kosztowne w wykonaniu. Gotowe projekty domów z naszej oferty uwzględniają optymalne ekonomicznie technologie, co pozwala na… | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/) |
@@ -33,3 +29,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl | Pakiet powietrzna pompa ciepła ? 750 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet wentylacja mechaniczna i kominek DGP ? 550 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet kotłownia na paliwo stałe ? 750 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet instalacja fotowoltaiczna ? 550 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet klimatyzacja w domu ? 550 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet gruntowa pompa ciepła ? 750 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet odkurzacz centralny ? 550 zł | Obecna w zapisie · 21.12.2026 17:16<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |

@@ -25,11 +25,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domyzweranda.pl | Kosztorys | Obecna w zapisie · 21.12.2026 17:14<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Pierwszy dom „na start" w cenie mieszkania. | Obecna w zapisie · 21.12.2026 17:14<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Bezpłatne rozwiązania detali do pobrania - rysunki i modele gotowe do użycia w adaptacji i własnych projektach. Biblioteka stale rośnie, obecnie 1 detal. | Obecna w zapisie · 21.12.2026 17:14<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
-| e-domy.pl | Rabat 10% | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | SPRAWDŹ PROMOCJĘ | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocyjne dodatki | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | – u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | SPRAWDŹ DODATKI | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocja — Kosztorys z przedmiarem za 149 zł | Obecna w zapisie · 20.12.2026 16:28 · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\] | Obecna w zapisie · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | Promocja — Dodatkowy egzemplarz za 1 zł | Obecna w zapisie · 20.12.2026 16:28 · 20.12.2026 16:28<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | Rabat 10% | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | SPRAWDŹ PROMOCJĘ | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | Promocyjne dodatki | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | – u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | SPRAWDŹ DODATKI | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | Promocja — Kosztorys z przedmiarem za 149 zł | Obecna w zapisie · 21.12.2026 20:24 · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\] | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | Promocja — Dodatkowy egzemplarz za 1 zł | Obecna w zapisie · 21.12.2026 20:24 · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/) · [Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |

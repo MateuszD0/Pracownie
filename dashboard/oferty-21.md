@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektdomudo100m2.pl | za kompletny pakiet | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Pakiet jest wysyłany na adres e-mail podany podczas zamówienia po potwierdzeniu płatności. | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Znajdź kosztorys dla swojego projektu → | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Kosztorysy dopasowane do konkretnych wariantów. | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Zamiast przeglądać setki przypadkowych projektów, stworzyliśmy spójną kolekcję domów o różnych metrażach i wariantach. Możesz porównać układ, rodzaj dachu, garaż, kosztorys oraz zobaczyć prawdziwe realizacje wybranych projektów. | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
 | projektdomudo100m2.pl | Projekty, kosztorysy i realizacje w jednym miejscu. | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektdomudo100m2.pl | pełny kosztorys inwestorski PDF | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
 | projektdomudo100m2.pl | kosztorys uproszczony PDF | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
 | projektdomudo100m2.pl | Kup kosztorys RNS100C → | Obecna w zapisie · 20.12.2026 16:29<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektstodola.pl | Bezpłatnie zobacz jej możliwości i przykładowe projekty, które się na niej mieszczą. | Obecna w zapisie · 19.12.2026 14:20<br>[Źródło](https://projektstodola.pl/) |
+| projektstodola.pl | W CENIE PROJEKTU ZYSKUJESZ: | Obecna w zapisie · 19.12.2026 14:21<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
+| projektstodola.pl | BEZPŁATNA DOSTAWA KURIEREM | Obecna w zapisie · 19.12.2026 14:21<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |

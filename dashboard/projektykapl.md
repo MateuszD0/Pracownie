@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-19 → 2026-12-20**
+**2026-12-20 → 2026-12-21**
 
 **Ten sam projekt:** [Ka288](https://projektyka.pl/projekty/ka288)
 
-**2 zmian w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,34 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://projektyka.pl/)
 
-**Odczyty:** 19.12.2026 16:10 → 20.12.2026 16:29 (czas polski).
+**Odczyty:** 20.12.2026 16:29 → 21.12.2026 17:19 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-20%2Fprojektyka.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektyka.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-21%2Fprojektyka.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fprojektyka.pl%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Gdzie kupić projekt?</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>SKONTAKTUJ SIĘ</strong> | [Otwórz stronę](https://projektyka.pl/#home) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-18-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-18-po.jpg)
+<details><summary>Obserwacje pomocnicze (3) — nie są ustaloną zmianą oferty</summary>
 
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 19.12.2026 16:10 | Po · 20.12.2026 16:29 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-18-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-dowod-18-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-<details><summary>Obserwacje pomocnicze (1) — nie są ustaloną zmianą oferty</summary>
-
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+- Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
 
 Przykłady z zapisów:
 
-- brak → Znalazłeś już wymarzony dom? Może masz pytania i potrzebujesz żeby ktoś Ci doradził? Nasza pracownia współpracuje z wieloma firmami. Jeśli…
+- Gdzie kupić projekt? → brak
+- SKONTAKTUJ SIĘ → brak
+- Znalazłeś już wymarzony dom? Może masz pytania i potrzebujesz żeby ktoś Ci doradził? Nasza pracownia współpracuje z wieloma firmami. Jeśli… → brak
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -59,5 +46,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 Powód braku odczytu: Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-20/2026-12-20-2026-12-20t152739.210781-0000-69d514b4-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t161110.524364-0000-7bde6f79-porownanie.html)
 

@@ -1,13 +1,13 @@
 <!-- pracownie-monitor:v1 -->
 
-# Odczyty do ponowienia lub sprawdzenia · 2026-12-20
+# Odczyty do ponowienia lub sprawdzenia · 2026-12-21
 
 [← Odprawa dnia](../DASHBOARD.md)
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
-| [opusdom.pl](opusdompl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "http://www.opusdom.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_length | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [opusdom.pl](opusdompl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "https://opusdom.pl/produkt/ami-ii/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [opusdom.pl](opusdompl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
+| [opusdom.pl](opusdompl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [opushome.pl](opushomepl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [opushome.pl](opushomepl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [pioroarchitekci.pl](pioroarchitekcipl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
@@ -21,7 +21,7 @@
 | [projektydomowzbali.pl](projektydomowzbalipl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [projektydomowzbali.pl](projektydomowzbalipl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Strona lub kontrolka nie odpowiedziała w limicie czasu. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [projektyka.pl](projektykapl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
-| [projektymalachit.pl](projektymalachitpl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl; Wykryto niezaładowane obrazy; porównanie wizualne może być niepełne. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [projektymalachit.pl](projektymalachitpl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [projektymalachit.pl](projektymalachitpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [space4u.design](space4udesign.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "https://www.space4u.design/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_l | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [space4u.design](space4udesign.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Niekompletny dokument HTTP 200: {"url": "https://www.space4u.design/rota/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "h | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |

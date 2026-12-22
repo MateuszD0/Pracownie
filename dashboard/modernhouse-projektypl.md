@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://www.modernhouse-projekty.pl/)
+[Otwórz stronę źródłową](https://modernhouse-projekty.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 22.12.2026 18:11 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Niekompletny dokument HTTP 200: {"url": "https://www.modernhouse-projekty.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…"
+**Luka 9 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**Odczyty:** 13.12.2026 14:57 → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 22.12.2026 18:11 (czas polski).
 
-**Brak odczytu**
+**Luka 9 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Niekompletny dokument HTTP 200: {"url": "https://modernhouse-projekty.pl/projekt/newhouse-761/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na wery
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t120523.124338-0000-72d8b16e-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-porownanie.html)
 

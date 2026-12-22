@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-21
+2026-12-22
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 21.12.2026 17:13<br>[Strona główna](https://www.domoweklimaty.pl/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 22.12.2026 13:08<br>[Strona główna](https://www.domoweklimaty.pl/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100 zł<br>Zakres · na dodatkowe<br>„BEZPŁATNY PAKIET PREZENTÓW I KORZYŚCI O RÓWNOWARTOŚCI NAWET 2000 zł \* Do każdego projektu: - projekt zbiornika szczelnego w standardzie (wartość 150 zł) - wykaz materiałów i przedmiar robót budowlanych ( wartość 250 zł) - w prezencie dziennik budowy ( wartość 20 zł), tablica budowy (wartość 50 zł) oraz praktyczna torebka. Na życzenie bezpłatnie: – projekt obudowy studni wierconej ( wartość 150 zł) – projekt prefabrykowanej więźby dachowej do wybranych projektów (wartość 150 zł) Atrakcyjne rabaty i specjalne ceny na dodatkowe projekty, między innymi: – projekt garażu - rabat 100 zł – projekt wentylacji mechanicznej - rabat 100 zł” · 21.12.2026 17:25<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100 zł<br>Zakres · na dodatkowe<br>„BEZPŁATNY PAKIET PREZENTÓW I KORZYŚCI O RÓWNOWARTOŚCI NAWET 2000 zł \* Do każdego projektu: - projekt zbiornika szczelnego w standardzie (wartość 150 zł) - wykaz materiałów i przedmiar robót budowlanych ( wartość 250 zł) - w prezencie dziennik budowy ( wartość 20 zł), tablica budowy (wartość 50 zł) oraz praktyczna torebka. Na życzenie bezpłatnie: – projekt obudowy studni wierconej ( wartość 150 zł) – projekt prefabrykowanej więźby dachowej do wybranych projektów (wartość 150 zł) Atrakcyjne rabaty i specjalne ceny na dodatkowe projekty, między innymi: – projekt garażu - rabat 100 zł – projekt wentylacji mechanicznej - rabat 100 zł” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 21.12.2026 17:25<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 21.12.2026 17:25<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 21.12.2026 17:29<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-350/#page-main)
+- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 22.12.2026 13:24<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-350/#page-main)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 21.12.2026 17:19<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **skahus.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 30%<br>„Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%.” · 22.12.2026 18:12<br>[Strona główna](https://skahus.pl/#post-317570196)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 21.12.2026 17:19<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 22.12.2026 13:15<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 21.12.2026 17:31<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 22.12.2026 13:15<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 21.12.2026 17:20<br>[Strona główna](https://www.studioatrium.pl/#footer)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 22.12.2026 13:26<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
 
-- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 21.12.2026 17:20<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 22.12.2026 13:16<br>[Strona główna](https://www.studioatrium.pl/#footer)

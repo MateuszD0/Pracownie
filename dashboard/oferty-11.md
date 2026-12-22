@@ -8,10 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA 499 zł + DODAJ | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - SZAMBO SZCZELNE 349 zł + DODAJ | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW 399 zł + DODAJ | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA 349 zł + DODAJ | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA 499 zł + DODAJ | Obecna w zapisie · 22.12.2026 18:10<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - SZAMBO SZCZELNE 349 zł + DODAJ | Obecna w zapisie · 22.12.2026 18:10<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW 399 zł + DODAJ | Obecna w zapisie · 22.12.2026 18:10<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA 349 zł + DODAJ | Obecna w zapisie · 22.12.2026 18:10<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 | ecodomy.pl | PROMOCJE i NOWOŚCI | Obecna w zapisie · 22.12.2026 13:10<br>[Źródło](https://ecodomy.pl/) |
 | ecodomy.pl | POBIERZ PRZYKŁADOWY KOSZTORYS | Obecna w zapisie · 22.12.2026 13:10<br>[Źródło](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53) |
 | faberarchitektura.com | Użyj w koszyku kuponu UY99DWVR i uzyskaj rabat | Obecna w zapisie · 22.12.2026 13:10 · 22.12.2026 13:10<br>[Źródło](https://faberarchitektura.com/) · [Źródło](https://faberarchitektura.com/produkt/kp-100/) |
@@ -26,7 +26,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | galeriadomow.pl | więcej o dodatkach » | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html) |
 | gutarchitektura.pl | KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024) | Obecna w zapisie · 22.12.2026 13:11<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
 | gutarchitektura.pl | Zamów kosztorys - cena 600 zł | Obecna w zapisie · 22.12.2026 13:11<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
-| hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 21.12.2026 20:24<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
+| hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 22.12.2026 18:11<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
 | hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 22.12.2026 13:11<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 22.12.2026 13:11<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | 1x bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 22.12.2026 13:11<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |

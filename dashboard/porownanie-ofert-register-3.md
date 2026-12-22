@@ -6,22 +6,22 @@
 
 2026-12-22
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 22.12.2026 13:15<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **domywstylu.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 22.12.2026 13:20<br>[Strona warunków](https://www.domywstylu.pl/promocje/promocja-na-projekty-domow-350/#page-main)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 22.12.2026 13:15<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 22.12.2026 18:10<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 22.12.2026 13:08<br>[Strona główna](https://www.domoweklimaty.pl/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 22.12.2026 18:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100 zł<br>Zakres · na dodatkowe<br>„BEZPŁATNY PAKIET PREZENTÓW I KORZYŚCI O RÓWNOWARTOŚCI NAWET 2000 zł \* Do każdego projektu: - projekt zbiornika szczelnego w standardzie (wartość 150 zł) - wykaz materiałów i przedmiar robót budowlanych ( wartość 250 zł) - w prezencie dziennik budowy ( wartość 20 zł), tablica budowy (wartość 50 zł) oraz praktyczna torebka. Na życzenie bezpłatnie: – projekt obudowy studni wierconej ( wartość 150 zł) – projekt prefabrykowanej więźby dachowej do wybranych projektów (wartość 150 zł) Atrakcyjne rabaty i specjalne ceny na dodatkowe projekty, między innymi: – projekt garażu - rabat 100 zł – projekt wentylacji mechanicznej - rabat 100 zł” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 22.12.2026 18:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 22.12.2026 18:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 22.12.2026 13:20<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 22.12.2026 18:14<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 22.12.2026 13:24<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-350/#page-main)
+- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 22.12.2026 13:11<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 22.12.2026 13:15<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 22.12.2026 18:11<br>[Strona warunków](https://housecollection.pl/#content)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 22.12.2026 13:15<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
+- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 15 do 22 grudnia 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 22.12.2026 13:24<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
 
-- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 22.12.2026 13:26<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 22.12.2026 18:11<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)

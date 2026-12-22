@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-20 → 2026-12-21**
+**2026-12-21 → 2026-12-22**
 
 **Ten sam projekt:** [L-188 PROJEKT DOMU CAŁOROCZNEGO](https://www.projektydomowzbali.pl/product/169,l-188)
 
-**2 zmian w zapisanym zakresie.**
+**Niepełne porównanie — sprawdź zakres obu stron.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,73 +16,21 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.projektydomowzbali.pl/)
 
-**Odczyty:** 20.12.2026 16:29 → 21.12.2026 20:25 (czas polski).
+**Odczyty:** brak odczytu → brak odczytu (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-21%2Fprojektydomowzbali.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2F%0A%0AOpis%3A)
+**Brak odczytu**
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Promocje i rabaty · Opis i argumenty oferty | Nie odnotowano w tym odczycie | <strong>Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat </strong>… | [Otwórz stronę](https://www.projektydomowzbali.pl/) |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>BAZA WIEDZY</strong> | [Otwórz stronę](https://www.projektydomowzbali.pl/) |
-
-**Wynik sprawdzenia oferty:** Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://www.projektydomowzbali.pl/): Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy).
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/) · 21.12.2026 20:25 · odczyt poprawny
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) · 21.12.2026 20:25 · odczyt poprawny
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/) · 21.12.2026 20:29 · odczyt poprawny
-
-Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
-
-</details>
-
-<details><summary>Rozwinięte teksty — do 600 znaków; pełna treść w plikach raportu</summary>
-
-**Opis i argumenty oferty**
-
-**Było:** brak
-
-**Jest:** Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy).
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-2-przed.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 20.12.2026 16:29 | Po · 21.12.2026 20:25 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-dowod-2-przed.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-<details><summary>Obserwacje pomocnicze (6) — nie są ustaloną zmianą oferty</summary>
-
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
-
-Przykłady z zapisów:
-
-- brak → Potrzebujesz dodatkowych informacji - jesteśmy do Twojej dyspozycji!
-- brak → Jak tak, to zadzwoń do nas lub napisz. Chętnie odpowiemy na wszystkie pytania, a w razie potrzeby prześlemy dodatkowe rysunki.
-- brak → Wybrałeś już projekt - to świetnie! Teraz swój projekt zamów u nas.
-
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
 ## Karta projektu
 
-[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188)
+[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/product/169,l-188)
 
-**Odczyty:** 20.12.2026 16:29 → 21.12.2026 20:25 (czas polski).
+**Odczyty:** 21.12.2026 20:25 → brak odczytu (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-21%2Fprojektydomowzbali.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2Fprojekty-domow-calorocznych%2F169%2Cl-188%0A%0AOpis%3A)
+**Brak odczytu**
 
-**Bez zmian w zapisanej komunikacji**
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t120523.124338-0000-72d8b16e-porownanie.html)
 

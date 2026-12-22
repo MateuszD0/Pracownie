@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domy21.pl · 2026-12-08 | „Powierzchnia użytkowa: 112,31 m2” → „Powierzchnia użytkowa: 106,91 m2”. | Potwierdzono ponownym odczytem |
-| dompasja.pl · 2026-12-08 | Pojawił się komunikat: „UTWÓRZ KONTO”. | Do sprawdzenia |
-| dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| archipelag.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Badanie: co decyduje o komforcie na poddaszu? Polacy wskazali 6 kluczowych czynników”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-08 | Pojawił się komunikat: „Beton komórkowy w budownictwie zrównoważonym – właściwości materiału, technologia produkcji i wpływ na środowisko”. | Potwierdzono ponownym odczytem |
-| archi-projekt.com.pl · 2026-12-08 | „Projekty domów z poddaszem (401)” → „Projekty domów z poddaszem (402)”. | Potwierdzono ponownym odczytem |
-| archdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Nowość! Projekt małego domu parterowego Limetka 1 Mini”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-07 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-07 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „PRZEJDŹ DO ZAMÓWIENIA”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
+| domenadom.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| architeka.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-08 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-08 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-12-08 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| postawdom24.pl · 2026-12-08 | „Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”. | Zaobserwowana zmiana |
+| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 - Pow. użytkowa 72,40m2” → „Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10”. | Zaobserwowana zmiana |
+| postawdom24.pl · 2026-12-08 | „Projekt domu BW-49 war.6 z garażem lub bez - Pow. użytkowa 106,60 m2” → „Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2”. | Zaobserwowana zmiana |

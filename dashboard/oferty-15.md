@@ -8,8 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| modernhouse-projekty.pl | rabat 300 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | rabat 5% | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Pakiet Benefit | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | rabat 600 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | rabat 150 zł | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
@@ -33,3 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | modernhouse-projekty.pl | Kosztorys uproszczony | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Pakiet korzyści PRIME | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Pakiet korzyści COMFORT | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Pakiet korzyści BENEFIT | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Pakiet korzyści PRESTIGE | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |

@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-20 → 2026-12-21**
+**2026-12-21 → 2026-12-22**
 
 **Ten sam projekt:** [Dom jednorodzinny parterowy z antresolą KRZNA 49C](https://skahus.pl/produkt/dom-jednorodzinny-parterowy-z-antresola-krzna-49c/)
 
@@ -20,7 +20,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Brak odczytu**
 
-Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
 ## Karta projektu
 
@@ -30,7 +30,7 @@ Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworz
 
 **Brak odczytu**
 
-Powód braku odczytu: Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony.
+Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-21/2026-12-21-2026-12-21t192342.943993-0000-d20907d8-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t120523.124338-0000-72d8b16e-porownanie.html)
 

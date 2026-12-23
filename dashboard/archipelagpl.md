@@ -40,13 +40,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 </details>
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-4-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-4-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-4-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-4-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 22.12.2026 13:06 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-4-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-4-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-4-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-4-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -93,5 +93,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
 

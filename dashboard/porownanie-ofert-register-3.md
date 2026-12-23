@@ -6,11 +6,11 @@
 
 2026-12-23
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 23.12.2026 15:25<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 23.12.2026 17:53<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 23.12.2026 15:41<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 23.12.2026 17:54<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 23.12.2026 15:41<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 23.12.2026 17:54<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
 - **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 23.12.2026 15:27<br>[Strona główna](https://www.sej-pro.pl/#page)
 

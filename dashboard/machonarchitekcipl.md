@@ -44,13 +44,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>Willa 10</strong> | [Otwórz stronę](https://machonarchitekci.pl/#dpt-wrapper-64) |
 | Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>White Pearl</strong> | [Otwórz stronę](https://machonarchitekci.pl/#dpt-wrapper-64) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-34-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-34-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-34-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-34-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 22.12.2026 18:11 | Po · 23.12.2026 15:25 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-34-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-34-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-34-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-34-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -66,5 +66,5 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
 

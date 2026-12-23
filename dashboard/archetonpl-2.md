@@ -36,7 +36,7 @@ Strony porównania: [1](archetonpl.md) · **2**
 | Zmiany wyglądu · Układ · Projekt domu Beza Duo | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>57 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html#product-932) |
 | Zmiany wyglądu · Układ · zdjecie\_z\_logo\_glowne\_standard - Beza Duo: Projekt małego domu do zabudowy bliźniaczej, z poddaszem. - wizualizacje zewn | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>57 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html#product-932) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
 
 Strony porównania: [1](archetonpl.md) · **2**
 

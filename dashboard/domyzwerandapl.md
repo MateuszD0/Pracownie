@@ -49,5 +49,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
 

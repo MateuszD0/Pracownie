@@ -24,7 +24,7 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -52,7 +52,7 @@ Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -80,7 +80,7 @@ Liczba źródłowych obserwacji: 6. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -108,7 +108,7 @@ Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -136,7 +136,7 @@ Liczba źródłowych obserwacji: 5. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-7-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-7-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-7-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-7-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -164,7 +164,7 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -192,7 +192,7 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 22.12.2026 18:10 | Po · 23.12.2026 15:22 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-6-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 

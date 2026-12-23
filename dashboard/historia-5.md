@@ -8,9 +8,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
 | archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
 | archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA -350 zł”. W sprawdzonym serwisie znaleziono również: „Promocja 200 zł na zakupy w Empiku” | Do sprawdzenia |
 | alexanderstudio.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-15, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
 | projektyka.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |

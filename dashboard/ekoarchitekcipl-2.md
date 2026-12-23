@@ -44,7 +44,7 @@ Strony porównania: [1](ekoarchitekcipl.md) · **2**
 | Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Standard i ogrzewanie</strong> | [Otwórz stronę](https://ekoarchitekci.pl/properties/eko-typowy-85/) |
 | Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Podobne projekty</strong> | [Otwórz stronę](https://ekoarchitekci.pl/properties/eko-typowy-85/#podobne-projekty) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
 
 Strony porównania: [1](ekoarchitekcipl.md) · **2**
 

@@ -4,7 +4,7 @@
 
 **2026-12-22 → 2026-12-23** · strona główna i ta sama karta projektu.
 
-**Porównano obie strony: 91/112 pracowni.** · [Braki porównania (21)](#braki-porównania)
+**Porównano obie strony: 92/112 pracowni.** · [Braki porównania (20)](#braki-porównania)
 
 ## Najważniejsze zmiany dnia
 
@@ -25,11 +25,11 @@ Obniżki **0** · podwyżki **12** · porównane ceny **63/112 projektów**.
 
 <!-- delivery:2026-12-23 -->Planowany start skanu: 09:00 · Pierwsza publikacja: 16:00 · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
 
-Dzisiejsze odczyty: 202/224 stron (w tym częściowe: 13). Bez odczytu: 22. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
+Dzisiejsze odczyty: 202/224 stron (w tym częściowe: 12). Bez odczytu: 22. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
 
 Dla 4 stron dostępny jest tekst, ale ocena grafiki jest ograniczona przez brak czcionek.
 
-Odczyty: 23.12.2026 15:21 – 23.12.2026 15:28, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
+Odczyty: 23.12.2026 15:21 – 23.12.2026 17:53, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
 
 </details>
 
@@ -121,7 +121,7 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | **archeton.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Najniższa cena z ostatnich 30 dni 3 840 zł<br><sub>22.12.2026 18:10</sub> | Nie odnotowano w tym zapisie<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-archetonpl.md#zdarzenie-0d03222f74651ffd)<br>[Otwórz stronę](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
 | **archiportal.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł<br><sub>22.12.2026 18:10</sub> | Tracja 11 Strop drewniany wersja podstawowa 4 199 zł<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-archiportalpl.md#zdarzenie-5fb78be98fcf387c)<br>[Otwórz stronę](https://archiportal.pl/projekt-tracja11-sd) |
 | **domdlaciebie.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 18:10</sub> | Spokojny czas, rodzinny gwar, ciepły dom<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domdlaciebiecompl.md#zdarzenie-6170956785a1ef20)<br>[Otwórz stronę](https://www.domdlaciebie.com.pl/#slider) |
-| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Mały dom. Wielkie możliwości.<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-283b6b3d9df52a26)<br>[Otwórz stronę](https://domek.net.pl/) |
+| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Mały dom. Wielkie możliwości.<br><sub>23.12.2026 17:53</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-283b6b3d9df52a26)<br>[Otwórz stronę](https://domek.net.pl/) |
 | **ecodomy.pl**<br>Strona główna<br>Komunikacja sprzedażowa | ZOBACZ NOWY PROJEKT ECO 53<br><sub>22.12.2026 13:10</sub> | ZOBACZ NOWY PROJEKT ECO 52<br><sub>23.12.2026 15:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-ecodomypl.md#zdarzenie-3ea145decedd820a)<br>[Otwórz stronę](https://ecodomy.pl/#btn-1619717436630) |
 | **homekoncept.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:11</sub> | NOWOŚĆ<br><sub>23.12.2026 15:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-homekonceptpl.md#zdarzenie-bcbd1de760551a7c)<br>[Otwórz stronę](https://homekoncept.com.pl/#rss-slider-43995-1) |
 | **horyzont.com**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:11</sub> | Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu<br><sub>23.12.2026 15:24</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-horyzontcom.md#zdarzenie-dba39b8526a0c8f3)<br>[Otwórz stronę](https://horyzont.com/#uk-slider-10) |
@@ -133,8 +133,8 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | **archeton.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Najniższa cena z ostatnich 30 dni 3 240 zł<br><sub>22.12.2026 18:10</sub> | Nie odnotowano w tym zapisie<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-archetonpl.md#zdarzenie-a653ab540f1d888e)<br>[Otwórz stronę](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
 | **archeton.pl**<br>Karta projektu<br>Komunikacja sprzedażowa | Najniższa cena z ostatnich 30 dni 3 640 zł<br><sub>22.12.2026 18:10</sub> | Nie odnotowano w tym zapisie<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-archetonpl.md#zdarzenie-ae49bab1bf714387)<br>[Otwórz stronę](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
 | **domdlaciebie.com.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 18:10</sub> | Tej zimy spełnij marzenia<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domdlaciebiecompl.md#zdarzenie-f817dc86f2536310)<br>[Otwórz stronę](https://www.domdlaciebie.com.pl/#slider) |
-| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Projektujemy od 1989 roku<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-70dde7aa2f08766d)<br>[Otwórz stronę](https://domek.net.pl/) |
-| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Zobacz wszystkie projekty →<br><sub>23.12.2026 15:22</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-7e7b27db8b7159df)<br>[Otwórz stronę](https://domek.net.pl/) |
+| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Projektujemy od 1989 roku<br><sub>23.12.2026 17:53</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-70dde7aa2f08766d)<br>[Otwórz stronę](https://domek.net.pl/) |
+| **domek.net.pl**<br>Strona główna<br>Komunikacja sprzedażowa | Nie odnotowano w tym zapisie<br><sub>22.12.2026 13:08</sub> | Zobacz wszystkie projekty →<br><sub>23.12.2026 17:53</sub> | **Priorytet: Standardowy**<br>**Potwierdzono ponownym odczytem**<br>Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony. | [Przed / po →](dashboard/zdarzenia-domeknetpl.md#zdarzenie-7e7b27db8b7159df)<br>[Otwórz stronę](https://domek.net.pl/) |
 
 Dalsze zdarzenia: [Część 2](dashboard/zmiany-partner-2.md) · [Część 3](dashboard/zmiany-partner-3.md) · [Część 4](dashboard/zmiany-partner-4.md)
 
@@ -187,7 +187,7 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 
 ## Braki porównania
 
-**21 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
+**20 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
 
 ### Odczyt działa — potrzebna historia · 5 stron
 
@@ -199,7 +199,7 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 | [projektstodola.pl](dashboard/projektstodolapl.md#strona-główna)<br>Strona główna | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 4 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
 | [projektstodola.pl](dashboard/projektstodolapl.md#karta-projektu)<br>Karta projektu | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 4 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
 
-### Odczyty do ponowienia lub sprawdzenia · 17 stron
+### Odczyty do ponowienia lub sprawdzenia · 16 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
@@ -216,7 +216,7 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 | [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 
-[Dalsze strony 13–17](dashboard/odczyty-repair-2.md)
+[Dalsze strony 13–16](dashboard/odczyty-repair-2.md)
 
 ### Dostęp lub adres wymaga potwierdzenia · 8 stron
 
@@ -425,9 +425,16 @@ Historia zdarzeń (2757): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **hbstudio.pl**: 4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto · od 2026-11-14; następna próba: 2026-12-24
 - **archi-projekt.com.pl**: Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł · od 2026-10-30; następna próba: 2026-12-24
 - **mgprojekt.com.pl**: Promocja w MGPROJEKT · od 2026-10-30; następna próba: 2026-12-24
+
+<details><summary>Wcześniejsze wydania tego dnia</summary>
+
+- [23.12.2026 15:58](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
+
+</details>
+
 <details><summary>Zakres odczytów i techniczne obserwacje</summary>
 
-Strony główne: 95/112; stałe karty: 92/112; łącznie 187/224 stron z porównaniem.
+Strony główne: 96/112; stałe karty: 92/112; łącznie 188/224 stron z porównaniem.
 
 Pełna lista różnic, również przesunięć i etykiet, jest na stronach pracowni. Nie są one liczbą zdarzeń biznesowych.
 
@@ -447,15 +454,15 @@ różnice obrazu bez jednoznacznego opisu: **18 pracowni**.
 | Pracownia / strona | Co wykryto | Podstawa |
 | --- | --- | --- |
 | [3ddom.pl](dashboard/3ddompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-1-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-1-po.jpg) |
+| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-1-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-1-po.jpg) |
 | [archand.pl](dashboard/archandpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [archi-projekt.com.pl](dashboard/archi-projektcompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-3-po.jpg) |
+| [archi-projekt.com.pl](dashboard/archi-projektcompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-3-po.jpg) |
 | [archi-projekt.com.pl](dashboard/archi-projektcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [archiportal.pl](dashboard/archiportalpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [coolhouses.studio](dashboard/coolhousesstudio.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [domato.pl](dashboard/domatopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [eg-domy.pl](dashboard/eg-domypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-11-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-11-po.jpg) |
+| [eg-domy.pl](dashboard/eg-domypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-11-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-11-po.jpg) |
 | [horyzont.com](dashboard/horyzontcom.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [lipinscy.pl](dashboard/lipinscypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
@@ -463,7 +470,7 @@ różnice obrazu bez jednoznacznego opisu: **18 pracowni**.
 | [nanostudio.pl](dashboard/nanostudiopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [nowoczesne-projektydomow.pl](dashboard/nowoczesne-projektydomowpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [penthus.pl](dashboard/penthuspl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-17-po.jpg) |
+| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-po.jpg) |
 | [zbudujsamdom.pl](dashboard/zbudujsamdompl.md#strona-główna) · główna | Zmieniła się zawartość obrazu: górna część strony | Różnica zrzutów; przyczyna niepotwierdzona.  |
 
 </details>
@@ -504,7 +511,6 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [planujdom.pl](dashboard/planujdompl.md) · **ABP** | 1 zmian · Promocje i rabaty | 5 zmian · Warunki oferty, Promocje i rabaty, Komunikacja sprzedażowa |
 | [postawdom24.pl](dashboard/postawdom24pl.md) · **JGC** | Bez ustalonej zmiany · obserwacje w szczegółach | 1 zmian · Promocje i rabaty |
 | [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md) · **SLU** | Bez zmian w zapisanej komunikacji | 1 zmian · Promocje i rabaty · obraz do obejrzenia |
-| [projektyka.pl](dashboard/projektykapl.md) · **PKT** | Bez zmian w zapisanej komunikacji | Brak odczytu · Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia |
 | [projektyzwizja.pl](dashboard/projektyzwizjapl.md) · **WAW** | 2 zmian · Promocje i rabaty | 3 zmian · Promocje i rabaty |
 | [sej-pro.pl](dashboard/sej-propl.md) · **ELW** | Bez ustalonej zmiany · obserwacje w szczegółach | 2 zmian · Komunikacja sprzedażowa, Promocje i rabaty |
 | [uarchitekta.pl](dashboard/uarchitektapl.md) · **WCB** | 2 zmian · Komunikacja sprzedażowa | Bez ustalonej zmiany · obserwacje w szczegółach |
@@ -551,12 +557,13 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md) · **WWC** | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. |
 | [pro-arte.pl](dashboard/pro-artepl.md) · **SLN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [projekty.nordarchitekci.pl](dashboard/projektynordarchitekcipl.md) · **GDH** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
+| [projektyka.pl](dashboard/projektykapl.md) · **PKT** | Bez ustalonej zmiany · obserwacje w szczegółach | Brak odczytu · Pole cena-projektu nie odpowiada wzorcowi ceny; nie nadpisano punktu odniesienia |
 | [projektymalachit.pl](dashboard/projektymalachitpl.md) · **SLS** | Niepełny zakres porównania | Niepełny zakres porównania |
 | [projektyprestige.pl](dashboard/projektyprestigepl.md) · **BBG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [space4u.design](dashboard/space4udesign.md) · **BBI** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [studioarchitektury.com.pl](dashboard/studioarchitekturycompl.md) · **BSG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [studiokrajobrazy.pl](dashboard/studiokrajobrazypl.md) · **WRN** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Częściowe · 10 zgodnych tekstów | Bez zmian w zapisanej komunikacji |
+| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [witekarchitekci.pl](dashboard/witekarchitekcipl.md) · **BSL** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | **Niewspółpracujące z nami** · 32 serwisów | | |
 | [1001studio.pl](dashboard/1001studiopl.md) | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |

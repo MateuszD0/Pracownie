@@ -52,7 +52,7 @@ Cena dotyczy jednego zapamiętanego projektu. Kody i rabaty pochodzą z publiczn
 | projektyzwizja.pl<br>Idealny M3 | 6 740,00 zł | 23.12.2026 15:27 | [Karta projektu](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | sej-pro.pl<br>SEJ-PRO 016 ENERGO | 5 697,00 zł brutto | 23.12.2026 15:27 | [Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | studiokrajobrazy.pl<br>Projekt domu dwulokalowego bliźniaka do 130m2 z garażem. Studio 72 2L | 8 095,00 zł | 23.12.2026 15:28 | [Karta projektu](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |
-| tipitom.space<br>TT 01 – „Merkury” – Murowany | 4 450,00 zł | 23.12.2026 15:28 | [Karta projektu](https://tipitom.space/produkt/tt-1-merkury-murowany/) |
+| tipitom.space<br>TT 01 – „Merkury” – Murowany | 4 450,00 zł | 23.12.2026 17:53 | [Karta projektu](https://tipitom.space/produkt/tt-1-merkury-murowany/) |
 | uarchitekta.pl<br>Projekt domu z poddaszem i garażem dwustanowiskowym uA441 | 6 290,00 zł | 23.12.2026 15:28 | [Karta projektu](https://www.uarchitekta.pl/projekt/uA441,6969) |
 ## Niewspółpracujące z nami
 

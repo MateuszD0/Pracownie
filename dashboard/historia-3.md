@@ -8,19 +8,18 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Szczerze polecam!Projekt w 100 procentach stworzony pode mnie. Pan Michał przedstawił swoje pomysły, które były jak najbardziej profesjonalne, ale projekt stworzony idealne tak ja…”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla pary lub rodziny z jednym albo dwojgiem dzieci, która chce mieszkać na jednym poziomie. To także dobry wybór dla osób, które mają długą i wąską działkę albo zamieniają większy…”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Są też dwie łazienki, jedna z wanną i jedna z prysznicem, oraz pomieszczenie gospodarcze na pralkę, suszarkę i urządzenia grzewcze. Nad częścią sypialną jest strych ze składanymi…”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
 | eg-domy.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
 | ecodomy.pl · 2026-12-23 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
@@ -28,6 +27,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
 | domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |

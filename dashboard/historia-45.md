@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| lipinscy.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Energooszczędny projekt domu Alaska w typie nowoczesna stodoła o niewielkiej powierzchni, ale bogatym programie funkcjonalnym poleca się szczególnie na wąskie działki.”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „KSZTAŁT DACHU A OCIEPLENIE PODDASZA PIANĄ PUR”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-22 | Pojawił się komunikat: „FOLIA, TAŚMA ROZPRĘŻNA CZY FARTUCH EPDM? CZYM USZCZELNIĆ OKNO NA STYKU ZE ŚCIANĄ”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-22 | Pojawił się komunikat: „Zachowaj koszyk na później”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „autorską kolekcję projektów”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „zrealizowanych już 150+”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „sześciu zasadach”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6 zasad projektowania”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy samowystarczalne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6-krotnie mniej energii”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Co nas wyróżnia?”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy pasywne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy niskoenergetyczne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Realizacje #domyHexaGreen”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „#6 zasad”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Dowiedz się więcej”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-22 | Nie odnotowano wcześniejszego komunikatu: „Kosztorys budowlany jest opracowywany w programie NORMA i zawiera zestawienie kosztów wykonania robót budowlanych, kosztów materiałów, sprz…”. W sprawdzonym serwisie znaleziono również: „Jak dokupić dodatki do projektu” | Do sprawdzenia |
-| domyzweranda.pl · 2026-11-22 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-11-22 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
-| dominanta.pl · 2026-11-22 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-11-22 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| 3ddom.pl · 2026-11-25 | Zmiana komunikatu oferty: „Promocja od 17.11.2026 koniec za” → „Promocja od 19.11.2026 koniec za” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-24 | Nowa promocja w komunikacji: „RABAT 450” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-11-24 | Pojawił się komunikat: „ZNAJDŹ PROJEKT IDEALNY DLA SIEBIE”. | Potwierdzono ponownym odczytem |
+| studioatrium.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 250” | Do sprawdzenia |
+| projektdomudo100m2.pl · 2026-11-24 | Nowa promocja w komunikacji: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem AI Brumar. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
+| kreodom.pl · 2026-11-24 | „27 lipca 2026” → „23 listopada 2026”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „MAŁA SAUNA DO MIESZKANIA – CZY SAUNA W BLOKU JEST MOŻLIWA?”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-24 | Pojawił się komunikat: „AMPIO SMART HOME, INTELIGENTNE OGRZEWANIE I ROLETY – JAK STWORZYĆ KOMFORTOWY DOM STEROWANY AUTOMATYCZNIE?”. | Do sprawdzenia |
+| ecodomy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z tarasami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…” → „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Rabat 10%” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „wygodnie pomieszczenia dodatkowe i pomocnicze;” → „wygodne pomieszczenia dodatkowe i pomocnicze;”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Dodatkowo do każdego projektu zamówionego w naszej pracowni oferujemy godzinę bezpłatnych konsultacji online z doświadczoną projektantką wnętrz. Kontakt: mail: biuro@e-domy.pl” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „Min. szer.działki23,9 m” → „min. szerokość działki: 20,9 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Część opisowa powinna w dokładnych sposób opisywać przedmiot inwestycji, uwzględniając wszystkie obiekty, któ…” → „Część opisowa powinna w dokładny sposób opisywać przedmiot inwestycji, uwzględniając wszystkie obiekty, które…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „SPRAWDŹ PROMOCJĘ” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje jak na przykład wymiary działk…” → „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje, jak na przykład wymiary dział…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 22,7 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl Skontaktuj się z nami telefonicznie lub…” → „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl. Skontaktuj się z nami telefonicznie lu…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Połączyliśmy siły z renomowaną pracownią projektowania wnętrz Senstetik. Konsultacja w cenie projektu!”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Dom parterowy z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwo i Ochrona Zdrowia).” → „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwa i ochrony Zdrowia).”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |

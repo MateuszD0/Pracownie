@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „HG Premium”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-21 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| e-domy.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%”. W sprawdzonym serwisie znaleziono również: „PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ” | Do sprawdzenia |
-| archstodola.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| machonarchitekci.pl · 2026-12-20 | „Osiedle nowoczesnych domków w górach” → „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
-| horyzont.com · 2026-12-20 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Mały dom. Wielkie możliwości.”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Projektujemy od 1989 roku”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „DOMEK.net.pl PRACOWNIA PROJEKTOWA · OD 1989 ROKU”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Sprawdź nasze gotowe projekty”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Technologia Wszystkie Szkieletowy Murowany \| Wszystkie \| Szkieletowy \| Murowany”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Powierzchnia Dowolna Do 60 m² Powyżej 60 do 80 m² Powyżej 80 do 100 m² Powyżej 100 m² \| Dowolna \| Do 60 m² \| Powyżej 60 do 80 m² \| Powyżej 80 do 100 m² \| Powyżej 100 m²”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Liczba sypialni Dowolna 2 3 4 5 1 6 i więcej 0 \| Dowolna \| 2 \| 3 \| 4 \| 5 \| 1 \| 6 i więcej \| 0”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | „"Open Sans", sans-serif” → „Manrope, Arial, sans-serif”. | Zaobserwowana zmiana |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Spokojny czas, rodzinny gwar, ciepły dom”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat do 500 zł na projekty domów!”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Sprawdź projekty objęte promocją”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Tej zimy spełnij marzenia”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| dom-projekt.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
+| dom-projekt.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-23 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
+| archi-projekt.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA -350 zł”. W sprawdzonym serwisie znaleziono również: „Promocja 200 zł na zakupy w Empiku” | Do sprawdzenia |

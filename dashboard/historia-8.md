@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| studioatrium.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 555” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Czy dom Idealny M3 jest energooszczędny? Tak, projekt Idealny M3 został zaprojektowany z myślą o maksymalnej energooszczędności. W cenie pr…”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z garażem dwustanowiskowym o powierzchni 130 metrów kwadratowych – czy to rozwiązanie dla Ciebie?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „10. Czy dom posiada garaż dwustanowiskowy?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „03. Czy projekt Idealny M3 posiada otwartą strefę dzienną?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „04. Czy wysoki salon zwiększa koszty ogrzewania domu?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „04. Czy wysoki salon zwiększa koszty ogrzewania domu?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „09. Jakie są zalety wysokiego salonu z antresolą?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „01. Czym różni się Idealny M3 od Idealnego 1?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „10. Czy dom posiada garaż dwustanowiskowy?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dlaczego warto wybrać projekt Idealny M3? Kluczowe korzyści, funkcje i przewagi nowoczesnego, energooszczędnego domu”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-21 | „Tak niską cenę gwarantujemy do 20 grudnia 2026” → „Tak niską cenę gwarantujemy do 31 grudnia 2026”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-21 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-21 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-21 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „HG Premium”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-21 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| e-domy.pl · 2026-12-21 | Nie odnotowano wcześniejszego komunikatu: „ODPOWIEDZ NA PYTANIE I ZYSKAJ RABAT -10%”. W sprawdzonym serwisie znaleziono również: „PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ” | Do sprawdzenia |
+| archstodola.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| machonarchitekci.pl · 2026-12-20 | „Osiedle nowoczesnych domków w górach” → „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |

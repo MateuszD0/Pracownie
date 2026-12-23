@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
-| domenadom.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| architeka.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-08 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-08 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-08 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| postawdom24.pl · 2026-12-08 | „Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 - Pow. użytkowa 72,40m2” → „Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-49 war.6 z garażem lub bez - Pow. użytkowa 106,60 m2” → „Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2”. | Zaobserwowana zmiana |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 war.6 z garażem - Pow. użytkowa 95,70m2 lub 92,10m2” → „Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 188” → „Projekt domu PLANUJDOM 180”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Autorski nadzór i zarządzanie budową”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Porozmawiaj z architektem →”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | „Od koncepcji, przez projekt budowlany, aż po wykonawczy” → „Od koncepcji po dokumentację budowlaną i wykonawczą”. | Potwierdzono ponownym odczytem |
-| kreatywnedomy.pl · 2026-12-08 | „Autorska kolekcja domów 2024” → „Autorska kolekcja domów 2027”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| projektstodola.pl · 2026-12-16 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
+| projektstodola.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „wnętrze Casa – Cubo de Rubik”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Willa 8 -Jawczyce pod Warszawą”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | Pojawił się komunikat: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| ecodomy.pl · 2026-12-16 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-16 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |

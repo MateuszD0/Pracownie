@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyka.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | Pojawił się komunikat: „CZYM SĄ DOMY SZKIELETOWE I SKĄD WZIĄŁ SIĘ MIT O ICH NIETRWAŁOŚCI? FAKTY I MITY O DOMACH SZKIELETOWYCH”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-22 | Nowa promocja w komunikacji: „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
-| horyzont.com · 2026-12-22 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="P…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt=…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;g…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" a…”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway 😉 #HexaGree”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 💜✨ Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| uarchitekta.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-23 | Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-23 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 22.12.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-23 | Zmiana komunikatu oferty: „AKTUALNE PROMOCJE” → „INSPIRACJE OPUSDOM” | Sprawdzono w serwisie |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-23 | „Michał Starowiński 2026-12-21 \[licznik\]” → „Klaudia Woźniak 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Olka Sobczak 2026-12-21 \[licznik\]” → „Wiola Kukułka 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Julia Kostrzewa 2026-12-21 \[licznik\]” → „Ewelina Trznadel 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |

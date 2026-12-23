@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| projektstodola.pl · 2026-12-16 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „wnętrze Casa – Cubo de Rubik”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Willa 8 -Jawczyce pod Warszawą”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | Pojawił się komunikat: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
-| ecodomy.pl · 2026-12-16 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-16 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| dompp.pl · 2026-12-16 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz, jak nasze projekty powstają naprawdę”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie realizacje →”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | Pojawił się komunikat: „ZOBACZ CENY BUDOWY DOMÓW →”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „2 Lokalizacja wjazdu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapisz się”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
+| dompp.pl · 2026-12-18 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Do sprawdzenia |
+| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
+| studioatrium.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 555” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Czy dom Idealny M3 jest energooszczędny? Tak, projekt Idealny M3 został zaprojektowany z myślą o maksymalnej energooszczędności. W cenie pr…”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z garażem dwustanowiskowym o powierzchni 130 metrów kwadratowych – czy to rozwiązanie dla Ciebie?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „10. Czy dom posiada garaż dwustanowiskowy?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „03. Czy projekt Idealny M3 posiada otwartą strefę dzienną?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „04. Czy wysoki salon zwiększa koszty ogrzewania domu?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „04. Czy wysoki salon zwiększa koszty ogrzewania domu?”. | Potwierdzono ponownym odczytem |

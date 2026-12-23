@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Prywatna strefa rodzinna na poddaszu”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-17 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-17 | „Krystian Derek 2026-12-15 \[licznik\]” → „Krzysiek Mróz 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Laura Koniak 2026-12-15 \[licznik\]” → „Zuzanna Natysiak 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Roman Krych 2026-12-15 \[licznik\]” → „Justyna Mazurek 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Aleksandra Nastawna 2026-12-15 \[licznik\]” → „Anna Nejman 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dwa budynki letniskowe w Istebnej”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „FarmHouse One \| 2026 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CORTEN STEEL VILLA by Machoń Architekci #architecturehunter #architecturelover #architekture”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „HEXA HOUSE - architecture - by MACHOŃ ARCHITEKCI - best wooden small house -hexagonal - modern cabin”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | „Baltic – odbicie lustrzane” → „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CHRISTMAS \| HAPPY NEW YEAR 2023 \| życzenia świąteczne od pracowni Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „SZYBY HARTOWANE – POZNAJ ICH WŁAŚCIWOŚCI I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-17 | Pojawił się komunikat: „JAK DOBRAĆ SZKLANY DASZEK NAD WEJŚCIE DO DOMU?”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| domato.pl · 2026-12-20 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-20 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| projektyka.pl · 2026-12-19 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 203”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 198”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 166”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 214”. | Zaobserwowana zmiana |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-19 | „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…” → „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-19 | Pojawił się komunikat: „zapoznania się ze szczegółami oferty &gt;&gt;”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |

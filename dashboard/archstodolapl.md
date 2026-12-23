@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-21 → 2026-12-22**
+**2026-12-22 → 2026-12-23**
 
 **Ten sam projekt:** [STODOŁA CHALET](https://archstodola.pl/stodola-chalet-p-14.html)
 
@@ -16,21 +16,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://archstodola.pl/)
 
-**Odczyty:** 21.12.2026 17:12 → 22.12.2026 18:10 (czas polski).
+**Odczyty:** 22.12.2026 18:10 → 23.12.2026 15:22 (czas polski).
 
 **Niepełny zakres porównania**
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-25-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-25-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 21.12.2026 17:12 | Po · 22.12.2026 18:10 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-25-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-25-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
 
 <details><summary>Obserwacje pomocnicze (16) — nie są ustaloną zmianą oferty</summary>
 
@@ -38,9 +26,9 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 Przykłady z zapisów:
 
-- https://archstodola.pl/images/DomPanorama/Dom%203%20panorama%20dzie%C5%84.jpg → brak
-- https://archstodola.pl/images/DomPanorama/IMG\_8282.jpg → brak
-- https://archstodola.pl/images/DomPanorama/IMG\_3495.JPG → brak
+- brak → https://archstodola.pl/images/mini/400px\_Chalet2\_U2-f-kopia2.jpg
+- brak → https://archstodola.pl/images/DomPanorama/IMG\_3495.JPG
+- brak → https://archstodola.pl/images/mini/400px\_D3\_U1-FIN22.jpg
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -50,11 +38,9 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 [Otwórz stronę źródłową](https://archstodola.pl/stodola-chalet-p-14.html)
 
-**Odczyty:** 21.12.2026 17:12 → brak odczytu (czas polski).
+**Odczyty:** 21.12.2026 17:12 → 23.12.2026 15:22 (czas polski).
 
-**Brak odczytu**
+**Luka 2 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Nie potwierdzono, że wybrany adres jest kartą projektu
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
 

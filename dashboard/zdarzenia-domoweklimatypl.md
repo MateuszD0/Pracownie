@@ -6,31 +6,21 @@
 
 [domoweklimaty.pl — wszystkie odczyty](domoweklimatypl.md)
 
-## Zdarzenie b0b0af77d8b31118
+## Zdarzenie 61f1e8b2d8798b32
 
-**Pojawił się komunikat: „nowoczesne stodoły z poddaszem”.**
+**„url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”.**
 
-**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
+**Zaobserwowana zmiana** · —
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>nowoczesne stodoły z poddaszem</strong> | [Otwórz stronę](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#product_details_content_container) |
+| Zmiany wyglądu · Grafika w tle: nagłówek strony | url("https://www.domoweklimaty.pl/media/image/<strong>e2</strong>/<strong>30</strong>/<strong>451e1b04d7427a057f82f2339991</strong>.<strong>webp</strong>") | url("https://www.domoweklimaty.pl/media/image/<strong>2a</strong>/<strong>15</strong>/<strong>521965d7670c73954c7a6fb36d0b</strong>.<strong>jpg</strong>") | [Otwórz stronę](https://www.domoweklimaty.pl/) |
 
-[Karta projektu](https://www.domoweklimaty.pl/projekt/projekt-domu-akord-14-t/#product_details_content_container)
+[Strona główna](https://www.domoweklimaty.pl/)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 21.12.2026 17:14 | Po · 22.12.2026 13:08 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-11-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-22%2Fb0b0af77d8b31118%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9Enowoczesne+stodo%C5%82y+z+poddaszem%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%23product_details_content_container%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-22%2Fb0b0af77d8b31118%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9Enowoczesne+stodo%C5%82y+z+poddaszem%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%23product_details_content_container%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-22%2Fb0b0af77d8b31118%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9Enowoczesne+stodo%C5%82y+z+poddaszem%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2Fprojekt%2Fprojekt-domu-akord-14-t%2F%23product_details_content_container%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F61f1e8b2d8798b32%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2Fe2%2F30%2F451e1b04d7427a057f82f2339991.webp%22%29%E2%80%9D+%E2%86%92+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2F2a%2F15%2F521965d7670c73954c7a6fb36d0b.jpg%22%29%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F61f1e8b2d8798b32%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2Fe2%2F30%2F451e1b04d7427a057f82f2339991.webp%22%29%E2%80%9D+%E2%86%92+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2F2a%2F15%2F521965d7670c73954c7a6fb36d0b.jpg%22%29%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F61f1e8b2d8798b32%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+domoweklimaty.pl%0AZdarzenie%3A+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2Fe2%2F30%2F451e1b04d7427a057f82f2339991.webp%22%29%E2%80%9D+%E2%86%92+%E2%80%9Eurl%28%22https%3A%2F%2Fwww.domoweklimaty.pl%2Fmedia%2Fimage%2F2a%2F15%2F521965d7670c73954c7a6fb36d0b.jpg%22%29%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.domoweklimaty.pl%2F%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

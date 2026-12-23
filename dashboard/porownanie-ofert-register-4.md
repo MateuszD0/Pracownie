@@ -4,24 +4,22 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-22
+2026-12-23
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 22.12.2026 18:11<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **skahus.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 30%<br>„Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%.” · 23.12.2026 15:27<br>[Strona główna](https://skahus.pl/#post-317570196)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 22.12.2026 18:16<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 23.12.2026 15:27<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 22.12.2026 18:16<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 23.12.2026 15:27<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 22.12.2026 13:13<br>[Strona główna](https://planujdom.pl/)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 23.12.2026 15:45<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
 
-- **planujdom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 22.12.2026 13:13<br>[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 23.12.2026 15:28<br>[Strona główna](https://www.studioatrium.pl/#footer)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 22.12.2026 13:25<br>[Strona warunków](https://planujdom.pl/projekty-domow/?promocja=1)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 23.12.2026 15:28<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Projekty domów taniej o 300 zł, a z kodem SWIETA500 jeszcze o 500 zł 🔥” · 22.12.2026 13:15<br>[Strona główna](https://www.sej-pro.pl/#page)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 555 zł<br>„555 zł taniej! Przed Państwem wybrana przez nas lista projektów domów, które cieszą się Państwa dużym zainteresowaniem. Do 4 stycznia 2027 możecie je Państwo nabyć w super promocyjnej cenie: taniej o 555 zł!” · 23.12.2026 15:46<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-noworoczna/#categoryDescription)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>Rabat · 500 zł<br>Zakres · ten projekt<br>„Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” · 22.12.2026 13:15<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 23.12.2026 15:46<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-noworoczna/#footer)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 22.12.2026 13:15<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
-
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 22.12.2026 13:15<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 23.12.2026 15:46<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocje/#footer)

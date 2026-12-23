@@ -6,59 +6,59 @@
 
 [mtmstyl.com.pl — wszystkie odczyty](mtmstylcompl.md)
 
-## Zdarzenie 04d78e3c97ecf9ce
+## Zdarzenie 0fb2df21cc068b84
 
-**„Katalog Nr 08/26” → „Katalog Nr 09/26”.**
+**W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”.**
 
-**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
+**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Opis i argumenty oferty | Katalog Nr <strong>08</strong>/26 | Katalog Nr <strong>09</strong>/26 | [Otwórz stronę](http://www.mtmstyl.com.pl/#root-main) |
+| Promocje i rabaty · Przycisk / wezwanie do działania | <strong>Regulamin promocji &gt;&gt;</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 
-[Strona główna](http://www.mtmstyl.com.pl/#root-main)
+[Karta projektu](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 04.12.2026 09:06 | Po · 05.12.2026 09:29 |
+| Przed · 22.12.2026 13:12 | Po · 23.12.2026 15:25 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-20-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-20-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-12-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-12-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F04d78e3c97ecf9ce%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+%E2%80%9EKatalog+Nr+08%2F26%E2%80%9D+%E2%86%92+%E2%80%9EKatalog+Nr+09%2F26%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%23root-main%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F04d78e3c97ecf9ce%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+%E2%80%9EKatalog+Nr+08%2F26%E2%80%9D+%E2%86%92+%E2%80%9EKatalog+Nr+09%2F26%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%23root-main%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F04d78e3c97ecf9ce%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+%E2%80%9EKatalog+Nr+08%2F26%E2%80%9D+%E2%86%92+%E2%80%9EKatalog+Nr+09%2F26%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%23root-main%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0fb2df21cc068b84%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ERegulamin+promocji+%3E%3E%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0fb2df21cc068b84%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ERegulamin+promocji+%3E%3E%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0fb2df21cc068b84%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ERegulamin+promocji+%3E%3E%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 
-## Zdarzenie 84a86be2fb3295d2
+## Zdarzenie 744bdb9c24623c91
 
-**W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”.**
+**W nowym zapisie nie ma etykiety: „PROMOCJI”.**
 
-**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
+**Do sprawdzenia** · Sama etykieta nie określa warunków ani nie potwierdza nowej lub zakończonej promocji.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Nagłówek | <strong>Mały dom bez kompromisów</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](http://www.mtmstyl.com.pl/) |
+| Promocje i rabaty · Opis i argumenty oferty | <strong>PROMOCJI</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 
-[Strona główna](http://www.mtmstyl.com.pl/)
+[Karta projektu](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 04.12.2026 09:06 | Po · 05.12.2026 09:29 |
+| Przed · 22.12.2026 13:12 | Po · 23.12.2026 15:25 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-20-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-05/2026-12-05-2026-12-05t182340.662981-0000-88542246-dowod-20-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-12-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-12-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F84a86be2fb3295d2%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EMa%C5%82y+dom+bez+kompromis%C3%B3w%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F84a86be2fb3295d2%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EMa%C5%82y+dom+bez+kompromis%C3%B3w%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-05%2F84a86be2fb3295d2%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EMa%C5%82y+dom+bez+kompromis%C3%B3w%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2F%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F744bdb9c24623c91%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+etykiety%3A+%E2%80%9EPROMOCJI%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F744bdb9c24623c91%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+etykiety%3A+%E2%80%9EPROMOCJI%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F744bdb9c24623c91%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+mtmstyl.com.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+etykiety%3A+%E2%80%9EPROMOCJI%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.mtmstyl.com.pl%2Fprojekt-domu-malutki_12.php%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

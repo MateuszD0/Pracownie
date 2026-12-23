@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-20 | Pojawił się komunikat: „HG Premium”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-20 | Nowy dodatek lub pakiet: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji może mieć wpływ na konieczność dokonania z…” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-20 | Nowy dodatek lub pakiet: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dostosować projekt do własnych potrzeb. Poniż…” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-20 | Nowy dodatek lub pakiet: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | Nowy dodatek lub pakiet: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-20 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| dominanta.pl · 2026-12-20 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-20 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-12-20 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| alexanderstudio.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-15, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
+| projektyka.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | Pojawił się komunikat: „CZYM SĄ DOMY SZKIELETOWE I SKĄD WZIĄŁ SIĘ MIT O ICH NIETRWAŁOŚCI? FAKTY I MITY O DOMACH SZKIELETOWYCH”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-22 | Nowa promocja w komunikacji: „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
+| horyzont.com · 2026-12-22 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="P…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt=…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;g…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" a…”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway 😉 #HexaGree”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 💜✨ Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |

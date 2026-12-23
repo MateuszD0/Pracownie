@@ -6,31 +6,59 @@
 
 [uarchitekta.pl — wszystkie odczyty](uarchitektapl.md)
 
-## Zdarzenie 40fe1c5085c80092
+## Zdarzenie 70f6a2bc56a4eceb
 
-**„uA441 Projekt domu z poddaszem i garażem dwustanowiskowym” → „uA441 – dom z poddaszem i garażem na dwa auta”.**
+**W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”.**
 
 **Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Nagłówek | uA441 <strong>Projekt</strong> <strong>domu</strong> z poddaszem i garażem <strong>dwustanowiskowym</strong> | uA441 <strong>–</strong> <strong>dom</strong> z poddaszem i garażem <strong>na dwa auta</strong> | [Otwórz stronę](https://www.uarchitekta.pl/projekt/uA441,6969#pd-info) |
+| Komunikacja sprzedażowa · Nagłówek | <strong>CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.uarchitekta.pl/) |
 
-[Karta projektu](https://www.uarchitekta.pl/projekt/uA441,6969#pd-info)
+[Strona główna](https://www.uarchitekta.pl/)
 
-Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pracowni.
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 08.12.2026 18:28 | Po · 09.12.2026 18:28 |
+| Przed · 22.12.2026 13:16 | Po · 23.12.2026 15:28 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-09/2026-12-09-2026-12-09t172233.417760-0000-0d39b956-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-09/2026-12-09-2026-12-09t172233.417760-0000-0d39b956-dowod-11-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-35-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-35-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-09%2F40fe1c5085c80092%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+%E2%80%9EuA441+Projekt+domu+z+poddaszem+i+gara%C5%BCem+dwustanowiskowym%E2%80%9D+%E2%86%92+%E2%80%9EuA441+%E2%80%93+dom+z+poddaszem+i+gara%C5%BCem+na+dwa+auta%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2Fprojekt%2FuA441%2C6969%23pd-info%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-09%2F40fe1c5085c80092%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+%E2%80%9EuA441+Projekt+domu+z+poddaszem+i+gara%C5%BCem+dwustanowiskowym%E2%80%9D+%E2%86%92+%E2%80%9EuA441+%E2%80%93+dom+z+poddaszem+i+gara%C5%BCem+na+dwa+auta%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2Fprojekt%2FuA441%2C6969%23pd-info%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-09%2F40fe1c5085c80092%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+%E2%80%9EuA441+Projekt+domu+z+poddaszem+i+gara%C5%BCem+dwustanowiskowym%E2%80%9D+%E2%86%92+%E2%80%9EuA441+%E2%80%93+dom+z+poddaszem+i+gara%C5%BCem+na+dwa+auta%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2Fprojekt%2FuA441%2C6969%23pd-info%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F70f6a2bc56a4eceb%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ECZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+STYLU+NOWOCZESNEJ+STODO%C5%81Y%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F70f6a2bc56a4eceb%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ECZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+STYLU+NOWOCZESNEJ+STODO%C5%81Y%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F70f6a2bc56a4eceb%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9ECZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+STYLU+NOWOCZESNEJ+STODO%C5%81Y%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%0A%0AOpcjonalny+komentarz%3A)
+
+Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
+
+## Zdarzenie 903fff991204408c
+
+**Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”.**
+
+**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
+
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Komunikacja sprzedażowa · Nagłówek | Nie odnotowano w tym odczycie | <strong>NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?</strong> | [Otwórz stronę](https://www.uarchitekta.pl/#recommendation) |
+
+[Strona główna](https://www.uarchitekta.pl/#recommendation)
+
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 22.12.2026 13:16 | Po · 23.12.2026 15:28 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-35-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-35-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F903fff991204408c%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWOCZESNA+STODO%C5%81A+%E2%80%93+CZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+TYM+STYLU%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%23recommendation%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F903fff991204408c%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWOCZESNA+STODO%C5%81A+%E2%80%93+CZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+TYM+STYLU%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%23recommendation%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F903fff991204408c%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+uarchitekta.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWOCZESNA+STODO%C5%81A+%E2%80%93+CZYM+CHARAKTERYZUJ%C4%84+SI%C4%98+DOMY+W+TYM+STYLU%3F%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.uarchitekta.pl%2F%23recommendation%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

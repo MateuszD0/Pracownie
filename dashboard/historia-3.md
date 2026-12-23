@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| zbudujsamdom.pl · 2026-12-21 | Pojawił się komunikat: „💰 Odzyskuj pieniądze za zakupy online! Sprawdź LetyShops → (reklama)”. | Potwierdzono ponownym odczytem |
-| projektydomowzbali.pl · 2026-12-21 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 198” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 203” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 166” → „Projekt domu PLANUJDOM 194”. | Zaobserwowana zmiana |
-| mgprojekt.com.pl · 2026-12-21 | „Anna Nejman 2026-12-17 \[licznik\]” → „Julia Kostrzewa 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-21 | „Justyna Mazurek 2026-12-17 \[licznik\]” → „Olka Sobczak 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-21 | „Zuzanna Natysiak 2026-12-17 \[licznik\]” → „Waldemar Witkowski 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-21 | Pojawił się komunikat: „JAK ZMIERZYĆ DRZWI ZEWNĘTRZNE PRZED ZAKUPEM? PORADNIK”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-21 | „\| 1,2 tys. opinii \| stan na: 14.12.2026” → „\| 1,2 tys. opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-21 | „\| 795 opinii \| stan na: 14.12.2026” → „\| 796 opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-21 | „Tak niską cenę gwarantujemy do 20 grudnia 2026” → „Tak niską cenę gwarantujemy do 31 grudnia 2026”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-21 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-21 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-21 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Szczerze polecam!Projekt w 100 procentach stworzony pode mnie. Pan Michał przedstawił swoje pomysły, które były jak najbardziej profesjonalne, ale projekt stworzony idealne tak ja…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla pary lub rodziny z jednym albo dwojgiem dzieci, która chce mieszkać na jednym poziomie. To także dobry wybór dla osób, które mają długą i wąską działkę albo zamieniają większy…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Są też dwie łazienki, jedna z wanną i jedna z prysznicem, oraz pomieszczenie gospodarcze na pralkę, suszarkę i urządzenia grzewcze. Nad częścią sypialną jest strych ze składanymi…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| eg-domy.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| ecodomy.pl · 2026-12-23 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| domoweklimaty.pl · 2026-12-23 | „url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”. | Zaobserwowana zmiana |

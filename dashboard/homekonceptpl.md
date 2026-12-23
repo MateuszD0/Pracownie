@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-21 → 2026-12-22**
+**2026-12-22 → 2026-12-23**
 
 **Ten sam projekt:** [PROJEKT DOMU 149 B2](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
 
-**7 zmian w zapisanym zakresie.**
+**5 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,75 +16,68 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://homekoncept.com.pl/)
 
-**Odczyty:** 21.12.2026 17:15 → 22.12.2026 13:11 (czas polski).
+**Odczyty:** 22.12.2026 13:11 → 23.12.2026 15:24 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-22%2Fhomekoncept.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2F%0A%0AOpis%3A)
-
-**Bez zmian w zapisanej komunikacji**
-
-## Karta projektu
-
-[Otwórz stronę źródłową](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
-
-**Odczyty:** 21.12.2026 17:15 → 22.12.2026 13:11 (czas polski).
-
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-22%2Fhomekoncept.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Fhomekoncept.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner | <strong>&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" width="800" heigh</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | <strong>&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" width="850" height=</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | <strong>&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | <strong>&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 16</strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | <strong>&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 </strong>… | Nie odnotowano w tym odczycie | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>No items to show</strong> | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
-| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Saved For Later</strong> | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/) |
+| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Przejdź do slajdu 2</strong> | [Otwórz stronę](https://homekoncept.com.pl/) |
+| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>Przejdź do slajdu 1</strong> | [Otwórz stronę](https://homekoncept.com.pl/) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>ODKRYJ</strong> | [Otwórz stronę](https://homekoncept.com.pl/#rss-slider-43995-1) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>HOMEKONCEPT 167 G2</strong> | [Otwórz stronę](https://homekoncept.com.pl/#rss-slider-43995-1) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>NOWOŚĆ</strong> | [Otwórz stronę](https://homekoncept.com.pl/#rss-slider-43995-1) |
 
-<details><summary>Rozwinięte teksty — do 600 znaków; pełna treść w plikach raportu</summary>
-
-**Baner**
-
-**Było:** &lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" width="800" height="450" /&gt;
-
-**Jest:** brak
-
-**Baner**
-
-**Było:** &lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" width="850" height="425" /&gt;
-
-**Jest:** brak
-
-**Baner**
-
-**Było:** &lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" width="850" height="425" /&gt;
-
-**Jest:** brak
-
-**Baner**
-
-**Było:** &lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" width="850" height="425" /&gt;
-
-**Jest:** brak
-
-**Baner**
-
-**Było:** &lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" width="850" height="425" /&gt;
-
-**Jest:** brak
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-13-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-13-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-27-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 21.12.2026 17:15 | Po · 22.12.2026 13:11 |
+| Przed · 22.12.2026 13:11 | Po · 23.12.2026 15:24 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-13-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-27-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-porownanie.html)
+<details><summary>Obserwacje pomocnicze (2) — nie są ustaloną zmianą oferty</summary>
+
+- Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
+
+Przykłady z zapisów:
+
+- brak → Projekt domu z poddaszemHOMEKONCEPT 167 G2
+- brak → Projekt domu z poddaszem
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+
+</details>
+
+## Karta projektu
+
+[Otwórz stronę źródłową](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
+
+**Odczyty:** 22.12.2026 13:11 → 23.12.2026 15:24 (czas polski).
+
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Fhomekoncept.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%0A%0AOpis%3A)
+
+**Bez ustalonej zmiany · obserwacje w szczegółach**
+
+<details><summary>Obserwacje pomocnicze (10) — nie są ustaloną zmianą oferty</summary>
+
+- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+- Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
+- Drobne przesunięcie układu; nie ustalono zmiany komunikacji.
+
+Przykłady z zapisów:
+
+- NAJNIŻSZA CENA Z OSTATNICH 30 DNI PRZED OBNIŻKĄ: 11891,50 ZŁ → brak
+- https://homekoncept.com.pl/wp-content/uploads/2026/10/HK-149-B2-KONCEPCJA-STRYCH-MINI-1448x1536.jpg.rss.webp → https://homekoncept.com.pl/wp-content/uploads/2026/10/HK-149-B2-KONCEPCJA-STRYCH-MINI.jpg.rss.webp
+- https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg.rss.webp → https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-600x300.jpg.rss.webp
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+
+</details>
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
 

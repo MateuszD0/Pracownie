@@ -6,115 +6,31 @@
 
 [postawdom24.pl — wszystkie odczyty](postawdom24pl.md)
 
-## Zdarzenie 2590c7a94f616704
+## Zdarzenie 0201c0ba19916307
 
-**„Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”.**
+**Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki”**
 
-**Zaobserwowana zmiana** · —
+**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2 | Projekt BW-36 wariant <strong>18 bez garażu z zadaszonym tarasem</strong> - Pow. użytkowa <strong>99</strong>,<strong>60m2</strong> | Projekt<strong> domu</strong> BW-36 wariant <strong>17</strong> - Pow. użytkowa <strong>106</strong>,<strong>70m2</strong> | [Otwórz stronę](https://postawdom24.pl/#412) |
+| Promocje i rabaty · Opis i argumenty oferty | <strong>Promocja trwa do 22 grudnia 2026</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416) |
 
-[Strona główna](https://postawdom24.pl/#412)
+[Karta projektu](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 07.12.2026 17:19 | Po · 08.12.2026 18:26 |
+| Przed · 22.12.2026 18:11 | Po · 23.12.2026 15:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-dowod-16-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F2590c7a94f616704%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+BW-36+wariant+18+bez+gara%C5%BCu+z+zadaszonym+tarasem+-+Pow.+u%C5%BCytkowa+99%2C60m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-36+wariant+17+-+Pow.+u%C5%BCytkowa+106%2C70m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23412%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F2590c7a94f616704%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+BW-36+wariant+18+bez+gara%C5%BCu+z+zadaszonym+tarasem+-+Pow.+u%C5%BCytkowa+99%2C60m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-36+wariant+17+-+Pow.+u%C5%BCytkowa+106%2C70m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23412%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F2590c7a94f616704%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+BW-36+wariant+18+bez+gara%C5%BCu+z+zadaszonym+tarasem+-+Pow.+u%C5%BCytkowa+99%2C60m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-36+wariant+17+-+Pow.+u%C5%BCytkowa+106%2C70m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23412%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie 942faff64cd66996
-
-**„Projekt domu BW-39 - Pow. użytkowa 72,40m2” → „Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10 | Projekt domu BW-<strong>39</strong> - Pow. użytkowa <strong>72</strong>,<strong>40m2</strong> | Projekt domu BW-<strong>49 wariant 8</strong> - Pow. użytkowa <strong>99</strong>,<strong>10</strong> | [Otwórz stronę](https://postawdom24.pl/#312) |
-
-[Strona główna](https://postawdom24.pl/#312)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 07.12.2026 17:19 | Po · 08.12.2026 18:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F942faff64cd66996%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+-+Pow.+u%C5%BCytkowa+72%2C40m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+wariant+8+-+Pow.+u%C5%BCytkowa+99%2C10%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23312%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F942faff64cd66996%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+-+Pow.+u%C5%BCytkowa+72%2C40m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+wariant+8+-+Pow.+u%C5%BCytkowa+99%2C10%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23312%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2F942faff64cd66996%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+-+Pow.+u%C5%BCytkowa+72%2C40m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+wariant+8+-+Pow.+u%C5%BCytkowa+99%2C10%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23312%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie d0a6e0e167d59c17
-
-**„Projekt domu BW-49 war.6 z garażem lub bez - Pow. użytkowa 106,60 m2” → „Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2 | Projekt domu BW-<strong>49</strong> <strong>war.6</strong> <strong>z garażem lub bez</strong> - Pow. użytkowa <strong>106</strong>,<strong>60 m2</strong> | Projekt domu BW-<strong>39</strong> <strong>wariant</strong> <strong>4</strong> - Pow. użytkowa <strong>85</strong>,<strong>20m2</strong> | [Otwórz stronę](https://postawdom24.pl/#354) |
-
-[Strona główna](https://postawdom24.pl/#354)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 07.12.2026 17:19 | Po · 08.12.2026 18:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fd0a6e0e167d59c17%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-49+war.6+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-39+wariant+4+-+Pow.+u%C5%BCytkowa+85%2C20m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23354%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fd0a6e0e167d59c17%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-49+war.6+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-39+wariant+4+-+Pow.+u%C5%BCytkowa+85%2C20m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23354%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fd0a6e0e167d59c17%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-49+war.6+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-39+wariant+4+-+Pow.+u%C5%BCytkowa+85%2C20m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23354%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie e5ae6e8c8e58de52
-
-**„Projekt domu BW-39 war.6 z garażem - Pow. użytkowa 95,70m2 lub 92,10m2” → „Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2 | Projekt domu BW-<strong>39</strong> war.<strong>6</strong> z garażem - Pow. użytkowa <strong>95</strong>,<strong>70m2</strong> <strong>lub 92,10m2</strong> | Projekt domu BW-<strong>49</strong> war.<strong>3</strong> z garażem<strong> lub bez</strong> - Pow. użytkowa <strong>106</strong>,<strong>60</strong> <strong>m2</strong> | [Otwórz stronę](https://postawdom24.pl/#249) |
-
-[Strona główna](https://postawdom24.pl/#249)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 07.12.2026 17:19 | Po · 08.12.2026 18:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-08/2026-12-08-2026-12-08t213341.493761-0000-5a2079ef-dowod-27-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fe5ae6e8c8e58de52%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+war.6+z+gara%C5%BCem+-+Pow.+u%C5%BCytkowa+95%2C70m2+lub+92%2C10m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+war.3+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23249%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fe5ae6e8c8e58de52%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+war.6+z+gara%C5%BCem+-+Pow.+u%C5%BCytkowa+95%2C70m2+lub+92%2C10m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+war.3+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23249%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-08%2Fe5ae6e8c8e58de52%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+BW-39+war.6+z+gara%C5%BCem+-+Pow.+u%C5%BCytkowa+95%2C70m2+lub+92%2C10m2%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+BW-49+war.3+z+gara%C5%BCem+lub+bez+-+Pow.+u%C5%BCytkowa+106%2C60+m2%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2F%23249%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0201c0ba19916307%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+22+grudnia+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0201c0ba19916307%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+22+grudnia+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F0201c0ba19916307%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+postawdom24.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EPromocja+trwa+do+22+grudnia+2026%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDostawa+i+Dodatki%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fpostawdom24.pl%2Fpl%2Fp%2FProjekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%252C00m2%2F416%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| projektyka.pl · 2026-12-19 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 203”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 198”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 166”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 214”. | Zaobserwowana zmiana |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-19 | „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…” → „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-19 | Pojawił się komunikat: „zapoznania się ze szczegółami oferty &gt;&gt;”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Kosztorys”. Prawdopodobnie wycofano dodatek lub pakiet w tym miejscu: „Kosztorys” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Opinie”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Opinie o pracowni”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
+| domoweklimaty.pl · 2026-12-22 | Pojawił się komunikat: „nowoczesne stodoły z poddaszem”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-12-22 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-22 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |

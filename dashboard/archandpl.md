@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-21 → 2026-12-22**
+**2026-12-22 → 2026-12-23**
 
 **Ten sam projekt:** [Perfetto 3 modern](https://www.archand.pl/projekty/perfetto-3-modern/)
 
-**8 zmian w zapisanym zakresie.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,42 +16,45 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.archand.pl/)
 
-**Odczyty:** 21.12.2026 17:11 → 22.12.2026 13:05 (czas polski).
+**Odczyty:** 22.12.2026 13:05 → 23.12.2026 15:21 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-22%2Farchand.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archand.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Farchand.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archand.pl%2F%0A%0AOpis%3A)
 
-**Bez zmian w zapisanej komunikacji**
+**Bez ustalonej zmiany · obserwacje w szczegółach**
+
+### Grafika i wygląd — różnica do obejrzenia
+
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
+
+Porównanie: 22.12.2026 13:05 → 23.12.2026 15:21 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+
+[Otwórz stronę](https://www.archand.pl/)
+
+
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.archand.pl/projekty/perfetto-3-modern/)
 
-**Odczyty:** 21.12.2026 17:11 → 22.12.2026 13:06 (czas polski).
+**Odczyty:** 22.12.2026 13:06 → 23.12.2026 15:22 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-22%2Farchand.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archand.pl%2Fprojekty%2Fperfetto-3-modern%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Farchand.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.archand.pl%2Fprojekty%2Fperfetto-3-modern%2F%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Dodatki i pakiety · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Więcej o: Dodatkowy 4 egzemplarz projektu</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
-| Dodatki i pakiety · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Dodatkowy%204%20egzemplarz%20projektu%20Promocyjna%20cena%20przy%20zakupie%20razem%20z%20projektem%20690%20z%C5%82%20490%20z%C5%82) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Usuń Perfetto 3 modern z zamówienia</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Więcej o: Kosztorys na roboty budowlane</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Pompa%20ciep%C5%82a%20-%20powietrze-woda%20z%20ogrzewaniem%20pod%C5%82ogowym%20Promocyjna%20cena%20przy%20zakupie%20razem%20z%20projektem%201%20190%20z%C5%82%20990%20z%C5%82) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Ogrzewanie%20pod%C5%82ogowe%20Promocyjna%20cena%20przy%20zakupie%20razem%20z%20projektem%201%20190%20z%C5%82%20990%20z%C5%82) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Kosztorys%20na%20roboty%20budowlane%20Promocyjna%20cena%20przy%20zakupie%20razem%20z%20projektem%20790%20z%C5%82%20590%20z%C5%82) |
-| Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Odbicie lustrzane</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Odbicie%20lustrzane) |
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-3-po.jpg)
+<details><summary>Obserwacje pomocnicze (3) — nie są ustaloną zmianą oferty</summary>
 
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+- Artykuł lub poradnik; obserwacja treści redakcyjnej, nie zmiana warunków oferty.
 
-| Przed · 21.12.2026 17:24 | Po · 22.12.2026 13:20 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-3-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-dowod-3-po.jpg) |
+Przykłady z zapisów:
 
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+- brak → Cena projektu 5 699 zł
+- brak → Cena projektu
+- 5 699 zł Pierwotna cena wynosiła: 5 699 zł. 5 499 zł Aktualna cena wynosi: 5 499 zł. Najniższa cena z 30 dni przed obniżką: 5 499 zł. → brak
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-22/2026-12-22-2026-12-22t170936.438777-0000-c6503e9e-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t142105.999299-0000-3e5e0e49-porownanie.html)
 

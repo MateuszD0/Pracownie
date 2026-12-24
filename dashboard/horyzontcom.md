@@ -34,13 +34,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Przycisk / wezwanie do działania · Karta projektu · Opcje projektu | <strong>WYŚWIETL PRODUKTY</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-16-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-dowod-16-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 23.12.2026 15:39 | Po · 24.12.2026 16:08 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-16-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-dowod-16-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-dowod-16-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -70,5 +70,5 @@ Porównanie: 23.12.2026 15:24 → 24.12.2026 15:55 (czas polski). Różnica zrzu
 
 
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-porownanie.html)
 

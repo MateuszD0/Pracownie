@@ -57,7 +57,7 @@ Strony porównania: [1](sej-propl.md) · [2](sej-propl-2.md) · [3](sej-propl-3.
 | Zmiany wyglądu · Układ · Pobierz rysunki | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1234 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426) |
 | Zmiany wyglądu · Układ · SEJ-PRO 036 ENERGO | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>1228 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-porownanie.html)
 
 Strony porównania: [1](sej-propl.md) · [2](sej-propl-2.md) · [3](sej-propl-3.md) · **4** · [5](sej-propl-5.md) · [6](sej-propl-6.md) · [7](sej-propl-7.md) · [8](sej-propl-8.md)
 

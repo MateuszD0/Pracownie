@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| uarchitekta.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-23 | Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”. | Potwierdzono ponownym odczytem |
-| sej-pro.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-23 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 22.12.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
-| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-23 | Zmiana komunikatu oferty: „AKTUALNE PROMOCJE” → „INSPIRACJE OPUSDOM” | Sprawdzono w serwisie |
-| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-23 | „Michał Starowiński 2026-12-21 \[licznik\]” → „Klaudia Woźniak 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-23 | „Olka Sobczak 2026-12-21 \[licznik\]” → „Wiola Kukułka 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-23 | „Julia Kostrzewa 2026-12-21 \[licznik\]” → „Ewelina Trznadel 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-24 | Pojawił się komunikat: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
+| zbudujsamdom.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „💰 Odzyskuj pieniądze za zakupy online! Sprawdź LetyShops → (reklama)”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-24 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| projektydomowzbali.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Kurtyna powietrzna w domu – zalety, wady i gotowe projekty”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-24 | Pojawił się komunikat: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-24 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hbstudio.pl · 2026-12-24 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| dompp.pl · 2026-12-24 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Budynek piętrowy do zabudowy bliźniaczej.”. | Potwierdzono ponownym odczytem |

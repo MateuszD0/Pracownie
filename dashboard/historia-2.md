@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-23 | Pojawił się komunikat: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-23 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-23 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Co możemy dla Ciebie zrobić?”. | Potwierdzono ponownym odczytem |
-| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
-| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pracownia architektoniczna Tomasz Gut”. | Potwierdzono ponownym odczytem |
-| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opcje dodatkowe (po ustaleniu zakresu zmian): \| brak \| + 1000 zł zmiana w projekcie \| + 1500 zł zmiana w projekcie \| + 2000 zł zmiana w projekcie \| + 3000 zł zmiana w projekcie”. | Do sprawdzenia |
-| gutarchitektura.pl · 2026-12-23 | Nowy dodatek lub pakiet: „KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024)” | Sprawdzono w serwisie |
-| gutarchitektura.pl · 2026-12-23 | „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans…” → „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "App…”. | Zaobserwowana zmiana |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'MerchantReturnPolicy', 'applicableCountry': 'PL', 'returnPolicyCountry': 'PL', 'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow', 'merchantR…”. | Zaobserwowana zmiana |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Nowy dodatek lub pakiet: „Ściany z betonu komórkowego z ociepleniem 20 cm, dach z 40 cm izolacji i wentylacja mechaniczna z odzyskiem ciepła ograniczają zapotrzebowanie domu na energię do poniżej 30 kWh/m² rocznie. Ogrzewanie może być gazowe alb…” | Sprawdzono w serwisie |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jakie źródło ciepła wybrać w 2024 roku- pompa ciepła czy kocioł na pellet?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Polecam ! Pełny profesjonalizm i świetne podejście do klienta, nie tylko w trakcie trwania umowy ale również "po". Pan Michał to osoba bardzo pomocna i zawsze kiedy miałem jakieko…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Budujesz dom i zastanawiasz się, jakie źródło ciepła wybrać? Po zmianach w kwietniu 2022 roku w sposobie rozliczania prosumentów spadła opłacalność instalacji fotowoltaicznych, a…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dodatkowe cechy”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-24 | Pojawił się komunikat: „Powiększona wersja projektu Tania 5 B Paliwo stałe.”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-23 | Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-23 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 22.12.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-23 | Zmiana komunikatu oferty: „AKTUALNE PROMOCJE” → „INSPIRACJE OPUSDOM” | Sprawdzono w serwisie |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-23 | „Michał Starowiński 2026-12-21 \[licznik\]” → „Klaudia Woźniak 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Olka Sobczak 2026-12-21 \[licznik\]” → „Wiola Kukułka 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Julia Kostrzewa 2026-12-21 \[licznik\]” → „Ewelina Trznadel 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |

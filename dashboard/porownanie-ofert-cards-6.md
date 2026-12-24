@@ -4,8 +4,6 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-23
+2026-12-24
 
-- **teaprojekt.pl · niewspółpracująca** · Oferta na stronie głównej<br>Strona główna · „Zgoda na zmiany gratis” · 23.12.2026 15:28<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Projekt domu AR-22 P · Nie ustalono, czy kampania obejmuje stały projekt<br>Cena na karcie · Brak wiarygodnej ceny z dnia raportu<br>[Baner lub komunikat](https://teaprojekt.pl/#content) · [Stała karta projektu](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/)
-
-- **zbudujsamdom.pl · niewspółpracująca** · Oferta na stronie głównej<br>Strona główna · „DARMOWA DOSTAWA” · 23.12.2026 15:28<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Projekt domu 70 m² bez pozwolenia + instrukcja budowy domu krok po kroku – Pakiet PRO · Nie ustalono, czy kampania obejmuje stały projekt<br>Cena na karcie · 333,00 zł; Brak porównania dzień do dnia<br>[Baner lub komunikat](https://www.zbudujsamdom.pl/) · [Stała karta projektu](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/)
+- **zbudujsamdom.pl · niewspółpracująca** · Oferta na stronie głównej<br>Strona główna · „DARMOWA DOSTAWA” · 24.12.2026 15:59<br>Osobna strona warunków · brak dopasowanego zapisu z tego dnia.<br>Projekt domu 70 m² bez pozwolenia + instrukcja budowy domu krok po kroku – Pakiet PRO · Nie ustalono, czy kampania obejmuje stały projekt<br>Cena na karcie · 333,00 zł; Brak porównania dzień do dnia<br>[Baner lub komunikat](https://www.zbudujsamdom.pl/) · [Stała karta projektu](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/)

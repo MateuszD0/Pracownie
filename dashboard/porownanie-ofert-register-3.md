@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-23
+2026-12-24
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 23.12.2026 17:53<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 24.12.2026 15:58<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 23.12.2026 17:54<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 24.12.2026 15:58<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 23.12.2026 17:54<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 24.12.2026 15:58<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 23.12.2026 15:27<br>[Strona główna](https://www.sej-pro.pl/#page)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 24.12.2026 15:54<br>[Strona główna](https://www.domoweklimaty.pl/)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 23.12.2026 15:27<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **projektstodola.pl · niewspółpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami lub rabatami<br>„Promocja nie łączy się z innymi promocjami lub rabatami.” · 24.12.2026 16:13<br>[Strona warunków](https://projektstodola.pl/regulamin-promocji/)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 23.12.2026 15:27<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **skahus.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 30%<br>„Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%.” · 24.12.2026 15:58<br>[Strona główna](https://skahus.pl/#post-317570196)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 23.12.2026 15:27<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 24.12.2026 15:58<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 23.12.2026 15:23<br>[Strona główna](https://www.domoweklimaty.pl/)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 24.12.2026 15:58<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 23.12.2026 15:41<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-350/#page-main)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 24.12.2026 16:13<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
 
-- **projektstodola.pl · niewspółpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami lub rabatami<br>„Promocja nie łączy się z innymi promocjami lub rabatami.” · 23.12.2026 15:44<br>[Strona warunków](https://projektstodola.pl/regulamin-promocji/)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 24.12.2026 15:58<br>[Strona główna](https://www.studioatrium.pl/#footer)

@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-22 → 2026-12-23**
+**2026-12-23 → 2026-12-24**
 
 **Ten sam projekt:** [L-188 PROJEKT DOMU CAŁOROCZNEGO](https://www.projektydomowzbali.pl/product/169,l-188)
 
@@ -16,60 +16,51 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.projektydomowzbali.pl/)
 
-**Odczyty:** 22.12.2026 18:12 → 23.12.2026 15:27 (czas polski).
+**Odczyty:** 23.12.2026 15:27 → 24.12.2026 15:57 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Fprojektydomowzbali.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2F%0A%0AOpis%3A)
-
-**Bez zmian w zapisanej komunikacji**
-
-## Karta projektu
-
-[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188)
-
-**Odczyty:** 22.12.2026 18:12 → 23.12.2026 15:27 (czas polski).
-
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-23%2Fprojektydomowzbali.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2Fprojekty-domow-calorocznych%2F169%2Cl-188%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-24%2Fprojektydomowzbali.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2F%0A%0AOpis%3A)
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Opis i argumenty oferty | <strong>PROMOCJA</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) |
+| Komunikacja sprzedażowa · Baner | <strong>Kurtyna powietrzna w domu – zalety, wady i gotowe projekty</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.projektydomowzbali.pl/) |
 
-**Wynik sprawdzenia oferty:** Komunikat zniknął. W sprawdzonym serwisie znaleziono również: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188): Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy).
-- [Warunki oferty](https://www.projektydomowzbali.pl/): Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy).
-- [Warunki oferty](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188): Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy).
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/) · 23.12.2026 15:27 · odczyt poprawny
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) · 23.12.2026 15:27 · odczyt poprawny
-- [Sprawdzona strona](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) · 23.12.2026 15:45 · odczyt poprawny
-
-To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego obowiązywania konkretnej wcześniejszej promocji.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-7-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-7-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 22.12.2026 18:12 | Po · 23.12.2026 15:27 |
+| Przed · 23.12.2026 15:27 | Po · 24.12.2026 15:57 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-7-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-dowod-7-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-### Grafika i wygląd — różnica do obejrzenia
+<details><summary>Obserwacje pomocnicze (9) — nie są ustaloną zmianą oferty</summary>
 
-**Różnica zrzutów: górna część strony — przyczyna nieustalona**
+- Zmiana prezentowanych projektów lub linków; nie potwierdza zmiany oferty stałego projektu.
+- Komunikat nie powtórzył się w dodatkowym odczycie; obserwacja niestabilna.
+- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
 
-Porównanie: 22.12.2026 18:12 → 23.12.2026 15:27 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+Przykłady z zapisów:
 
-[Otwórz stronę](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188)
+- brak → Projekty domów dla deweloperów – oferta inwestycyjna
+- Masz jeszcze pytania lub wątpliwości dotyczące wyboru? → brak
+- Telefonicznie, lub napisz e-mail. → brak
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-17-po.jpg)
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
+</details>
+
+## Karta projektu
+
+[Otwórz stronę źródłową](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188)
+
+**Odczyty:** 23.12.2026 15:27 → 24.12.2026 15:57 (czas polski).
+
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-24%2Fprojektydomowzbali.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.projektydomowzbali.pl%2Fprojekty-domow-calorocznych%2F169%2Cl-188%0A%0AOpis%3A)
+
+**Bez zmian w zapisanej komunikacji**
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t145210.905971-0000-4e40f273-porownanie.html)
 

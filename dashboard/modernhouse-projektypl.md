@@ -16,7 +16,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/)
 
-**Odczyty:** 13.12.2026 14:57 → 25.12.2026 15:51 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 25.12.2026 17:49 (czas polski).
 
 **Luka 12 dni · brak porównania z wczoraj**
 
@@ -24,9 +24,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**Odczyty:** 13.12.2026 14:57 → 25.12.2026 15:52 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 25.12.2026 17:50 (czas polski).
 
 **Luka 12 dni · brak porównania z wczoraj**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t144724.621856-0000-086240e0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t164923.341644-0000-ebc6ceb7-porownanie.html)
 

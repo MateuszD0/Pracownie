@@ -6,8 +6,6 @@
 
 - **horyzont.com · współpracująca** · Obniżka ceny projektu<br>2026-12-22 · Współpracujące z nami<br>4 200,00 zł → 3 360,00 zł<br>[Źródło](https://horyzont.com/projekty-domow/erni-2)
 
-- **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
-
 - **archeton.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>3 640,00 zł → 3 990,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
 
 - **archipelag.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 520,00 zł → 6 900,00 zł<br>[Źródło](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
@@ -33,6 +31,8 @@
 - **mtmstyl.com.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Niewspółpracujące z nami<br>5 799,00 zł → 6 149,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
 - **homekoncept.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>13 990,00 zł → 13 490,00 zł<br>[Źródło](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
+
+- **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
 
 - **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>3 670,00 zł brutto → 3 570,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 

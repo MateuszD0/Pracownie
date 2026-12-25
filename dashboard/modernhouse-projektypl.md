@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-23 → 2026-12-24**
+**2026-12-24 → 2026-12-25**
 
 **Ten sam projekt:** [NewHouse 761 projekt parterowego domu o powierzchni 133 m2, 3 sypialnie, duży zadaszony taras \| MODERN HOUSE](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
@@ -16,17 +16,17 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/)
 
-**Odczyty:** 13.12.2026 14:57 → 24.12.2026 15:56 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 25.12.2026 15:51 (czas polski).
 
-**Luka 11 dni · brak porównania z wczoraj**
+**Luka 12 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**Odczyty:** 13.12.2026 14:57 → 24.12.2026 15:56 (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 25.12.2026 15:52 (czas polski).
 
-**Luka 11 dni · brak porównania z wczoraj**
+**Luka 12 dni · brak porównania z wczoraj**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-24/2026-12-24-2026-12-24t164718.060113-0000-50b02e98-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t144724.621856-0000-086240e0-porownanie.html)
 

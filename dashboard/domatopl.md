@@ -37,13 +37,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Zmiany wyglądu · Kolor tła: 2 of 7 | #<strong>FE7A21</strong> | <strong>biały (</strong>#<strong>FFFFFF)</strong> | [Otwórz stronę](https://domato.pl/#slick-slide-control11) |
 | Zmiany wyglądu · Układ · Dopasowany 03 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>367 px</strong> w <strong>prawo</strong> | [Otwórz stronę](https://domato.pl/#50) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-8-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-8-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-8-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-8-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 25.12.2026 15:48 | Po · 26.12.2026 16:52 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-8-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-8-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -75,5 +75,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-porownanie.html)
 

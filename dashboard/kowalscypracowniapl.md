@@ -22,13 +22,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 25.12.2026 15:51 | Po · 26.12.2026 16:53 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -55,7 +55,7 @@ Porównanie: 25.12.2026 15:51 → 26.12.2026 16:53 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://kowalscypracownia.pl/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-29-po.jpg)
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-29-po.jpg)
 
 ## Karta projektu
 
@@ -67,13 +67,13 @@ Porównanie: 25.12.2026 15:51 → 26.12.2026 16:53 (czas polski). Różnica zrzu
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 25.12.2026 15:51 | Po · 26.12.2026 16:53 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -101,7 +101,7 @@ Porównanie: 25.12.2026 15:51 → 26.12.2026 16:53 (czas polski). Różnica zrzu
 
 [Otwórz stronę](https://kowalscypracownia.pl/product/gotowy-projekt-domu-parterowego-kp-101/)
 
-[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-30-po.jpg)
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-30-po.jpg)
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-porownanie.html)
 

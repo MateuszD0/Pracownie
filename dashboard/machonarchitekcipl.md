@@ -39,13 +39,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Nagłówek | <strong>FarmHouse One PLUS</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://machonarchitekci.pl/) |
 | Komunikacja sprzedażowa · Nagłówek | wnętrze <strong>domku</strong> <strong>Hill</strong> | wnętrze <strong>domu</strong> <strong>2</strong> | [Otwórz stronę](https://machonarchitekci.pl/#dpt-wrapper-280) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-10-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-10-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-10-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-10-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 25.12.2026 15:51 | Po · 26.12.2026 16:53 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-10-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-dowod-10-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -61,5 +61,5 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t230112.537581-0000-format-2d7ad347-porownanie.html)
 

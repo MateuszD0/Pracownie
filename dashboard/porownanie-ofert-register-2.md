@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-25
+2026-12-26
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 25.12.2026 16:01<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 26.12.2026 10:06<br>[Strona główna](https://www.domoweklimaty.pl/)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 25.12.2026 16:01<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 100 zł<br>Zakres · na dodatkowe<br>„BEZPŁATNY PAKIET PREZENTÓW I KORZYŚCI O RÓWNOWARTOŚCI NAWET 2000 zł \* Do każdego projektu: - projekt zbiornika szczelnego w standardzie (wartość 150 zł) - wykaz materiałów i przedmiar robót budowlanych ( wartość 250 zł) - w prezencie dziennik budowy ( wartość 20 zł), tablica budowy (wartość 50 zł) oraz praktyczna torebka. Na życzenie bezpłatnie: – projekt obudowy studni wierconej ( wartość 150 zł) – projekt prefabrykowanej więźby dachowej do wybranych projektów (wartość 150 zł) Atrakcyjne rabaty i specjalne ceny na dodatkowe projekty, między innymi: – projekt garażu - rabat 100 zł – projekt wentylacji mechanicznej - rabat 100 zł” · 26.12.2026 10:18<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 25.12.2026 15:50<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 300 zł<br>„–projekt altany - w cenie 100 zł (rabat 300 zł !)” · 26.12.2026 10:18<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 25.12.2026 17:49<br>[Strona warunków](https://housecollection.pl/#content)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 280 zł<br>„–projekt ogrodzenia - w cenie 20 zł (rabat 280 zł !)” · 26.12.2026 10:18<br>[Strona warunków](https://www.domoweklimaty.pl/czytelnia/zobacz-co-przygotowalismy-dla-naszych-klientow/)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 25.12.2026 17:50<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„10% RABATU” · 26.12.2026 10:12<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 25.12.2026 17:50<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU” · 26.12.2026 10:12<br>[Strona główna](https://www.slonecznedomy.pl/#myCarousel1)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 25.12.2026 17:51<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **slonecznedomy.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„5.2 Zamawiając projekt należy zaznaczyć w formularzu zamówieniowym dodatek „Rabat za zdjęcia”, wówczas cena zakupu projektu będzie uwzględniała 10% rabatu.” · 26.12.2026 10:24<br>[Strona warunków](https://www.slonecznedomy.pl/wazne-informacje/gratis/rabat-za-zdjecia#ct)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 25.12.2026 17:51<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 26.12.2026 10:12<br>[Strona główna](https://www.studioatrium.pl/#footer)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 25.12.2026 15:53<br>[Strona główna](https://www.sej-pro.pl/#page)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Karta projektu<br>Rabat · 100zł<br>„Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu.” · 26.12.2026 10:13<br>[Karta projektu](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#footer)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 25.12.2026 15:54<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **studioatrium.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 555 zł<br>„555 zł taniej! Przed Państwem wybrana przez nas lista projektów domów, które cieszą się Państwa dużym zainteresowaniem. Do 4 stycznia 2027 możecie je Państwo nabyć w super promocyjnej cenie: taniej o 555 zł!” · 26.12.2026 10:25<br>[Strona warunków](https://www.studioatrium.pl/projekty-domow/promocja-noworoczna/#categoryDescription)

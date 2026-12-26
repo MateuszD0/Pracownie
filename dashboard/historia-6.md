@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Mały dom. Wielkie możliwości.”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Technologia Wszystkie Szkieletowy Murowany \| Wszystkie \| Szkieletowy \| Murowany”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Projektujemy od 1989 roku”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | „"Open Sans", sans-serif” → „Manrope, Arial, sans-serif”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Powierzchnia Dowolna Do 60 m² Powyżej 60 do 80 m² Powyżej 80 do 100 m² Powyżej 100 m² \| Dowolna \| Do 60 m² \| Powyżej 60 do 80 m² \| Powyżej 80 do 100 m² \| Powyżej 100 m²”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Liczba sypialni Dowolna 2 3 4 5 1 6 i więcej 0 \| Dowolna \| 2 \| 3 \| 4 \| 5 \| 1 \| 6 i więcej \| 0”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „DOMEK.net.pl PRACOWNIA PROJEKTOWA · OD 1989 ROKU”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Sprawdź nasze gotowe projekty”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat do 500 zł na projekty domów!”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Sprawdź projekty objęte promocją”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Spokojny czas, rodzinny gwar, ciepły dom”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Tej zimy spełnij marzenia”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
-| dom-projekt.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-23 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
-| archi-projekt.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dodatkowe cechy”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Szczerze polecam!Projekt w 100 procentach stworzony pode mnie. Pan Michał przedstawił swoje pomysły, które były jak najbardziej profesjonalne, ale projekt stworzony idealne tak ja…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla pary lub rodziny z jednym albo dwojgiem dzieci, która chce mieszkać na jednym poziomie. To także dobry wybór dla osób, które mają długą i wąską działkę albo zamieniają większy…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Są też dwie łazienki, jedna z wanną i jedna z prysznicem, oraz pomieszczenie gospodarcze na pralkę, suszarkę i urządzenia grzewcze. Nad częścią sypialną jest strych ze składanymi…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Potwierdzono ponownym odczytem |
+| eg-domy.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| ecodomy.pl · 2026-12-23 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |

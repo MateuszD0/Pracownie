@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| zbudujsamdom.pl · 2026-12-25 | Pojawił się komunikat: „🏠 Naucz się budowy domu samemu – sprawdź teraz →”. | Potwierdzono ponownym odczytem |
-| zbudujsamdom.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-25 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| opprojekt.com.pl · 2026-12-25 | Pojawił się komunikat: „Nowość w naszej bazie: Projekt Dalia – w wyjątkowej, świąteczno-zimowej odsłonie! 25 grudnia 2026 Poznaj nasz nowy dom parterowy w zimowej odsłonie.... Czytaj więcej”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Studio – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Wnętrze domu w Piwnicznej-Zdrój”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Diablak 3.0 Lustrzane odbicie”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-25 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-25 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-25 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| archstodola.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| zbudujsamdom.pl · 2026-12-24 | Pojawił się komunikat: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PRODUCENCI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „WIZUALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FORUM”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | Pojawił się komunikat: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FAQ”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-26 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | Pojawił się komunikat: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
+| dominanta.pl · 2026-12-26 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-26 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archstodola.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |

@@ -35,5 +35,3 @@
 - **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
 
 - **postawdom24.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>3 670,00 zł brutto → 3 570,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
-
-- **e-domy.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-12 · Współpracujące z nami<br>5 690,00 zł → 5 990,00 zł<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)

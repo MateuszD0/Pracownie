@@ -187,6 +187,10 @@ def extract_fields(payload: dict, observed_at: str, ignore_patterns: list[str] |
     return fields, sections
 
 
+def pending_verification(text: str) -> bool:
+    return 'proszę czekać na weryfikację żądania' in text.lower()
+
+
 def access_challenge(payload: dict) -> bool:
     path = urlsplit(payload.get('url', '')).path.lower()
     if '/.well-known/sgcaptcha' in path or path.startswith('/cdn-cgi/challenge-platform/'):
@@ -194,7 +198,7 @@ def access_challenge(payload: dict) -> bool:
     challenge = r'just a moment|access denied|attention required|verify you are human|sprawdź.*człowiekiem|checking (?:the site connection security|your browser)'
     text = payload.get('text') or ' '.join(b.get('text', '') for b in payload.get('blocks', []))
     return bool(re.search(challenge, payload.get('title', ''), re.I)
-                or len(text) < 2000 and re.search(challenge, text, re.I))
+                or len(text) < 2000 and (pending_verification(text) or re.search(challenge, text, re.I)))
 
 
 def validate_payload(payload: dict, product: bool = False) -> None:

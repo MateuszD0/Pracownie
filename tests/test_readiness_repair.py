@@ -5,6 +5,7 @@ import pytest
 from test_github import FakeGitHub, prepare
 from test_recovery import NOW, Remote, published
 
+from pracownie import readiness
 from pracownie.browser import BrowserScanner, adapter_signature
 from pracownie.github import GitHubStore
 from pracownie.model import WARSAW, Scenario, Site
@@ -24,6 +25,59 @@ def test_partial_pages_are_retried_even_from_a_legacy_commit_without_retry_domai
     assert result['repair_domains'] == ['partial.pl']
     assert remote.writes[0][1]['inputs']['rescan'] == 'false'
     assert daily_gate(RECOVERY_CRON, NOW.replace(hour=10,minute=30), remote)['repair_domains'] == ['partial.pl']
+
+
+@pytest.fixture
+def run_check(monkeypatch, tmp_path, capsys):
+    class Clock(datetime):
+        @classmethod
+        def now(cls, tz):
+            return cls(2026, 12, 26, 15, 19, tzinfo=WARSAW).astimezone(tz)
+
+    monkeypatch.setattr(readiness, 'datetime', Clock)
+    monkeypatch.setenv('GITHUB_REPOSITORY', 'test/monitor')
+    monkeypatch.setenv('GITHUB_TOKEN', 'fake')
+    summary = tmp_path / 'summary'
+    monkeypatch.setenv('GITHUB_STEP_SUMMARY', str(summary))
+
+    def run(record):
+        monkeypatch.setattr(GitHubStore, 'published_report', lambda self, day: record)
+        readiness.main()
+        return capsys.readouterr().out, summary.read_text()
+
+    return run
+
+
+@pytest.mark.parametrize('fresh,partial', [(150, 8), (199, 12), (224, 1), (113, 0)])
+def test_partial_report_warns_without_failing_the_workflow(run_check, fresh, partial):
+    quality = {'expected': 224, 'fresh': fresh, 'complete': False,
+               'missing': [f'm{i}.pl/glowna' for i in range(224 - fresh)],
+               'limited': [f'p{i}.pl/projekt' for i in range(partial)]}
+    record = {'readiness': quality}
+    output, summary = run_check(record)
+    assert '::warning' in output and '::error' not in output
+    assert f'{fresh}/224' in summary and 'Ostrzeżenie' in summary
+    assert not readiness.check_ready(record)[0]
+    if partial:
+        assert 'p0.pl: karta projektu' in summary and 'Do ponowienia: p0.pl' in summary
+    if fresh < 224:
+        assert 'm0.pl: strona główna' in summary
+
+
+@pytest.mark.parametrize('record', [
+    None, {'day': '2026-12-26'}, {'readiness': {'expected': 4, 'fresh': 3, 'missing': []}},
+    {'readiness': {'expected': 2, 'fresh': 0, 'missing': ['a.pl/glowna', 'a.pl/projekt']}},
+    {'readiness': {'expected': 2, 'fresh': 2, 'limited': ['a.pl/glowna']}},
+])
+def test_unusable_or_missing_report_still_fails_the_workflow(run_check, record, capsys):
+    with pytest.raises(SystemExit) as exc:
+        run_check(record)
+    assert exc.value.code == 1 and '::error' in capsys.readouterr().out
+
+
+def test_complete_report_succeeds_without_warning(run_check):
+    output, _ = run_check({'readiness': {'expected': 224, 'fresh': 224, 'complete': True}})
+    assert '::warning' not in output and '::error' not in output
 
 
 def test_new_schedule_has_no_publication_deadline_at_eight():
@@ -138,15 +192,16 @@ async def test_cookie_control_waits_for_delayed_handler_instead_of_accepting_a_n
 
 
 @pytest.mark.browser
-async def test_normal_redirect_after_temporary_verification_is_captured(sample_site, executable, tmp_path, monkeypatch):
+@pytest.mark.parametrize('status,title', [(403, 'Just a moment...'), (200, 'Proszę czekać…')])
+async def test_normal_redirect_after_temporary_verification_is_captured(sample_site, executable, tmp_path, monkeypatch, status, title):
     async with BrowserScanner(executable, settle_ms=0) as scanner:
         create_context = scanner.browser.new_context
 
         async def context(**kwargs):
             result = await create_context(**kwargs)
-            await result.route('**/checking', lambda route: route.fulfill(status=403, content_type='text/html', body='''
-              <title>Just a moment...</title><body>Weryfikacja
-              <script>setTimeout(() => location.href='/', 500)</script></body>'''))
+            await result.route('**/checking', lambda route: route.fulfill(status=status, content_type='text/html; charset=utf-8', body=f'''
+              <title>{title}</title><body>Proszę czekać na weryfikację żądania… Za chwilę nastąpi przekierowanie.
+              <script>setTimeout(() => location.href='/', 1800)</script></body>'''))
             return result
 
         monkeypatch.setattr(scanner.browser, 'new_context', context)
@@ -155,7 +210,7 @@ async def test_normal_redirect_after_temporary_verification_is_captured(sample_s
                                          Scenario('podstawowy', 'Strona główna'), tmp_path / 'page.png')
         assert captured.snapshot.quality == 'ok'
         assert captured.snapshot.url == sample_site.url + '/'
-        assert 'Just a moment' not in captured.snapshot.title
+        assert title not in captured.snapshot.title
 
 
 @pytest.mark.browser

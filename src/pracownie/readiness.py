@@ -47,6 +47,7 @@ def base_readiness(day: str, results: list[dict], domains: list[str]) -> dict:
 def check_ready(record: dict | None) -> tuple[bool, str]:
     quality = (record or {}).get('readiness', {})
     ready = bool(quality.get('expected', 0) and quality.get('complete')
+                 and not quality.get('missing') and not quality.get('limited')
                  and quality.get('fresh') == quality['expected'])
     if not record:
         return False, 'Brak zatwierdzonego raportu z dzisiejszą datą.'
@@ -55,11 +56,29 @@ def check_ready(record: dict | None) -> tuple[bool, str]:
                    f"Bez odczytu: {len(quality.get('missing', []))}.")
 
 
+def coverage_error(record: dict | None) -> str | None:
+    """Reserve workflow failures for missing, inconsistent or largely unusable reports."""
+    if not record:
+        return 'Brak dzisiejszego raportu'
+    quality = record.get('readiness', {})
+    expected, fresh = quality.get('expected'), quality.get('fresh')
+    partial = len(quality.get('limited', []))
+    missing = len(quality.get('missing', []))
+    if (type(expected) is not int or type(fresh) is not int or expected <= 0
+            or not 0 <= partial <= fresh <= expected or fresh + missing != expected
+            or quality.get('complete') and (partial or missing)):
+        return 'Brak lub niespójne dane o kompletności raportu'
+    if (fresh - partial) * 2 <= expected:
+        return 'Pełny odczyt uzyskano dla najwyżej połowy stron'
+    return None
+
+
 def assess(record: dict | None, now: datetime, repo: str) -> dict:
     """Keep availability, coverage and the publication deadline independent."""
     local = now.astimezone(WARSAW)
     ready, message = check_ready(record)
     quality = (record or {}).get('readiness', {})
+    error = coverage_error(record)
     published = (record or {}).get('first_published_at')
     when = datetime.fromisoformat(published).astimezone(WARSAW) if published else None
     target = publication_deadline(local.date().isoformat())
@@ -83,6 +102,10 @@ def assess(record: dict | None, now: datetime, repo: str) -> dict:
              f"| Odczyty stron | {quality.get('fresh', 0)}/{quality.get('expected', '?')} |",
              f"| Bez odczytu | {len(quality.get('missing', []))} |",
              f"| Odczyty częściowe | {len(quality.get('limited', []))} |", '']
+    if error:
+        lines += [f'**Błąd kontroli — {error}.**', '']
+    elif not ready:
+        lines += ['**Ostrzeżenie — dane są niekompletne.**', '']
     for label, key in [('Bez odczytu', 'missing'), ('Odczyty częściowe', 'limited')]:
         if quality.get(key):
             lines += [f'**{label}:**', '']
@@ -95,7 +118,7 @@ def assess(record: dict | None, now: datetime, repo: str) -> dict:
         lines += ['Do ponowienia: ' + ', '.join(retries) + '. Automatyczna naprawa ma limit dwóch prób dziennie.', '']
     if quality.get('blocked'):
         lines += ['Odmowa dostępu lub brak ustalonej karty projektu wymagają osobnej diagnostyki; nie są traktowane jako brak zmian.', '']
-    return {'ready': ready, 'on_time': on_time, 'message': message,
+    return {'ready': ready, 'coverage_error': error, 'on_time': on_time, 'message': message,
             'timing': timing, 'summary': '\n'.join(lines) + '\n'}
 
 
@@ -118,14 +141,15 @@ def main():
         if summary := os.environ.get('GITHUB_STEP_SUMMARY'):
             with Path(summary).open('a') as stream:
                 stream.write(status['summary'])
-        if not status['ready']:
-            title = 'Raport dostępny, ale dane są niekompletne' if record else 'Brak dzisiejszego raportu'
-            print('::error title=' + title + '::' + status['message'])
+        if status['coverage_error']:
+            print('::error title=' + status['coverage_error'] + '::' + status['message'])
+        elif not status['ready']:
+            print('::warning title=Raport dostępny, ale dane są niekompletne::' + status['message'])
         if status['on_time'] is False:
             print('::error title=Przekroczony termin publikacji::' + status['timing'])
         elif status['on_time'] is None and record and publication_deadline(now.date().isoformat()):
             print('::warning title=Termin niepotwierdzony::' + status['timing'])
-        if not status['ready'] or status['on_time'] is False:
+        if status['coverage_error'] or status['on_time'] is False:
             raise SystemExit(1)
     finally:
         remote.close()

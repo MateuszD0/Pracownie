@@ -175,6 +175,7 @@ async def test_cookie_or_missing_layout_still_disqualifies_text(sample_site, exe
 
 
 @pytest.mark.parametrize('payload', [
+    {'title': 'Proszę czekać…', 'text': 'Proszę czekać na weryfikację żądania… Za chwilę nastąpi przekierowanie.'},
     {'url': 'https://test.pl/.well-known/sgcaptcha/?r=%2F', 'text': 'Checking the site connection security'},
     {'title': 'test.pl', 'text': 'Checking the site connection security. Please wait while your connection is verified.'},
     {'url': 'https://test.pl/cdn-cgi/challenge-platform/check', 'text': 'Verifying the connection to this website.'},

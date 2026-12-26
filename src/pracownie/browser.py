@@ -24,6 +24,7 @@ from .extract import (
     extract_fields,
     money_text,
     page_identity,
+    pending_verification,
     validate_payload,
 )
 from .model import Field, Scenario, Site, Snapshot, now_iso, slug
@@ -546,17 +547,11 @@ class BrowserScanner:
                 # goto returns. Its response headers still govern retries.
                 if response is None or response.status < 400:
                     raise
-            if response and (response.status == 429 or response.status >= 500):
-                delay = retry_after_seconds(response.headers.get("retry-after"))
-                if response.status == 429:
-                    delay = max(5, delay)
-                    self.rate_limited[site.domain] = time.monotonic() + delay
-                raise TransientFetchError(f"Przejściowy błąd HTTP {response.status}", delay)
-            if response and response.status == 403:
+            if response and response.status in {200, 403}:
                 # Some public sites finish their browser verification with a
                 # normal redirect. Allow it to finish; never solve a CAPTCHA.
                 title = await page.title()
-                if re.search(r"cierpliwości|just a moment|checking your browser", title, re.I):
+                if re.search(r"cierpliwości|just a moment|checking your browser|^proszę czekać[.…]*$", title, re.I):
                     try:
                         async with page.expect_response(lambda r: r.request.is_navigation_request()
                                 and r.request.frame == page.main_frame and 200 <= r.status < 300,
@@ -566,6 +561,12 @@ class BrowserScanner:
                         await page.wait_for_load_state('domcontentloaded', timeout=self.navigation_timeout)
                     except BrowserError:
                         pass
+            if response and (response.status == 429 or response.status >= 500):
+                delay = retry_after_seconds(response.headers.get("retry-after"))
+                if response.status == 429:
+                    delay = max(5, delay)
+                    self.rate_limited[site.domain] = time.monotonic() + delay
+                raise TransientFetchError(f"Przejściowy błąd HTTP {response.status}", delay)
             if response is None or response.status >= 400:
                 title = (await page.title())[:180] if response else ''
                 raise ValueError(f"Odpowiedź HTTP {response.status if response else 'brak'}" + (f" — {title}" if title else ''))
@@ -649,6 +650,8 @@ class BrowserScanner:
                     continue
                 await page.locator(rule["selector"]).filter(visible=True).first.wait_for(state="visible", timeout=5000)
             payload = await page.evaluate(EXTRACT, page_kind)
+            if pending_verification(payload.get('text', '')):
+                raise TransientFetchError('Strona nadal czeka na weryfikację żądania.', 2)
             if page_kind == 'projekt' and not is_cart and site.project_identity:
                 if not site.project_url or page_identity(page.url) != page_identity(site.project_url):
                     raise ValueError('Adres nie odpowiada zweryfikowanej stałej karcie projektu')

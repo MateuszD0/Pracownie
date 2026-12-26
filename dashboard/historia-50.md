@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „– u nas kupujesz bez pośredników – odpowiedz na proste pytanie i zapłać mniej”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Oczywiście realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem s…” → „Realizacja tego idealnego scenariusza nie zawsze jest możliwa, dlatego usytuowanie domu względem stron świata…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Podsumowując, aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:” → „Aby nanieść wymagane zmiany adaptacyjne, potrzebne będą dokumenty zawierające:”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę pracowni. Taką zgodę wystawia się bezpłatnie na życzenie inwestora, pod warunkiem że opi…” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocyjne dodatki” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „1. ZAKUP PROJEKTU Z DODATKOWYM RABATEM 10% - "KUPTANIEJ" Aby skorzytać z oferty należy wpisać kod rabatowy "KUPTANIEJ" podczas zamawiania p…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (17) PROJEKTY DOMÓW Z PŁASKIM DACHEM”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Zapraszamy do szczegółowego zapoznania się z naszymi projektami gotowych domów. Plany budynków dostępne są w katalogu online, który umożliw…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
 | e-domy.pl · 2026-11-24 | „Min. szer.działki23,6 m” → „min. szerokość działki: 23,6 m”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-24 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 20,0 m”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „SPRAWDŹ DODATKI” | Sprawdzono w serwisie |
 | e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW Z PODDASZEM 94” → „Projekty (91) PROJEKTY DOMÓW Z PODDASZEM”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „możliwość inspiracji naszymi propozycjami rozwiązań;” → „możliwość inspiracji zaproponowanymi rozwiązaniami;”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki, inwestorzy są w stanie dopasować własne potrzeby i…” → „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki inwestorzy są w stanie dopasować własne potrzeby i w…”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-24 | „Jak widać, możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni ocze…” → „Możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni oczekiwania? Po…”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |

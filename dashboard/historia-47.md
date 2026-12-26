@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| teaprojekt.pl · 2026-11-25 | Nowa promocja w komunikacji: „projekty domów w promocji” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-25 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-11-25 | Pojawił się komunikat: „Autorskie projekty domów szyte na miarę”. | Potwierdzono ponownym odczytem |
+| projektydomowzbali.pl · 2026-11-25 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
+| projektydomowzbali.pl · 2026-11-25 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| pro-arte.pl · 2026-11-25 | Pojawił się komunikat: „Realizacja projektu domu - ORLEAN 7 C szkielet drewniany”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Realizacja projektu domu - TRYPOLIS 8”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-11-25 | Pojawił się komunikat: „MONTAŻ KLIMATYZACJI W BLOKU KROK PO KROKU: OD ZGODY WSPÓLNOTY PO PIERWSZY CHŁÓD”. | Do sprawdzenia |
 | kreodom.pl · 2026-11-25 | Pojawił się komunikat: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „JAK WYBRAĆ DOBREGO PRODUCENTA DRZWI WEWNĘTRZNYCH”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-25 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-25 | Nie odnotowano wcześniejszego komunikatu: „Zmian może dokonać wyłącznie osoba uprawniona. W przypadku chęci wprowadzenia innych przeróbek niż wymienione należy uzyskać zgodę pracowni…”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-11-25 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |

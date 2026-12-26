@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
+| domoweklimaty.pl · 2026-12-22 | Pojawił się komunikat: „nowoczesne stodoły z poddaszem”. | Potwierdzono ponownym odczytem |
 | domato.pl · 2026-12-22 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
 | archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-22 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl · 2026-12-21 | „Anna Nejman 2026-12-17 \[licznik\]” → „Julia Kostrzewa 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
 | mgprojekt.com.pl · 2026-12-21 | „Justyna Mazurek 2026-12-17 \[licznik\]” → „Olka Sobczak 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
 | mgprojekt.com.pl · 2026-12-21 | „Zuzanna Natysiak 2026-12-17 \[licznik\]” → „Waldemar Witkowski 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |

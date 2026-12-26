@@ -6,6 +6,8 @@
 
 - **horyzont.com · współpracująca** · Obniżka ceny projektu<br>2026-12-22 · Współpracujące z nami<br>4 200,00 zł → 3 360,00 zł<br>[Źródło](https://horyzont.com/projekty-domow/erni-2)
 
+- **pro-arte.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-26 · Współpracujące z nami<br>3 599,00 zł → 3 299,00 zł<br>[Źródło](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
+
 - **archeton.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>3 640,00 zł → 3 990,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
 
 - **archipelag.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 520,00 zł → 6 900,00 zł<br>[Źródło](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)

@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-04 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-04 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
 | archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| dompp.pl · 2026-12-03 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Zaplanuj ocieplenie domu z darmowym konfiguratorem Termo Organiki”. | Potwierdzono ponownym odczytem |
-| teaprojekt.pl · 2026-12-02 | „Domy parterowe 48 projektów” → „Projekty domów parterowych 48 projektów”. | Potwierdzono ponownym odczytem |

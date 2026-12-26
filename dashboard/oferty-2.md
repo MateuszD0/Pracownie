@@ -16,12 +16,12 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | archdom.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 26.12.2026 10:04<br>[Źródło](https://archdom.pl/) |
 | archdom.pl | Pakiet gratisów | Obecna w zapisie · 26.12.2026 10:04<br>[Źródło](https://archdom.pl/) |
 | archdom.pl | Gotowe projekty domów to nie tylko kwestia techniczna, ale także artystyczna. Tworzenie swojego wymarzonego własnego miejsca wymaga nie tylko wiedzy, ale i wyobraźni. Jak zaplanować przestrzeń, która będzie funkcjonalna, komfortowa i estetyczna? Jak dobrać materiały, kolory i dodatki, które będą pasować do naszego stylu życia i osobowości? Jak stworzyć dom, który będzie naszym azylem i źródłem du… | Obecna w zapisie · 26.12.2026 10:04<br>[Źródło](https://archdom.pl/) |
-| archeton.pl | Pomagamy w wyborze projektu! Nie masz czasu na szukanie wymarzonego projektu? Zostaw to nam! Nasz Doradca projektowy pomoże Ci bezpłatnie w wyborze projektu na miarę Twoich marzeń! Zobacz więcej | Obecna w zapisie · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/) |
-| archeton.pl | https://archeton.pl/img/cms/promocje/1991-01-jadzia\_polo\_pan\_zima\_swieta\_zyczenia\_v3\_pomaranczowy.png | Obecna w zapisie · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/) |
-| archeton.pl | https://archeton.pl/img/cms/promocje/baner\_dominik\_prima\_evoucher\_z\_logo\_empik\_3000x742.webp | Obecna w zapisie · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/) |
-| archeton.pl | Promocja 200 zł na zakupy w Empiku | Obecna w zapisie · 25.12.2026 15:48 · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/) · [Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
-| archeton.pl | Pobierz kosztorys uproszczony arrow\_forward | Obecna w zapisie · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
-| archeton.pl | Pobierz kosztorys uproszczony (plik PDF) | Obecna w zapisie · 25.12.2026 15:48<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
+| archeton.pl | Pomagamy w wyborze projektu! Nie masz czasu na szukanie wymarzonego projektu? Zostaw to nam! Nasz Doradca projektowy pomoże Ci bezpłatnie w wyborze projektu na miarę Twoich marzeń! Zobacz więcej | Obecna w zapisie · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/) |
+| archeton.pl | https://archeton.pl/img/cms/promocje/1991-01-jadzia\_polo\_pan\_zima\_swieta\_zyczenia\_v3\_pomaranczowy.png | Obecna w zapisie · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/) |
+| archeton.pl | https://archeton.pl/img/cms/promocje/baner\_dominik\_prima\_evoucher\_z\_logo\_empik\_3000x742.webp | Obecna w zapisie · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/) |
+| archeton.pl | Promocja 200 zł na zakupy w Empiku | Obecna w zapisie · 26.12.2026 16:52 · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/) · [Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
+| archeton.pl | Pobierz kosztorys uproszczony arrow\_forward | Obecna w zapisie · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
+| archeton.pl | Pobierz kosztorys uproszczony (plik PDF) | Obecna w zapisie · 26.12.2026 16:52<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html) |
 | archetyp.pl | DODATKOWE PAKIETY | Obecna w zapisie · 26.12.2026 10:05<br>[Źródło](https://archetyp.pl/projekt/lifi/) |
 | archetyp.pl | Zapytaj o bezpłatną wycenę budowy | Obecna w zapisie · 26.12.2026 10:05<br>[Źródło](https://archetyp.pl/projekt/lifi/) |
 | archetyp.pl | Kosztorys | Obecna w zapisie · 26.12.2026 10:05<br>[Źródło](https://archetyp.pl/projekt/lifi/) |

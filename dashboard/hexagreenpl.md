@@ -60,13 +60,13 @@ Strony porównania: **1** · [2](hexagreenpl-2.md)
 
 </details>
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-dowod-5-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-6-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-6-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 25.12.2026 15:50 | Po · 26.12.2026 10:07 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-dowod-5-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-6-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-6-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -110,7 +110,7 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-porownanie.html)
 
 Strony porównania: **1** · [2](hexagreenpl-2.md)
 

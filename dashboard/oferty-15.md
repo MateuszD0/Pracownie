@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| modernhouse-projekty.pl | W kosztorysach domów MODERN HOUSE nie uwzględniamy elementów wykończeniowych na elewacji takich jak np. okładzin drewnianych, kamiennych czy płyt betonowych. Zakładamy ocieplenie ścian styropianem i wykończenie tynkiem, wiedząc, że każdy może chcieć zrealizować swój dom według odmiennych upodobań. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Kupując kosztorys otrzymujesz go w wersji elektronicznej w formacie PDF oraz excel, przesyłany jest na podany w zamówieniu adres e-mail. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
-| modernhouse-projekty.pl | Cena kosztorysu: 590,00 zł | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Dodaj kosztorys do koszyka | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Kosztorys uproszczony | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Pakiet korzyści PRIME | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mtmstyl.com.pl | Cena kosztorysu dla projektu Malutki 12 wynosi 550 zł. | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Ten dodatkowy koszt z pewnością znacząco nie nadszarpnie budżetu inwestycji, a pozwoli precyzyjnie wycenić poszczególne etapy prac budowlanych oraz będzie przydatne w negocjacjach z wykonawcą. Kosztorys może być również podstawą do ubiegania się o kredyt hipoteczny. Narzędzie to pozwala stworzyć harmonogram prac ściśle powiązany z własnymi możliwościami finansowymi. Zaletą kosztorysu w wersji ele… | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
 | mtmstyl.com.pl | Kosztorys budowlany uwzględnia wyłącznie część budowlaną robót – bez instalacji. Instalacje zostały uwzględnione jedynie wskaźnikowo w tabelach elementów zapisanych w formacie programu Excel. | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
+| mtmstyl.com.pl | Bezpłatny PAKIET DODATKÓW | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
+| mtmstyl.com.pl | Bezpłatny | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |
+| mtmstyl.com.pl | PAKIET DODATKÓW | Obecna w zapisie · 26.12.2026 10:10<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php) |

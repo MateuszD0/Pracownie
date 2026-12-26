@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
 | domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
 | domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
 | domoweklimaty.pl · 2026-12-23 | „url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”. | Zaobserwowana zmiana |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Spokojny czas, rodzinny gwar, ciepły dom”. | Potwierdzono ponownym odczytem |
 | domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
 | domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Tej zimy spełnij marzenia”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
-| dom-projekt.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-23 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |

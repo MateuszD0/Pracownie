@@ -8,7 +8,7 @@
 
 **Ten sam projekt:** [domidea 1 w6](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
 
-**Niepełne porównanie — sprawdź zakres obu stron.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,21 +16,43 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://domideaprojekt.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 25.12.2026 15:49 → 26.12.2026 16:52 (czas polski).
 
-**Brak odczytu**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-26%2Fdomideaprojekt.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fdomideaprojekt.pl%2F%0A%0AOpis%3A)
 
-Powód braku odczytu: Niekompletny dokument HTTP 200: {"url": "https://domideaprojekt.pl/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikację żądania…", "html\_le
+**Bez ustalonej zmiany · obserwacje w szczegółach**
+
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-po.jpg)
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 25.12.2026 15:49 | Po · 26.12.2026 16:52 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+### Grafika i wygląd — różnica do obejrzenia
+
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
+
+Porównanie: 25.12.2026 15:49 → 26.12.2026 16:52 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+
+[Otwórz stronę](https://domideaprojekt.pl/)
+
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-dowod-27-po.jpg)
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://domideaprojekt.pl/projekt/domidea-1-w-6/)
 
-**Odczyty:** 25.12.2026 15:49 → brak odczytu (czas polski).
+**Odczyty:** 25.12.2026 15:49 → 26.12.2026 16:53 (czas polski).
 
-**Brak odczytu**
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-26%2Fdomideaprojekt.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fdomideaprojekt.pl%2Fprojekt%2Fdomidea-1-w-6%2F%0A%0AOpis%3A)
 
-Powód braku odczytu: Niekompletny dokument HTTP 200: {"url": "https://domideaprojekt.pl/projekt/domidea-1-w-6/", "title": "Proszę czekać…", "text\_length": 37, "text\_sample": "Proszę czekać na weryfikac
+**Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t090414.113199-0000-dc0aa0e9-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-26/2026-12-26-2026-12-26t155218.275909-0000-0d4c3ec5-porownanie.html)
 

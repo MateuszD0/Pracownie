@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-12 | Pojawił się komunikat: „POWIADOM O PROMOCJI”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-12 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-12 | Pojawił się komunikat: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
 | domyzweranda.pl · 2026-12-12 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
 | dompp.pl · 2026-12-12 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
 | dominanta.pl · 2026-12-12 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | lipinscy.pl · 2026-12-09 | Nie odnotowano wcześniejszego komunikatu: „Rozwiązania do domu w promocji Hörmann”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Do sprawdzenia |
 | lipinscy.pl · 2026-12-09 | Nowa promocja w komunikacji: „Szukasz wygodnego domu dla swojej rodziny, który nie wymaga dużej powierzchni, a jednocześnie zapewnia komfort codziennego życia? Poznaj projekt Ballina DCB155 – naszą propozycję na Dom Miesiąca, teraz dostępną z 20% ra…” | Sprawdzono w serwisie |
 | lipinscy.pl · 2026-12-09 | Nie odnotowano wcześniejszego komunikatu: „Promocja firmy Hörmann od miesięcy cieszy się zainteresowaniem inwestorów i właścicieli domów. Wszyscy, którzy nie zdążyli z niej skorzysta…”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „HOMEKONCEPT 149 B2”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „PRZEGLĄDAJ PROJEKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „PRZEJDŹ DO ZAMÓWIENIA”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |

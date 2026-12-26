@@ -32,4 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domyzweranda.pl | Kosztorys | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Pierwszy dom „na start" w cenie mieszkania. | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Bezpłatne rozwiązania detali do pobrania - rysunki i modele gotowe do użycia w adaptacji i własnych projektach. Biblioteka stale rośnie, obecnie 1 detal. | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
-| e-domy.pl | Rabat 10% | Obecna w zapisie · 25.12.2026 15:50<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | Rabat 10% | Obecna w zapisie · 26.12.2026 16:53<br>[Źródło](https://www.e-domy.pl/) |

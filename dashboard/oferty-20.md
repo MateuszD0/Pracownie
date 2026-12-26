@@ -8,13 +8,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektdomudo100m2.pl | CENA 30 zł za kompletny pakiet | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Dostawa elektroniczna Pakiet jest wysyłany na adres e-mail podany podczas zamówienia po potwierdzeniu płatności. | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/) |
-| projektdomudo100m2.pl | Kosztorys budowy projektu RNS100C | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektdomudo100m2.pl | Dla domu RNS100C z dachem czterospadowym dostępny jest osobny kosztorys uwzględniający materiały i zakres prac właściwy dla tego projektu. | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektdomudo100m2.pl | pełny kosztorys inwestorski PDF | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektdomudo100m2.pl | kosztorys uproszczony PDF | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
-| projektdomudo100m2.pl | Kup kosztorys RNS100C → | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektdomudo100m2.pl | Kosztorys budowy projektu RNS100C | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektdomudo100m2.pl | Dla domu RNS100C z dachem czterospadowym dostępny jest osobny kosztorys uwzględniający materiały i zakres prac właściwy dla tego projektu. | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektdomudo100m2.pl | pełny kosztorys inwestorski PDF | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektdomudo100m2.pl | kosztorys uproszczony PDF | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
+| projektdomudo100m2.pl | Kup kosztorys RNS100C → | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://www.projektdomudo100m2.pl/projekt-domu-parterowego-100m2/) |
 | projektstodola.pl | Bezpłatnie zobacz jej możliwości i przykładowe projekty, które się na niej mieszczą. | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://projektstodola.pl/) |
 | projektstodola.pl | W CENIE PROJEKTU ZYSKUJESZ: | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
 | projektstodola.pl | BEZPŁATNA DOSTAWA KURIEREM | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://projektstodola.pl/produkt/projekt-dwie-stodoly/) |
@@ -32,4 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektydomow.redcart.pl | //profesjonalne-projekty-domow.pl/\_cms/view/13/kosztorysowanie-robot-budowlanych-.html · https://static1.redcart.pl/templates/images/rotators/4962/1792417380-slider1792417380.jpg | Obecna w zapisie · 26.12.2026 10:11<br>[Źródło](https://projektydomow.redcart.pl/) |
 | projektydomow.redcart.pl | Poproś o bezpłatną symulację kredytową. | Obecna w zapisie · 26.12.2026 10:11 · 26.12.2026 10:12<br>[Źródło](https://projektydomow.redcart.pl/) · [Źródło](https://projektydomow.redcart.pl/p/23/9883/projekt-domu-pasywnego-light-dom-w-bronowicach-o-pow-158-30-m2-projekty-domow-nf40.html) |
 | projektydomow.redcart.pl | Poproś o bezpłatną analizę Twojej działki i wyboru projektu. | Obecna w zapisie · 26.12.2026 10:11 · 26.12.2026 10:12<br>[Źródło](https://projektydomow.redcart.pl/) · [Źródło](https://projektydomow.redcart.pl/p/23/9883/projekt-domu-pasywnego-light-dom-w-bronowicach-o-pow-158-30-m2-projekty-domow-nf40.html) |
-| projektydomowzbali.pl | Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy). | Obecna w zapisie · 25.12.2026 15:53<br>[Źródło](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) |
+| projektydomowzbali.pl | Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat oraz dodatki do projektu (dziennik budowy, tablica budowy). | Obecna w zapisie · 26.12.2026 16:53 · 26.12.2026 16:54<br>[Źródło](https://www.projektydomowzbali.pl/) · [Źródło](https://www.projektydomowzbali.pl/projekty-domow-calorocznych/169,l-188) |
+| projektyka.pl | W PROMOCJI | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://projektyka.pl/) |
+| projektyka.pl | Pakiet szamba szczelnego | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |

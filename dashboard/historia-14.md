@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-19 | „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…” → „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-19 | Pojawił się komunikat: „zapoznania się ze szczegółami oferty &gt;&gt;”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-18 | Pojawił się komunikat: „MACHOŃ ARCHITEKCI PROJEKTY GOTOWE I INDYWIDUALNE”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-18 | „15 970 zł z VAT” → „15 570 zł z VAT 15 970 zł”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-18 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” → „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” | Sprawdzono w serwisie |
-| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „Do końca promocji”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-18 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |

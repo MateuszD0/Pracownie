@@ -8,9 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hbstudio.pl | Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dostosować projekt do własnych potrzeb. Poniżej przedstawiamy listę dodatkowych projektów uzupełniających: | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://hbstudio.pl/) |
-| hbstudio.pl | 4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://hbstudio.pl/) |
-| hbstudio.pl | Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji może mieć wpływ na konieczność dokonania zmian w projekcie katalogowym. Dodatkowe pakiety instalacji są wykonywane jako usługa i nie podlegają zwrotowi oraz wymianie. | Obecna w zapisie · 26.12.2026 10:07<br>[Źródło](https://hbstudio.pl/) |
 | hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 25.12.2026 15:50<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
 | hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 26.12.2026 10:08<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
 | hexagreen.pl | bezpłatną zgodę na zmiany projektowe | Obecna w zapisie · 26.12.2026 10:08<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |
@@ -33,3 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | lipinscy.pl | Nowa oferta promocyjna firmy Hörmann jest dobrą okazją dla inwestorów, którzy rozpoczynają budowę domu lub przeprowadzają jego modernizację. W atrakcyjnych cenach dostępne są bramy garażowe z napędem, drzwi zewnętrzne i wewnętrzne, napędy do bram wjazdowych oraz domki i skrzynie ogrodowe. Zaprojektowane z myślą o wieloletnim użytkowaniu, produkty Hörmann zapewniają bezpieczeństwo i wygodę na co d… | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |
 | lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |
+| lipinscy.pl | 16 marca rozpoczęła się promocja na metalowe domki i skrzynie ogrodowe JUNO firmy Hörmann. W ramach akcji klienci mogą skorzystać z atrakcyjnych rabatów – 1000 zł brutto przy zakupie domku oraz 200 zł brutto przy zakupie skrzyni. | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |
+| lipinscy.pl | Niezawodność i komfort w dobrej cenie. Sprawdź Promocję Roku 2026 Hörmann · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38212\_articles\_mainSection.jpeg | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |
+| lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl · https://lipinscy.pl/upload/media/projects/33855/dcp406\_detal | Obecna w zapisie · 26.12.2026 10:09<br>[Źródło](https://lipinscy.pl/) |

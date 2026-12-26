@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| myhome.eco · 2026-11-27 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „JAKIE ZBIORNIKI NA GAZ PŁYNNY WYBRAĆ DO OGRZEWANIA DOMU”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „KIEDY KOCIOŁ NA PELLET Z ZEWNĘTRZNYM PALNIKIEM SPRAWDZI SIĘ LEPIEJ NIŻ TRADYCYJNY PIEC?”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „GDZIE ZAMAWIAĆ KAMIEŃ NATURALNY DO DUŻYCH REALIZACJI? ZALETY BEZPOŚREDNIEJ WSPÓŁPRACY Z HURTOWNIĄ PŁYT GRANITOWYCH”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „JAK WYBRAĆ ROLETY ZEWNĘTRZNE NATYNKOWE DO SWOJEGO DOMU”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE EKOLOGICZNE OGRZEWANIE DOMU JEST NAJTAŃSZE”. | Do sprawdzenia |
+| kreodom.pl · 2026-11-27 | Pojawił się komunikat: „JAKIE SĄ ZALETY PŁYTY GAZOWEJ BEZPŁOMIENIOWEJ W KUCHNI”. | Do sprawdzenia |
 | kreodom.pl · 2026-11-27 | „18 listopada 2026” → „26 listopada 2026”. | Do sprawdzenia |
 | e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-27 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektyka.pl · 2026-11-26 | Nowy kod rabatowy: „Kod rabatowy: BLACK8” | Sprawdzono w serwisie |
 | projektyka.pl · 2026-11-26 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
 | projektdomudo100m2.pl · 2026-11-26 | Nowa promocja w komunikacji: „🖤 BLACK FRIDAY W BRUMAR! 🏠 Już 27 listopada rusza wyjątkowa promocja na projekty domów! 🎁 Szczegóły ujawnimy w dniu rozpoczęcia. Wybierz swój projekt już dziś! 👋 Jestem Asystentem AI Brumar. W czym mogę Ci pomóc?” | Sprawdzono w serwisie |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-26 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-26 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |

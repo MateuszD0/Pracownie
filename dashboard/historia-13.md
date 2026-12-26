@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-20 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
 | domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
 | domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
 | dominanta.pl · 2026-12-20 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 166”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 214”. | Zaobserwowana zmiana |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-19 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-19 | „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…” → „Współpracujemy z dobrymi firmami budowlanymi. Jeśli jesteście Państwo zainteresowani budową w systemie Premiu…”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-19 | Pojawił się komunikat: „zapoznania się ze szczegółami oferty &gt;&gt;”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |

@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Polecam ! Pełny profesjonalizm i świetne podejście do klienta, nie tylko w trakcie trwania umowy ale również "po". Pan Michał to osoba bardzo pomocna i zawsze kiedy miałem jakieko…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Budujesz dom i zastanawiasz się, jakie źródło ciepła wybrać? Po zmianach w kwietniu 2022 roku w sposobie rozliczania prosumentów spadła opłacalność instalacji fotowoltaicznych, a…”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dodatkowe cechy”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |

@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;g…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" a…”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway 😉 #HexaGree”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 💜✨ Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-12-22 | Pojawił się komunikat: „nowoczesne stodoły z poddaszem”. | Potwierdzono ponownym odczytem |

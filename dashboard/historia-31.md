@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „projekty w promocji »” | Sprawdzono w serwisie |
+| dominanta.pl · 2026-12-05 | Nowa promocja w komunikacji: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-05 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-05 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-05 | Nowa promocja w komunikacji: „Promocja od 2026-12-04, koniec za:” | Sprawdzono w serwisie |
+| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
 | projektyzwizja.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja kończy się: 10.12.2026” | Sprawdzono w serwisie |
 | projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
 | projektydomowzbali.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | horyzont.com · 2026-12-04 | Zmiana komunikatu oferty: „Dodatki do projektu” → „Dodatki z rabatem 50%” | Sprawdzono w serwisie |
 | horyzont.com · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| eg-domy.pl · 2026-12-04 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |

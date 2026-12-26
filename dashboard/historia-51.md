@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-11-24 | „możliwość inspiracji naszymi propozycjami rozwiązań;” → „możliwość inspiracji zaproponowanymi rozwiązaniami;”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki, inwestorzy są w stanie dopasować własne potrzeby i…” → „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki inwestorzy są w stanie dopasować własne potrzeby i w…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Jak widać, możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni ocze…” → „Możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni oczekiwania? Po…”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
 | domy21.pl · 2026-11-24 | Nowa promocja w komunikacji: „PROMOCJA -10% na wybrane projekty” | Sprawdzono w serwisie |
 | dompp.pl · 2026-11-24 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
 | archstodola.pl · 2026-11-24 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | homekoncept.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-11-23 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
 | ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „ZUŻYCIE ENERGII”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SYTUACJA NA DZIAŁCE”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „TECHNOLOGIA I KONSTRUKCJA”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Rezydencja na wąską działkę”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Dom nowoczesny z podwójnym garażem”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-11-23 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |

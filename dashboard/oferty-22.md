@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl | Extra dodatki za 1 zł | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Bezpłatna zgoda na zmiany | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Rabaty w marketach budowlanych | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | 15% rabatu na 1 dzień zakupów | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
@@ -28,8 +27,9 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | Galeria Rzuty Koszty budowy Parametry W cenie Opis projektu Pytania Forum | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | W cenie | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Zamów bezpłatną analizę +48 577 667 541 | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 25.12.2026 15:54<br>[Źródło](https://skahus.pl/) |
-| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 25.12.2026 15:54<br>[Źródło](https://skahus.pl/) |
-| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 25.12.2026 15:54<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 26.12.2026 16:54<br>[Źródło](https://skahus.pl/) |
 | slonecznedomy.pl | FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | możesz skorzystać z wielu atrakcyjnych promocji. | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
+| slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |

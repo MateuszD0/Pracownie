@@ -16,12 +16,12 @@
 
 - **archipelag.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 7%<br>„7% rabatu od wystroj-okien.pl” · 26.12.2026 10:16<br>[Strona warunków](https://www.archipelag.pl/start/promocje.html#news_list)
 
-- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 26.12.2026 10:08<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 26.12.2026 16:55<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 26.12.2026 10:12<br>[Strona główna](https://www.sej-pro.pl/#page)
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 26.12.2026 16:55<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
 
-- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 26.12.2026 10:12<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 26.12.2026 16:53<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 26.12.2026 10:12<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 26.12.2026 16:55<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 26.12.2026 10:12<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 26.12.2026 16:55<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)

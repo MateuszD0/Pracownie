@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-18 | Pojawił się komunikat: „MACHOŃ ARCHITEKCI PROJEKTY GOTOWE I INDYWIDUALNE”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-18 | „15 970 zł z VAT” → „15 570 zł z VAT 15 970 zł”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-18 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” → „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” | Sprawdzono w serwisie |
+| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „Do końca promocji”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-18 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | archand.pl · 2026-12-18 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-18 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| studioatrium.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 555” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Czy dom Idealny M3 jest energooszczędny? Tak, projekt Idealny M3 został zaprojektowany z myślą o maksymalnej energooszczędności. W cenie pr…”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z garażem dwustanowiskowym o powierzchni 130 metrów kwadratowych – czy to rozwiązanie dla Ciebie?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „10. Czy dom posiada garaż dwustanowiskowy?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „05. Dla kogo projekt Idealny M3 będzie najlepszym wyborem?”. | Potwierdzono ponownym odczytem |

@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyka.pl | Pakiet szamba szczelnego | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Kosztorys inwestorski | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Dziennik budowy 1,- Tablica budowy 1,- Projekt wentylacji mechanicznej 1200,- Projekt pompy ciepła 800,- Kotłownia na paliwo stałe 550,- Pakiet szamba szczelnego 300,- Przydomowa oczyszczalnia ścieków 500,- Kosztorys inwestorski 550,- Dodatkowy papierowy egzemplarz projektu 600,- | Obecna w zapisie · 16.12.2026 09:18<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyprestige.pl | PROMOCJA - MINUS 100 PLN! | Obecna w zapisie · 26.12.2026 10:12 · 26.12.2026 10:12<br>[Źródło](https://projektyprestige.pl/) · [Źródło](https://projektyprestige.pl/projekt/projekt-domu-wilson-iii/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | pakiet extra dodatków | Obecna w zapisie · 26.12.2026 10:12 · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/) · [Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Pakiet extra dodatków o wartości 4100 zł | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | W cenie projektu 3 egzemplarze projektu, bezpłatna zgoda na zmiany, darmowa dostawa; przy zamówieniu na stronie pakiet extra dodatków | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/) |
+| sej-pro.pl | Extra dodatki za 1 zł | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |

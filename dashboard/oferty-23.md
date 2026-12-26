@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Dodatki, które ułatwią budowę Twojego domu. | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Kosztorys projektu | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Zobacz przykładowy kosztorys który możesz kupić wraz z projektem | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.slonecznedomy.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | studioatrium.pl | bezpłatną zgodę na zmiany | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | darmowe dodatki o wartości 1000zł | Obecna w zapisie · 26.12.2026 10:12<br>[Źródło](https://www.studioatrium.pl/) |
 | studioatrium.pl | Zarejestruj się w naszym serwisie. Nie przegap informacji o nowościach i promocjach. Twoje konto to swoboda korzystania z narzędzi gdziekolwiek jesteś. Dodatkowo za założenie konta otrzymujesz od nas w prezencie 100zł rabatu na zakup projektu domu. | Obecna w zapisie · 26.12.2026 10:12 · 26.12.2026 10:13<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |
+| studioatrium.pl | Dodatki do projektów | Obecna w zapisie · 26.12.2026 10:12 · 26.12.2026 10:13<br>[Źródło](https://www.studioatrium.pl/) · [Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html) |

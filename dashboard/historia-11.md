@@ -8,6 +8,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-12-21 | Pojawił się komunikat: „JAK ZMIERZYĆ DRZWI ZEWNĘTRZNE PRZED ZAKUPEM? PORADNIK”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-21 | „\| 1,2 tys. opinii \| stan na: 14.12.2026” → „\| 1,2 tys. opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-21 | „\| 795 opinii \| stan na: 14.12.2026” → „\| 796 opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
@@ -26,10 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| machonarchitekci.pl · 2026-12-20 | „Osiedle nowoczesnych domków w górach” → „Osiedle domów jednorodzinnych w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |

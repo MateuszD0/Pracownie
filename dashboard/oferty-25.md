@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| teaprojekt.pl | bezpłatna zgoda na zmiany zmiany w projekcie &gt;&gt; | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | uarchitekta.pl | Będziemy informować o nowych projektach, promocjach i aktualnościach | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.uarchitekta.pl/) |
 | uarchitekta.pl | PROJEKT DOMU Z KOSZTORYSEM – CO ZAWIERA I JAK KONTROLOWAĆ BUDŻET? | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.uarchitekta.pl/) |
 | uarchitekta.pl | Kosztorys do projektu pomaga porównywać rozwiązania i planować finansowanie, ale nie jest gwarancją ostatecznej ceny budowy. Zobacz, jak czytać jego zakres, kiedy go aktualizować i jak wykorzyst | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.uarchitekta.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | zbudujsamdom.pl | ZOBACZ PAKIET PRO → | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Pakiet PRO – dom 70 m2 | Obecna w zapisie · 26.12.2026 10:13 · 26.12.2026 10:13<br>[Źródło](https://www.zbudujsamdom.pl/) · [Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
 | zbudujsamdom.pl | Projekt domu 70 m² bez pozwolenia + instrukcja budowy domu krok po kroku – Pakiet PRO | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Kompletny pakiet dla osób, które chcą zbudować dom samodzielnie – od projektu aż po realizację krok po kroku. | Obecna w zapisie · 26.12.2026 10:13<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |

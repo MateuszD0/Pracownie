@@ -85,6 +85,13 @@ def release_body(view: dict, links: dict[str, str], images: dict, published_at: 
     return body
 
 
+def _uploaded_commits(assets: list[dict]) -> list[dict]:
+    # GitHub can leave a "starter" placeholder after an interrupted POST.
+    commits = (a for a in assets if a["name"].startswith("commit-") and a["name"].endswith(".json")
+               and a.get("state", "uploaded") == "uploaded")
+    return sorted(commits, key=lambda a: a["name"], reverse=True)
+
+
 class GitHubStore:
     def __init__(self, repository: str, token: str, namespace: str = "monitor", client: httpx.Client | None = None):
         if not re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repository):
@@ -212,18 +219,58 @@ class GitHubStore:
         finally:
             partial.unlink(missing_ok=True)
 
-    def upload(self, release: dict, name: str, path: Path) -> dict:
+    def _find_upload(self, release: dict, name: str) -> dict | None:
+        # GitHub can finish storing a large archive after the HTTP connection
+        # closes. An in-progress asset is neither safe to replace nor to use.
+        for delay in (2, 4, 8, 16):
+            time.sleep(delay)
+            asset = next((a for a in self.assets(release) if a["name"] == name), None)
+            if asset and asset.get("state", "uploaded") == "uploaded":
+                return asset
+        if asset:
+            raise RuntimeError(f"GitHub nie potwierdził ukończenia zapisu {name}")
+        return None
+
+    def upload(self, release: dict, name: str, path: Path, *, exclusive: bool = False) -> dict:
         url = release["upload_url"].split("{")[0]
         if urlsplit(url).hostname != "uploads.github.com":
             raise ValueError("Nieoczekiwany host wysyłania GitHub; nie wysłano tokenu")
-        if path.stat().st_size >= 2 * 1024**3:
+        size = path.stat().st_size
+        if size >= 2 * 1024**3:
             raise ValueError("Przekroczono limit 2 GiB pojedynczego pliku; wymagany podział archiwum")
-        with path.open("rb") as stream:
-            response = self.request("POST", url, params={"name": name}, content=stream,
-                                    headers={"Content-Type": mimetypes.guess_type(path.name)[0] or "application/octet-stream", "Content-Length": str(path.stat().st_size)})
-        asset = response.json()
         expected = digest(path)
-        if asset.get("size") != path.stat().st_size:
+        headers = {"Content-Type": mimetypes.guess_type(path.name)[0] or "application/octet-stream",
+                   "Content-Length": str(size)}
+        # Only release files have a unique name and verifiable content. Never
+        # infer ownership of an exclusive mail reservation from a matching file.
+        transient = (408, 502, 503, 504)
+        timeout = httpx.Timeout(90, read=300, write=300)
+        for attempt in range(3):
+            accepted = transient + ((422,) if attempt else ())
+            try:
+                with path.open("rb") as stream:
+                    response = self.request("POST", url, params={"name": name}, content=stream,
+                                            headers=headers, timeout=timeout,
+                                            accepted_statuses=() if exclusive else accepted)
+                if response.status_code < 400:
+                    asset = response.json()
+                    break
+                rejected = response.status_code == 422
+                reason = f"HTTP {response.status_code}"
+            except httpx.TransportError as exc:
+                if exclusive:
+                    raise
+                rejected = False
+                reason = type(exc).__name__
+            print(f"GitHub: {reason} przy zapisie {name} (próba {attempt + 1}/3). Sprawdzam plik w wydaniu.", flush=True)
+            asset = self._find_upload(release, name)
+            if asset:
+                break
+            if rejected:
+                raise RuntimeError(f"GitHub odrzucił ponowny zapis {name} (HTTP 422)")
+        else:
+            raise RuntimeError(f"Nie potwierdzono zapisu {name} po 3 próbach ({reason})")
+        if asset.get("state", "uploaded") != "uploaded" or asset.get("size") != size:
             raise ValueError("Niepełny zapis pliku GitHub")
         if asset.get("digest"):
             if asset["digest"] != "sha256:" + expected:
@@ -238,7 +285,7 @@ class GitHubStore:
         if not release:
             return None
         assets = self.assets(release)
-        commits = sorted((a for a in assets if a["name"].startswith("commit-") and a["name"].endswith(".json")), key=lambda a: a["name"], reverse=True)
+        commits = _uploaded_commits(assets)
         if not commits:
             return None
         with tempfile.TemporaryDirectory() as temporary:
@@ -266,7 +313,7 @@ class GitHubStore:
         if not release:
             return None
         assets = self.assets(release)
-        commits = sorted((a for a in assets if a["name"].startswith("commit-") and a["name"].endswith(".json")), key=lambda a: a["name"], reverse=True)
+        commits = _uploaded_commits(assets)
         if not commits:
             return None
         with tempfile.TemporaryDirectory() as temporary:
@@ -407,7 +454,7 @@ class GitHubStore:
 
     def _collect_state(self, release: dict):
         assets = self.assets(release)
-        commits = sorted((a for a in assets if a["name"].startswith("commit-") and a["name"].endswith(".json")), key=lambda a: a["name"], reverse=True)
+        commits = _uploaded_commits(assets)
         keep = set()
         with tempfile.TemporaryDirectory() as temporary:
             for index, commit in enumerate(commits[:2]):
@@ -416,7 +463,7 @@ class GitHubStore:
                 record = json.loads(path.read_text())
                 keep.update({commit["name"], record["asset"]})
         for asset in assets:
-            if asset["name"].startswith(("commit-", "state-")) and asset["name"] not in keep:
+            if asset.get("state", "uploaded") == "uploaded" and asset["name"].startswith(("commit-", "state-")) and asset["name"] not in keep:
                 self.request("DELETE", f"{self.prefix}/releases/assets/{asset['id']}")
 
     def cleanup(self, day: str, retention_days: int = 180, dry_run: bool = True) -> list[str]:

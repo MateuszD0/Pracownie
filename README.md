@@ -196,6 +196,8 @@ Stan zawiera aktualne poprawne scenariusze, punkt odniesienia sprzed dnia raport
 
 Zdalnie są dwa rodzaje wydań: monitor-report-YYYY-MM-DD i monitor-state-v1. Stan jest zatwierdzany przez manifest przesłany jako ostatni, po sprawdzeniu zapisu raportu i archiwum stanu. Zachowywane są dwie ostatnie zatwierdzone wersje. Niedokończony upload nie zastępuje poprawnej historii.
 
+Podczas wysyłania plików do GitHub Releases limit oczekiwania na odczyt lub zapis wynosi 5 minut. Jeśli połączenie się urwie lub GitHub zwróci przejściowy błąd bramy, skrypt sprawdza przez maksymalnie 30 sekund, czy plik pojawił się w wydaniu. Potwierdza rozmiar i sumę SHA-256. Gdy pliku brakuje, ponawia wysyłkę od początku, łącznie do trzech prób. Skrypt nie nadpisuje pliku o innej zawartości. Rezerwacja wysyłki e-mail pozostaje jednorazowa.
+
 Raport częściowy jest użytecznym wynikiem, lecz nie oznacza gotowości pełnego zakresu. Jeśli wszystkie domeny zakończą się błędem, CLI zwraca kod 2 po zapisaniu raportu. Błąd infrastruktury lub publikacji zwraca 1. Pozostałe przebiegi zwracają 0, a ich kompletność trzeba odczytać z pokrycie.json i podsumowania.
 
 OCR jest wskazówką do oceny obrazu. Nie jest automatycznie uznawane za potwierdzoną cenę. Zmiana układu lub wyrenderowania strony może wymagać sprawdzenia przez człowieka. Brak poprzedniej sekcji jest zgłaszany do oceny i nie oznacza od razu usunięcia oferty.

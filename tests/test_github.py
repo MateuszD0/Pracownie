@@ -409,3 +409,103 @@ def test_github_validation_error_reports_body_limit_instead_of_permission_hint()
     message = str(failure.value)
     assert "HTTP 422" in message and "Release body too_long" in message and "125000" in message
     assert "uprawnienia" not in message and requests == ["PATCH"]
+
+
+def test_late_state_upload_is_verified_and_committed_once(tmp_path, monkeypatch):
+    fake = FakeGitHub()
+    sleeps, uploads = [], []
+    monkeypatch.setattr("pracownie.github.time.sleep", sleeps.append)
+
+    def respond(request):
+        result = fake.request(request)
+        if request.method == 'POST' and request.url.params.get('name', '').startswith('state-'):
+            uploads.append(result.json()['id'])
+            assert request.extensions['timeout']['read'] == 300
+            assert request.extensions['timeout']['write'] == 300
+            raise httpx.ReadTimeout('response lost after upload')
+        if uploads and request.method == 'GET' and request.url.path.endswith('/assets') and sum(sleeps) < 8:
+            return httpx.Response(200, json=[{'name': fake.assets[uploads[0]]['name'], 'state': 'starter', 'size': 0}])
+        return result
+
+    remote = GitHubStore('test/monitor', 'fake', client=httpx.Client(transport=httpx.MockTransport(respond)))
+    store, output = StateStore(tmp_path / 'state'), tmp_path / 'output'
+    day, run_id = '2026-12-27', '2026-12-27t163208-repair'
+    archive = prepare(store, output, day, run_id)
+    published = remote.publish(store, output, day, archive, run_id)
+    assert uploads == [published['state_asset_id']]
+    assert remote.published_report(day)['run_id'] == run_id
+    restored = StateStore(tmp_path / 'restored')
+    remote.pull(restored)
+    assert restored.read() == store.read()
+
+
+@pytest.mark.parametrize('failure', ['write_timeout', 'gateway', 'late_conflict'])
+def test_release_retry_reopens_the_entire_file_and_resolves_late_conflict(tmp_path, monkeypatch, failure):
+    monkeypatch.setattr('pracownie.github.time.sleep', lambda _: None)
+    fake, bodies = FakeGitHub(), []
+
+    def respond(request):
+        if request.url.host == 'uploads.github.com':
+            bodies.append(request.read())
+            if len(bodies) == 1:
+                if failure == 'gateway':
+                    return httpx.Response(502)
+                raise httpx.WriteTimeout('interrupted')
+            if failure == 'late_conflict':
+                fake.request(request)
+                return httpx.Response(422, json={'errors': [{'code': 'already_exists'}]})
+        return fake.request(request)
+
+    remote = GitHubStore('test/monitor', 'fake', client=httpx.Client(transport=httpx.MockTransport(respond)))
+    release = remote.release('monitor-state-v1', create=True)
+    path = tmp_path / 'state.zip'
+    path.write_bytes(b'complete archive')
+    asset = remote.upload(release, path.name, path)
+    assert bodies == [path.read_bytes()] * 2
+    assert list(fake.assets) == [asset['id']]
+
+
+@pytest.mark.parametrize('condition', ['wrong_digest', 'starter', 'missing', 'exclusive', 'denied'])
+def test_upload_never_commits_unconfirmed_bytes_or_retries_mail_lock(tmp_path, monkeypatch, condition):
+    monkeypatch.setattr('pracownie.github.time.sleep', lambda _: None)
+    fake, posts = FakeGitHub(), []
+
+    def respond(request):
+        if request.url.host == 'uploads.github.com':
+            posts.append(request.url.params['name'])
+            if condition == 'denied':
+                return httpx.Response(403)
+            if condition != 'missing':
+                asset = fake.assets[fake.request(request).json()['id']]
+                if condition == 'wrong_digest':
+                    asset['digest'] = 'sha256:' + '0' * 64
+                if condition == 'starter':
+                    asset['state'] = 'starter'
+            raise httpx.ReadTimeout('lost response')
+        return fake.request(request)
+
+    remote = GitHubStore('test/monitor', 'fake', client=httpx.Client(transport=httpx.MockTransport(respond)))
+    release = remote.release('monitor-state-v1', create=True)
+    path = tmp_path / 'file'
+    path.write_bytes(b'report')
+    error = {'wrong_digest': ValueError, 'exclusive': httpx.ReadTimeout}.get(condition, RuntimeError)
+    with pytest.raises(error):
+        remote.upload(release, path.name, path, exclusive=condition == 'exclusive')
+    assert len(posts) == (3 if condition == 'missing' else 1)
+    assert not fake.deleted
+
+
+def test_unfinished_manifest_does_not_hide_the_last_verified_publication(tmp_path):
+    fake = FakeGitHub()
+    remote = GitHubStore('test/monitor', 'fake', client=httpx.Client(transport=httpx.MockTransport(fake.request)))
+    store, output = StateStore(tmp_path / 'state'), tmp_path / 'output'
+    day, run_id = '2026-12-27', '2026-12-27t135831-first'
+    archive = prepare(store, output, day, run_id)
+    remote.publish(store, output, day, archive, run_id)
+    release = remote.release('monitor-state-v1')
+    fake.assets[9999] = {'id': 9999, 'release_id': release['id'], 'size': 0, 'state': 'starter',
+                         'name': 'commit-2026-12-27t163208-unfinished.json'}
+    remote._collect_state(release)
+    assert 9999 in fake.assets
+    assert remote.published_report(day)['run_id'] == run_id
+    assert remote.pull(StateStore(tmp_path / 'restored'))['run_id'] == run_id

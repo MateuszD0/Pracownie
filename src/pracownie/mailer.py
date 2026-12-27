@@ -181,7 +181,7 @@ def deliver(remote: GitHubStore, day: str, config: MailConfig, smtp_factory=smtp
         path = Path(directory) / 'receipt.json'
         data = {'owner': OWNER, 'day': day, 'run_id': record['run_id'], 'status': 'pending', 'started_at': now_iso()}
         path.write_bytes(json_bytes(data))
-        pending = remote.upload(release, pending_name, path)
+        pending = remote.upload(release, pending_name, path, exclusive=True)
         # Do not retry an uncertain SMTP acceptance: that can duplicate mail.
         try:
             refused = smtp.send_message(message)

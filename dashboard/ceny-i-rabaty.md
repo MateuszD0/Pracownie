@@ -48,6 +48,7 @@ Cena dotyczy jednego zapamiętanego projektu. Kody i rabaty pochodzą z publiczn
 | pro-arte.pl<br>TRYPOLIS 7 szkielet drewniany | 3 299,00 zł | 27.12.2026 15:03 | [Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany) |
 | projekty.nordarchitekci.pl<br>Nord Architekci - projekty gotowe | 4 500,00 zł | 27.12.2026 15:03 | [Karta projektu](https://projekty.nordarchitekci.pl/projekt/55/ODYN%20%28G%29) |
 | projektydomowzbali.pl<br>L-188 PROJEKT DOMU CAŁOROCZNEGO | 3 900,00 zł | 27.12.2026 15:03 | [Karta projektu](https://www.projektydomowzbali.pl/product/169,l-188) |
+| projektyka.pl<br>Ka288 | 5 149,00 zł | 27.12.2026 18:46 | [Karta projektu](https://projektyka.pl/projekty/ka288) |
 | projektyzwizja.pl<br>Idealny M3 | 6 740,00 zł | 27.12.2026 15:04 | [Karta projektu](https://projektyzwizja.pl/projekty-domow/193,idealny-m3) |
 | sej-pro.pl<br>SEJ-PRO 016 ENERGO | 5 697,00 zł brutto | 27.12.2026 15:04 | [Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | studiokrajobrazy.pl<br>Projekt domu dwulokalowego bliźniaka do 130m2 z garażem. Studio 72 2L | 8 095,00 zł | 27.12.2026 15:04 | [Karta projektu](https://studiokrajobrazy.pl/projekt-domu-dwulokalowego-blizniaka-do-130m2-z-garazem-studio-72-2l) |

@@ -40,13 +40,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Opis i argumenty oferty · Karta projektu · Kosztorys | Stan surowy otwarty | Stan surowy otwarty<strong> od</strong> | [Otwórz stronę](https://domyzweranda.pl/projekty/uroczy-klasyczny-82#panel-kosztorys) |
 | Komunikacja sprzedażowa · Opis i argumenty oferty · Karta projektu · Kosztorys | Stan pod klucz | Stan pod klucz<strong> od</strong> | [Otwórz stronę](https://domyzweranda.pl/projekty/uroczy-klasyczny-82#panel-kosztorys) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-dowod-3-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t174612.196656-0000-3a45e819-dowod-3-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t174612.196656-0000-3a45e819-dowod-3-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 26.12.2026 10:19 | Po · 27.12.2026 15:12 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-dowod-3-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-dowod-3-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t174612.196656-0000-3a45e819-dowod-3-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t174612.196656-0000-3a45e819-dowod-3-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -72,5 +72,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t174612.196656-0000-3a45e819-porownanie.html)
 

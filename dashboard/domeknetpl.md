@@ -16,7 +16,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://domek.net.pl/)
 
-**Odczyty:** 26.12.2026 16:52 → 27.12.2026 14:59 (czas polski).
+**Odczyty:** 26.12.2026 16:52 → 27.12.2026 18:14 (czas polski).
 
 [Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-27%2Fdomek.net.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fdomek.net.pl%2F%0A%0AOpis%3A)
 
@@ -32,5 +32,5 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 Powód braku odczytu: Nazwa nie odpowiada zweryfikowanej stałej karcie projektu
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t135831.245674-0000-7e2c1908-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-27/2026-12-27-2026-12-27t171425.927508-0000-466d626f-porownanie.html)
 

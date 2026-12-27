@@ -16,7 +16,7 @@ Brak udokumentowanego przejścia między dopłatą, dostępnością i wliczeniem
 
 ## Widoczność tej samej oferty
 
-Porównano położenie na 144 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 34.
+Porównano położenie na 145 stronach. Ten sam komunikat ofertowy udało się zlokalizować w obu dniach na 34.
 
 ## Od baneru do ceny projektu
 
@@ -51,7 +51,7 @@ Brak zachowanych pomiarów · 2026-12-14
 | --- | ---: | ---: |
 | Obniżka ceny projektu | 3 / 45 | 2 / 45 |
 | Podwyżka ceny projektu | 0 / 45 | 11 / 45 |
-| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 65 | 0 / 64 |
+| Nowy komunikat z rozpoznanym kodem lub nazwą kampanii | 0 / 65 | 0 / 65 |
 | Zmiana treści przy tych samych odczytanych warunkach | 0 / 68 | 0 / 68 |
 | Zmiana warunków dodatku na karcie projektu | 0 / 61 | 0 / 60 |
 

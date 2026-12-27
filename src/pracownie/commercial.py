@@ -14,7 +14,7 @@ from .model import Change, Scenario, Site, Snapshot, json_bytes, local_day, now_
 
 TOPICS = {'promocje', 'dodatki', 'pakiety'}
 CLAIM = re.compile(r'promoc|rabat|kupon|gratis|bezpłat|za darmo|pakiet|w cenie|kosztorys|\bdodat(?:ek|ki|ków|ku|kiem|kami|kach)\b', re.I)
-NAVIGATION = re.compile(r'^(?:regulamin(?:em)?(?: promocji)?|promocj(?:a|e|i|ę|ą|om|ami|ach)|(?:do końca|koniec) promocji|promocja kończy się za|promocyjne projekty domów|pakiet|(?:bezpłatne |płatne )?dodatki(?: do projektu)?|(?:masz|wpisz|zastosuj) kod(?: rabatowy)?|powiadom o promocji|sprawdź promocje|zobacz promocje|więcej)[\s!?.:»>→]*$', re.I)
+NAVIGATION = re.compile(r'^(?:regulamin(?:em)?(?: promocji)?|promocj(?:a|e|i|ę|ą|om|ami|ach)|(?:do końca|koniec) promocji|promocja kończy się za|promocyjne projekty domów|pakiet|kosztorys|(?:bezpłatne |płatne )?dodatki(?: do projektu)?|(?:masz|wpisz|zastosuj) kod(?: rabatowy)?|powiadom o promocji|sprawdź promocje|zobacz promocje|więcej)[\s!?.:»>→]*$', re.I)
 UNSAFE = re.compile(r'add.to.cart|wc-ajax|checkout|koszyk|zam[oó]wienie|zamow|kontakt|logowanie|logout|newsletter|subscribe|unsubscribe', re.I)
 
 
@@ -26,7 +26,7 @@ def generic_offer_label(value: str | None) -> bool:
     """An isolated label/countdown is an observation, not offer terms."""
     return bool(value and re.fullmatch(
         r'(?:(?:%\s*)?promocj(?:a|e|i|ę|ą|om|ami|ach)|cena promocyjna|'
-        r'(?:do końca|koniec) promocji|promocja kończy się za)[\s!?.:»>→]*',
+        r'kosztorys|(?:do końca|koniec) promocji|promocja kończy się za)[\s!?.:»>→]*',
         value.strip(), re.I,
     ))
 
@@ -38,7 +38,7 @@ def display_check(check: dict, before: str | None, after: str | None) -> dict:
         observed = after or before
         return {**check, 'status': 'label_only',
                 'summary': 'Zauważono zmianę etykiety: ' + quote(observed),
-                'note': 'Sama etykieta nie określa warunków ani nie potwierdza nowej lub zakończonej promocji.'}
+                'note': 'Sama etykieta nie potwierdza zmiany warunków oferty.'}
     return check
 
 

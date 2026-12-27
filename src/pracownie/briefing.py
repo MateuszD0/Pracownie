@@ -136,7 +136,7 @@ def build_briefing(view: dict, management: dict | None = None) -> dict:
             confidence = 'Potwierdzono ponownym odczytem'
         note = 'Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.' if review and removed else check.get('note', '')
         if label_only:
-            note = 'Sama etykieta nie określa warunków ani nie potwierdza nowej lub zakończonej promocji.'
+            note = 'Sama etykieta nie potwierdza zmiany warunków oferty.'
         if status == 'scheduled':
             note = 'Zapowiedź; nie oznacza aktywnego rabatu w dniu odczytu.'
         if copy_check and not check:

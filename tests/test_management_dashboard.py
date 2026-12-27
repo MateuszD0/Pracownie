@@ -150,7 +150,12 @@ async def test_origin_rate_limit_stops_subsequent_domain_reads(executable, sampl
 
 
 @pytest.mark.browser
-@pytest.mark.parametrize(('domain', 'text', 'expected', 'tax'), [('projektyka.pl', '5649,-', '5649.00', ''), ('projektyszkieletowe.pl', 'DOM—B55 pow. użytkowa 121,30 m2 \n4899 zł\nZAMAWIAM\n(w tym 23% VAT)', '4899.00', 'gross')])
+@pytest.mark.parametrize(('domain', 'text', 'expected', 'tax'), [
+    ('projektyka.pl', '5649,-', '5649.00', ''),
+    ('projektyka.pl', '5149,- <s>5649,-</s>', '5149.00', ''),
+    ('projektyka.pl', '<del>5649,-</del> 5 149,-', '5149.00', ''),
+    ('projektyszkieletowe.pl', 'DOM—B55 pow. użytkowa 121,30 m2 \n4899 zł\nZAMAWIAM\n(w tym 23% VAT)', '4899.00', 'gross'),
+])
 async def test_nonstandard_project_prices_use_verified_field_instead_of_other_amounts(executable, sample_site, tmp_path, domain, text, expected, tax):
     sites = json.loads(Path('config/sites.json').read_text())['sites']
     rule = next(s for s in sites if s['domain'] == domain)['field_selectors'][0]
@@ -177,3 +182,28 @@ async def test_cookie_badge_and_late_refusal_do_not_invalidate_public_offer(exec
     assert not any('Widoczny panel cookies' in w for w in capture.snapshot.warnings)
     if 'cookiescript_badge' not in panel:
         assert not capture.snapshot.document['consent']
+
+
+@pytest.mark.browser
+@pytest.mark.parametrize('text', ['<s>5649,-</s>', '5149,- 5649,-', '<span hidden>5149,-</span><s>5649,-</s>'])
+async def test_unavailable_or_ambiguous_price_is_not_confirmed(executable, sample_site, tmp_path, text):
+    sites = json.loads(Path('config/sites.json').read_text())['sites']
+    rule = next(s for s in sites if s['domain'] == 'projektyka.pl')['field_selectors'][0]
+    sample_site.cookie_panel = '<h2 id="quoted">' + text + '</h2>'
+    site = Site('test.pl', sample_site.url, sample_site.url + '/projekt-domu-testowy',
+                field_selectors=[{**rule, 'selector': '#quoted'}])
+    async with BrowserScanner(executable, settle_ms=0) as scanner:
+        with pytest.raises(ValueError, match='cena-projektu'):
+            await scanner.capture(site, 'projekt', site.project_url, Scenario('podstawowy', 'Karta'), tmp_path / 'shot.png')
+
+
+def test_dashboard_shows_current_read_times_and_separate_counts_at_the_top():
+    from pracownie.dashboard import render_dashboard_documents
+    view = management_view()
+    pages = [p for r in view['rows'] for p in r['pages']]
+    current = [p for p in pages if p['current_read']]
+    current[0].update(data_quality='partial', observed_at='2026-10-20T14:58:00+02:00')
+    current[1].update(observed_at='2026-10-20T16:15:00+00:00')
+    next(p for p in pages if not p['current_read'])['observed_at'] = BEFORE
+    top = render_dashboard_documents(view, 'https://example.org/report')['DASHBOARD.md'].split('## Najważniejsze')[0]
+    assert '14:58–18:15' in top and 'pełne **1** · częściowe **1** · bez odczytu **2**' in top

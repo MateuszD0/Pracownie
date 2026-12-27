@@ -741,7 +741,25 @@ class BrowserScanner:
                     if rule.get("optional", False):
                         continue
                     raise ValueError(f"Brak wymaganego pola {rule['key']}; nie nadpisano punktu odniesienia")
-                value = await element.get_attribute(rule["attribute"]) if rule.get("attribute") else await element.inner_text()
+                if rule.get("attribute"):
+                    value = await element.get_attribute(rule["attribute"])
+                elif rule.get("exclude_struck"):
+                    # Ka288 puts the current and former prices in the same heading.
+                    # Keep the original DOM intact for screenshots and evidence.
+                    value = await element.evaluate("""el => {
+                        const struck = 's, del, strike';
+                        if (el.closest(struck)) return '';
+                        if (!el.querySelector(struck)) return el.innerText;
+                        const text = node => {
+                            if (node.nodeType === Node.TEXT_NODE) return node.textContent;
+                            if (node.nodeType !== Node.ELEMENT_NODE || node.matches(struck)
+                                || !node.checkVisibility({visibilityProperty: true, opacityProperty: true})) return '';
+                            return [...node.childNodes].map(text).join('');
+                        };
+                        return text(el);
+                    }""")
+                else:
+                    value = await element.inner_text()
                 value = (value or "").strip()
                 if not value and not rule.get("optional", False):
                     raise ValueError(f"Puste wymagane pole: {rule['key']}")

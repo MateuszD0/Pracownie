@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import html
 import re
+from datetime import datetime
 from decimal import Decimal
 from urllib.parse import quote
 
@@ -160,8 +161,9 @@ def render_dashboard_documents(view: dict, report_url: str, downloads: dict | No
     folder = filename.removesuffix('.md').lower()
     domains = {row['domain']: [item for item in data['items'] if item['domain'] == row['domain']] for row in view['rows']}
     names = {row['domain']: company_anchor(row['domain']) for row in view['rows']}
-    observed = sorted(p['observed_at'] for row in view['rows'] for p in row['pages'] if p['observed_at'])
     pages = [p for row in view['rows'] for p in row['pages']]
+    observed = sorted((p['observed_at'] for p in pages if p.get('current_read') and p.get('observed_at')),
+                      key=datetime.fromisoformat)
     complete = sum(bool(p.get('communication', {}).get('daily')) for p in pages)
     complete_firms = sum(all(p.get('communication', {}).get('daily') for p in row['pages']) for row in view['rows'])
     home_complete = sum(p['page'] == 'glowna' and bool(p.get('communication', {}).get('daily')) for p in pages)
@@ -192,6 +194,14 @@ def render_dashboard_documents(view: dict, report_url: str, downloads: dict | No
         gap_status = f"**{pending} oczekuje na pierwszy skan.** · **Pozostałe braki: {len(briefing['gaps'])-pending}.**"
     lines = ['# Co zmieniło się u pracowni?', '', f"**{cell(view['comparison']['before_day'])} → {cell(view['day'])}** · strona główna i ta sama karta projektu.", '',
              f"**Porównano obie strony: {complete_firms}/{len(view['rows'])} pracowni.**" + (' · ' + gap_status if gap_status else ''), '']
+    if observed:
+        first = when(observed[0]).split()[-1]
+        last = when(observed[-1]).split()[-1]
+        hours = first if first == last else f"{first}–{last}"
+        lines += [f"Odczyty **{hours}** czasu polskiego · "
+                  f"pełne **{briefing['read_pages'] - briefing['partial_pages']}** · "
+                  f"częściowe **{briefing['partial_pages']}** · "
+                  f"bez odczytu **{briefing['expected_pages'] - briefing['read_pages']}**", '']
     financial = financial_data(view)
     shown = set()
     lines += markdown_daily_decisions(view, financial, briefing['events'], event_targets, shown)

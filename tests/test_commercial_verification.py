@@ -60,6 +60,7 @@ def test_other_campaign_does_not_prove_the_removed_campaign_is_still_active():
     ('Promocja jeszcze się nie rozpoczęła.', 'promocje', 'scheduled', 'Zapowiedź promocji — jeszcze nieaktywna'),
     ('Kod rabatowy JESIEN20 daje 20% rabatu do 31.10.2026', 'promocje', 'added', 'Nowy kod rabatowy'),
     ('Kosztorys gratis do każdego projektu', 'dodatki', 'added', 'Nowy dodatek lub pakiet'),
+    ('Kosztorys', 'dodatki', 'label_only', 'Zmiana etykiety'),
     ('Pakiet', 'pakiety', 'label_only', 'Zmiana etykiety'),
     ('Powiadom o promocji', 'promocje', 'label_only', 'Zmiana etykiety'),
     ('Promocja JESIEŃ zakończona', 'promocje', 'ended', 'Serwis informuje o zakończeniu promocji'),
@@ -223,3 +224,16 @@ def test_verified_primary_announcement_survives_cart_duplicates_and_unmatched_te
     assert len(view['management']['items']) == 1
     dashboard = render_dashboard_documents(view, 'https://example.org/report')['DASHBOARD.md']
     assert 'Zapowiedź promocji od 2026-10-27' in dashboard.split('<details><summary>Pozostałe różnice', 1)[0]
+
+
+def test_archived_tab_label_is_not_a_new_extra_in_daily_highlights():
+    c = change(None, 'Kosztorys', 'dodatki')
+    c.details['commercial_check'] = {'status': 'added', 'summary': 'Nowy dodatek lub pakiet: „Kosztorys”'}
+    row = Result('test.pl', 'projekt', 'podstawowy', 'changed', URL, [c], observed_at=AT, compared_at=BEFORE, data_quality='ok')
+    view = build_view(DAY, [row], {'finished_at': AT}, {}, ['test.pl'])
+    docs = render_dashboard_documents(view, 'https://example.org/report')
+    assert view['journal'][0]['commercial_check']['status'] == 'label_only'
+    assert 'Kosztorys' not in docs['DASHBOARD.md'].split('## Ceny, kody')[0]
+    assert 'Nowy dodatek lub pakiet' not in docs['dashboard/testpl.md']
+    assert 'Kosztorys' in docs['dashboard/testpl.md']
+    assert assess(change('KOSZTORYS', None, 'dodatki'), URL, [], complete=True)['status'] == 'label_only'

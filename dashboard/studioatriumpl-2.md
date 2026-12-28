@@ -44,7 +44,7 @@ Strony porównania: [1](studioatriumpl.md) · **2**
 | Zmiany wyglądu · Układ · PARTER80,45 m2 | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#sketch-box) |
 | Zmiany wyglądu · Układ · Rekuperatory.pl | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>76 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html#data-box) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-porownanie.html)
 
 Strony porównania: [1](studioatriumpl.md) · **2**
 

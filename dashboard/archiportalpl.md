@@ -34,13 +34,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | --- | --- | --- | --- |
 | Komunikacja sprzedażowa · Nagłówek | Tracja 11 Strop drewniany wersja podstawowa 4 199 zł | Tracja 11 Strop drewniany wersja podstawowa 4 199 <strong>zł4 099 </strong>zł | [Otwórz stronę](https://archiportal.pl/projekt-tracja11-sd) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-23-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-23-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-dowod-28-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 27.12.2026 14:59 | Po · 28.12.2026 13:26 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-23-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-23-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-dowod-28-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-dowod-28-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -63,5 +63,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-porownanie.html)
 

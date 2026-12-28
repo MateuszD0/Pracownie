@@ -57,18 +57,6 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 | Zmiany wyglądu · Układ · USYTUOWANIE | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>697 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://artinex-projekt.pl/projekty-domow/d292b-wt2021#content) |
 | Zmiany wyglądu · Układ · PRZEKRÓJ | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>697 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://artinex-projekt.pl/projekty-domow/d292b-wt2021#content) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-32-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-32-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 27.12.2026 14:59 | Po · 28.12.2026 13:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-32-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-32-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
 <details><summary>Obserwacje pomocnicze (8) — nie są ustaloną zmianą oferty</summary>
 
 - Zmiana adresu lub zestawu plików; nie ustalono zmiany wyglądu grafiki.
@@ -84,5 +72,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-porownanie.html)
 

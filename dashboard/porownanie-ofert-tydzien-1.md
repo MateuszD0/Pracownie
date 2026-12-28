@@ -4,6 +4,8 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
+- **archeton.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>3 990,00 zł → 3 640,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
+
 - **archipelag.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>6 900,00 zł → 5 520,00 zł<br>[Źródło](https://www.archipelag.pl/projekty-domow/alison-iii-g2?Category=o77l35n0dtcdil&List=Size3)
 
 - **dom-projekt.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>5 480,00 zł → 5 280,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)

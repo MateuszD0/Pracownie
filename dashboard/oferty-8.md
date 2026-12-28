@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domywstylu.pl | Bezpłatna wysyłka | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |
 | domywstylu.pl | Jeśli chcesz otrzymać bezpłatne rysunki szczegółowe tego projektu, wypełnij formularz. Rysunki zostaną przesłane na podany adres e-mail. | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |
 | domywstylu.pl | POBIERZ BEZPŁATNIE | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |
 | domywstylu.pl | Bądź pierwszą osobą, która zamówi kosztorys do projektu Malutki 12. Zadzwoń: 577 007 206 | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |
@@ -31,5 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domyzweranda.pl | Co dostajesz w cenie | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Pierwszy dom „na start" w cenie mieszkania. | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
 | domyzweranda.pl | Bezpłatne rozwiązania detali do pobrania - rysunki i modele gotowe do użycia w adaptacji i własnych projektach. Biblioteka stale rośnie, obecnie 1 detal. | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://domyzweranda.pl/projekty/uroczy-klasyczny-82) |
-| e-domy.pl | Rabat 10% | Obecna w zapisie · 27.12.2026 15:00<br>[Źródło](https://www.e-domy.pl/) |
-| e-domy.pl | SPRAWDŹ PROMOCJĘ | Obecna w zapisie · 27.12.2026 15:00<br>[Źródło](https://www.e-domy.pl/) |
+| e-domy.pl | Rabat 10% | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/) |

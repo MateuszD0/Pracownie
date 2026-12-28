@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domoweklimaty.pl | , których wielkość, nieskomplikowana forma i prostota konstrukcji dają możliwość ich realizacji stosunkowo niewielkim kosztem. Zaletą naszych projektów domów jest również porównywalność kosztorysów. Szacunkowe koszty budowy domu można porównać w odniesieniu do różnych projektów lub w obrębie jednej koncepcji, ale przy korzystaniu z różnych metod budowy. | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domoweklimaty.pl/) |
 | domoweklimaty.pl | Ponadto oferujemy atrakcyjny pakiet dodatków do projektu. Do każdego projektu dołączamy: | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domoweklimaty.pl/) |
 | domoweklimaty.pl | Ponadto oferujemy atrakcyjny pakiet | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domoweklimaty.pl/) |
 | domoweklimaty.pl | dodatków do projektu | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domoweklimaty.pl/) |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domywstylu.pl | Atrakcyjne PROMOCJE | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domywstylu.pl/) |
 | domywstylu.pl | Bezpłatna WYSYŁKA W 24H | Obecna w zapisie · 28.12.2026 13:27<br>[Źródło](https://www.domywstylu.pl/) |
 | domywstylu.pl | GRATIS ! | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |
-| domywstylu.pl | Bezpłatna wysyłka | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php) |

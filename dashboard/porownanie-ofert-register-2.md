@@ -10,18 +10,18 @@
 
 - **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„Promocja! Oszczędzasz 200 zł” · 28.12.2026 13:26<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 28.12.2026 21:23<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+
+- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 28.12.2026 21:23<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+
 - **domywstylu.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 28.12.2026 13:40<br>[Strona warunków](https://www.domywstylu.pl/promocje/promocja-na-projekty-domow-500/#page-main)
 
-- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 28.12.2026 13:29<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
+- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 28.12.2026 21:20<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
 
-- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 28 do 30 grudnia 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 28.12.2026 13:44<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 28.12.2026 21:23<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 28.12.2026 13:31<br>[Strona główna](https://planujdom.pl/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 28.12.2026 21:23<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **planujdom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 28.12.2026 13:31<br>[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 28.12.2026 21:23<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 28.12.2026 13:45<br>[Strona warunków](https://planujdom.pl/projekty-domow/?promocja=1)
-
-- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Projekty domów taniej o 300 zł, a z kodem SWIETA500 jeszcze o 500 zł 🔥” · 28.12.2026 13:34<br>[Strona główna](https://www.sej-pro.pl/#page)
-
-- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>Rabat · 500 zł<br>Zakres · ten projekt<br>„Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” · 28.12.2026 13:34<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 28.12.2026 21:23<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)

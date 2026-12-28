@@ -8,13 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| lipinscy.pl | Niezawodność i komfort w dobrej cenie. Sprawdź Promocję Roku 2026 Hörmann · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38212\_articles\_mainSection.jpeg | Obecna w zapisie · 28.12.2026 13:29<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Projekt miesiąca kwietnia w promocji 20% na lipinscy.pl · https://lipinscy.pl/upload/media/projects/33855/dcp406\_detal | Obecna w zapisie · 28.12.2026 13:29<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | Odkryj wiosenną promocję Hörmann na domki i skrzynie ogrodowe JUNO · https://lipinscy.pl/upload/media/articles/0001/39/thumb\_38206\_articles\_mainSection.jpeg | Obecna w zapisie · 28.12.2026 13:29<br>[Źródło](https://lipinscy.pl/) |
-| lipinscy.pl | WYCEŃ BEZPŁATNIE BUDOWĘ DOMU U WYKONAWCY | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| lipinscy.pl | Domy z kosztorysem | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
 | lipinscy.pl | Domy jednorodzinne z kosztorysem | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://lipinscy.pl/projekt/annecy/) |
-| machonarchitekci.pl | szacunkowy kosztorys budowy stan surowy otwarty : 175 000 stan deweloperski: 475 000 | Obecna w zapisie · 27.12.2026 15:02<br>[Źródło](https://machonarchitekci.pl/dom-na-zgloszenie-70m2/) |
+| machonarchitekci.pl | szacunkowy kosztorys budowy stan surowy otwarty : 175 000 stan deweloperski: 475 000 | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://machonarchitekci.pl/dom-na-zgloszenie-70m2/) |
 | mgprojekt.com.pl | Promocja w MGPROJEKT | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Serdecznie zapraszamy do skorzystania z Promocji w MG Projekt - Teraz wszystkie projekty domów można kupić w niższej cenie! | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/) |
 | mgprojekt.com.pl | Jako autorska pracownia architektoniczna możemy zagwarantować najniższe ceny projektów. Dodatkowo, do każdego zamówionego bezpośrednio projektu domu dołączamy bezpłatnie zestaw dodatków o wartości ponad 2000 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/) |
@@ -33,3 +28,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl | PAKIET KOSZTORYS INWESTORSKI | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet kominek z DGP 500 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | mgprojekt.com.pl | Pakiet rysunki w wersji elektronicznej ? 600 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet kosztorys inwestorski ? 600 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet ogrzewanie podłogowe ? 550 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet powietrzna pompa ciepła ? 750 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet wentylacja mechaniczna i kominek DGP ? 550 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet kotłownia na paliwo stałe ? 750 zł | Obecna w zapisie · 28.12.2026 13:30<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |

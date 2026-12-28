@@ -8,16 +8,14 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl | PROMOCJA - KOSZTORYS I PRZEDMIAR ROBÓT 149 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - DODATKOWY EGZ. PROJ. ARCH-BUD. 1 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ 69 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PROMOCJA - TABLICA I DZIENNIK BUDOWY 69 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET ENERGOOSZCZĘDNY 399 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - ARCHITEKTURA OGRODOWA 499 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA 499 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - SZAMBO SZCZELNE 349 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW 399 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
-| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA 349 zł + DODAJ | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - PAKIET DODATKÓW ZA 69ZŁ 69 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PROMOCJA - TABLICA I DZIENNIK BUDOWY 69 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET ENERGOOSZCZĘDNY 399 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - ARCHITEKTURA OGRODOWA 499 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - NOWOCZESNE OGRODZENIA 499 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - SZAMBO SZCZELNE 349 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA OCZYSZCZALNIA ŚCIEKÓW 399 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| e-domy.pl | PAKIET - PRZYDOMOWA RETENCJA 349 zł + DODAJ | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 | ecodomy.pl | PROMOCJE i NOWOŚCI | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://ecodomy.pl/) |
 | ecodomy.pl | POBIERZ PRZYKŁADOWY KOSZTORYS | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://ecodomy.pl/nasze-projekty/jednorodzinne/eco-53) |
 | ekoarchitekci.pl | wysyłka kurierem w cenie (Polska) | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://ekoarchitekci.pl/properties/eko-typowy-85/) |
@@ -32,4 +30,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | galeriadomow.pl | Projekty domów parterowych Projekty domów z poddaszem Najnowsze projekty domów Projekty małych domów Projekty domów tanich w budowie Projekty domów jednorodzinnych Popularne kolekcje Projekty domów w promocji Projekty domów energooszczędnych Projekty bliźniaków Projekty domów bez garażu Projekty domów z garażem Z dachem dwuspadowym Z dachem czterospadowym Projekty domów na wąską działkę Projekty… | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/) |
 | galeriadomow.pl | Projekty domów Co zawiera projekt Dodatki do projektu Zmiany w projekcie Projekty domów parterowych z garażem Projekty małych domów parterowych Projekty domów z poddaszem użytkowym i garażem Projekty małych domów z poddaszem | Obecna w zapisie · 18.11.2026 05:51 · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/) · [Źródło](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html) |
 | galeriadomow.pl | więcej o dodatkach » | Obecna w zapisie · 18.11.2026 05:51<br>[Źródło](https://www.galeriadomow.pl/projekty-domow/projekt-dom-przy-bukowej-14.html) |
-| gutarchitektura.pl | KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024) | Obecna w zapisie · 27.12.2026 15:01<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
+| gutarchitektura.pl | KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024) | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://www.gutarchitektura.pl/produkt/projekt-czarna-stodola/) |
+| hbstudio.pl | Kosztorysy i materiały do pobrania | Obecna w zapisie · 28.12.2026 21:20<br>[Źródło](https://hbstudio.pl/projekt/groszek-dach-dwuspadowy/) |
+| hexagreen.pl | Dodatki funkcjonalne | Obecna w zapisie · 28.12.2026 13:28<br>[Źródło](https://hexagreen.pl/produkt/projekt-domu-dom-pasywny-hg-01-premium/) |

@@ -14,23 +14,19 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 ## Strona główna
 
-[Otwórz stronę źródłową](https://www.modernhouse-projekty.pl/)
+[Otwórz stronę źródłową](https://modernhouse-projekty.pl/)
 
-**Odczyty:** brak odczytu → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 28.12.2026 21:20 (czas polski).
 
-**Brak odczytu**
-
-Powód braku odczytu: Strona nadal czeka na weryfikację żądania.
+**Luka 15 dni · brak porównania z wczoraj**
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://modernhouse-projekty.pl/projekt/newhouse-761/)
 
-**Odczyty:** 13.12.2026 14:57 → brak odczytu (czas polski).
+**Odczyty:** 13.12.2026 14:57 → 28.12.2026 21:20 (czas polski).
 
-**Brak odczytu**
+**Luka 15 dni · brak porównania z wczoraj**
 
-Powód braku odczytu: Strona nadal czeka na weryfikację żądania.
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t201926.896253-0000-b7239271-porownanie.html)
 

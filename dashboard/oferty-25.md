@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| teaprojekt.pl | Szczegóły : Kosztorys inwestorski domu z zestawieniem niezbędnych materiałów dla opcji Standard i EKO | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | teaprojekt.pl | Jak szybko otrzymam projekt i czy mogę zamówić kosztorys? | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | teaprojekt.pl | bezpłatna zgoda na zmiany zmiany w projekcie &gt;&gt; | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://teaprojekt.pl/gotowe-projekty-domow/projekt-domu-ar-22-p/) |
 | uarchitekta.pl | Będziemy informować o nowych projektach, promocjach i aktualnościach | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://www.uarchitekta.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | zbudujsamdom.pl | Cena całego pakietu | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | ZOBACZ PAKIET PRO → | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://www.zbudujsamdom.pl/) |
 | zbudujsamdom.pl | Pakiet PRO – dom 70 m2 | Obecna w zapisie · 28.12.2026 13:35 · 28.12.2026 13:35<br>[Źródło](https://www.zbudujsamdom.pl/) · [Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |
+| zbudujsamdom.pl | Projekt domu 70 m² bez pozwolenia + instrukcja budowy domu krok po kroku – Pakiet PRO | Obecna w zapisie · 28.12.2026 13:35<br>[Źródło](https://www.zbudujsamdom.pl/produkt/projekt-domu-70m2-bez-pozwolenia-instrukcja-budowy/) |

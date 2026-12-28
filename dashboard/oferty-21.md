@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyka.pl | W PROMOCJI | Obecna w zapisie · 28.12.2026 13:33<br>[Źródło](https://projektyka.pl/) |
 | projektyka.pl | Pakiet szamba szczelnego | Obecna w zapisie · 28.12.2026 13:33<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Kosztorys inwestorski | Obecna w zapisie · 28.12.2026 13:33<br>[Źródło](https://projektyka.pl/projekty/ka288) |
 | projektyka.pl | Dziennik budowy 1,- Tablica budowy 1,- Projekt wentylacji mechanicznej 1200,- Projekt pompy ciepła 800,- Kotłownia na paliwo stałe 550,- Pakiet szamba szczelnego 300,- Przydomowa oczyszczalnia ścieków 500,- Kosztorys inwestorski 550,- Dodatkowy papierowy egzemplarz projektu 600,- | Obecna w zapisie · 28.12.2026 13:33<br>[Źródło](https://projektyka.pl/projekty/ka288) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | W cenie projektu | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | 3 egzemplarze projektu, bezpłatna zgoda na zmiany, darmowa dostawa; przy zamówieniu na stronie pakiet extra dodatków | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | pakiet extra dodatków | Obecna w zapisie · 28.12.2026 13:34 · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) · [Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| sej-pro.pl | Dłonie przykładające skalówkę do wydruku rzutu domu, na pierwszym planie biały kalkulator na ciemnym blacie · https://www.sej-pro.pl/wp-content/uploads/2026/12/kosztorys-budowy-domu-370x380.webp | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |

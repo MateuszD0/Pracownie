@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| dobredomy.pl | Przygotowanie projektu na zamówienie jest znacznie droższe niż zakup projektu dostępnego od ręki. Ceny tych drugich mieszczą się w przedziale 4-5 tys. złotych. Często też możesz zamówić projekty w promocyjnych cenach. W pracowni projektowej Dobre Domy rabaty mogą sięgać nawet 300 złotych! Natomiast koszt projektu na zamówienie jest trudny do wskazania. Architekci często wyceniają projekt na podst… | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/) |
 | dobredomy.pl | Za wyborem gotowych projektów domów przemawiają nie tylko cena i czas realizacji, ale też szybkie poznanie orientacyjnych kosztów i kształtu bryły domu. W przeciwieństwie do projektów na zamówienie gotowe realizacje możesz przejrzeć od razu, jeszcze zanim podejmiesz decyzje o zakupie. To pomoże Ci zaplanować swój budżet i przygotować wstępny kosztorys materiałów, a także zarys harmonogramu prac.… | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/) |
 | dobredomy.pl | Projekty domów z kosztorysem – czego możesz się dzięki nim dowiedzieć? | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/) |
 | dobredomy.pl | Na stronie oferujemy projekty domów z orientacyjnym kosztorysem. Sprawdź sam, które z nich mają podany orientacyjny koszt. Dzięki temu będziesz wiedział, jakie koszty budowy domu możesz ponieść i ile środków finansowych potrzebujesz, aby zrealizować swoją inwestycję. | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/) |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | dobredomy.pl | - pakiet rozwiązań energooszczędnych | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/projekt/jantarVII/) |
 | dobredomy.pl | (dotyczy projektów, do których kosztorys został opracowany) | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/projekt/jantarVII/) |
 | dobredomy.pl | Bezpłatne konsultacje z architektem - 0 zł | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/projekt/jantarVII/) |
-| dobredomy.pl | Bezpłatna wysyłka - 0 zł | Obecna w zapisie · 28.12.2026 13:26<br>[Źródło](https://www.dobredomy.pl/projekt/jantarVII/) |

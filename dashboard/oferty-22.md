@@ -8,7 +8,6 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl | Dłonie przykładające skalówkę do wydruku rzutu domu, na pierwszym planie biały kalkulator na ciemnym blacie · https://www.sej-pro.pl/wp-content/uploads/2026/12/kosztorys-budowy-domu-370x380.webp | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | Pakiet extra dodatków o wartości 4100 zł | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | W cenie projektu 3 egzemplarze projektu, bezpłatna zgoda na zmiany, darmowa dostawa; przy zamówieniu na stronie pakiet extra dodatków | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/) |
 | sej-pro.pl | Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥 | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
@@ -32,4 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl | Galeria Rzuty Koszty budowy Parametry W cenie Opis projektu Pytania Forum | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | W cenie | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
 | sej-pro.pl | Zamów bezpłatną analizę +48 577 667 541 | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
-| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 28.12.2026 21:21<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 28.12.2026 21:21<br>[Źródło](https://skahus.pl/) |

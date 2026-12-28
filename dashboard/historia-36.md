@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dostosować projekt do własnych potrzeb. Poniż…” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Sprawdzono w serwisie |
-| hbstudio.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Do sprawdzenia |
-| eg-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
-| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty w promocji »”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
-| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
-| dominanta.pl · 2026-12-02 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł” → „Nowość domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł” | Sprawdzono w serwisie |
-| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5150,00 zł” → „Nowość domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł” | Sprawdzono w serwisie |
-| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 1 w6 127.65 m2 4 3 0 6150,00 zł 5150,00 zł” → „Nowość Tylko u Autora domidea 1 w6 127.65 m2 4 3 0 6150,00 zł” | Sprawdzono w serwisie |
-| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 103 243.09 m2 7 3 2 12177,00 zł 11177,00 zł” → „Nowość Tylko u Autora domidea 103 243.09 m2 7 3 2 12177,00 zł” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Agawa B-ZBL - nowy projekt domu!”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-02 | Pojawił się komunikat: „Abora - parterówka na lata”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Funkcjonalny bliźniak z płaskim dachem.”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-02 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| dobredomy.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –1000 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| dobredomy.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| archstodola.pl · 2026-12-02 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| zbudujsamdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Gotowe projekty, instrukcje budowy i praktyczne materiały dla osób, które chcą budować samodzielnie.”. | Potwierdzono ponownym odczytem |
-| zbudujsamdom.pl · 2026-12-01 | Pojawił się komunikat: „Zbuduj sam dom. Pokażemy Ci, jak.”. | Potwierdzono ponownym odczytem |
+| domenadom.pl · 2026-12-04 | „Domena 171 C5NOWOŚĆ” → „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| dom-projekt.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-04 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-04 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „LENS 2 C projekt domu mieszkalnego”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-03 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |

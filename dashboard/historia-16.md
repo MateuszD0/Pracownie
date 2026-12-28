@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| lipinscy.pl · 2026-12-18 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” → „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” | Sprawdzono w serwisie |
-| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „Do końca promocji”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-18 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „2 Lokalizacja wjazdu”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapisz się”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
-| dompp.pl · 2026-12-18 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Do sprawdzenia |
-| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| studioatrium.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.”. W sprawdzonym serwisie znaleziono również: „RABAT 555” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Czy dom Idealny M3 jest energooszczędny? Tak, projekt Idealny M3 został zaprojektowany z myślą o maksymalnej energooszczędności. W cenie pr…”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z garażem dwustanowiskowym o powierzchni 130 metrów kwadratowych – czy to rozwiązanie dla Ciebie?”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| dominanta.pl · 2026-12-20 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| domato.pl · 2026-12-20 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-20 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| projektyka.pl · 2026-12-19 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 203”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-19 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 198”. | Zaobserwowana zmiana |

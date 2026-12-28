@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 war.6 z garażem - Pow. użytkowa 95,70m2 lub 92,10m2” → „Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 188” → „Projekt domu PLANUJDOM 180”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Autorski nadzór i zarządzanie budową”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Porozmawiaj z architektem →”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | „Od koncepcji, przez projekt budowlany, aż po wykonawczy” → „Od koncepcji po dokumentację budowlaną i wykonawczą”. | Potwierdzono ponownym odczytem |
-| kreatywnedomy.pl · 2026-12-08 | „Autorska kolekcja domów 2024” → „Autorska kolekcja domów 2027”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-08 | Nowy dodatek lub pakiet: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-08 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-12 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-12 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-12 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-12 | Pojawił się komunikat: „POWIADOM O PROMOCJI”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-12 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-12 | Pojawił się komunikat: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-12 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-12 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| dominanta.pl · 2026-12-12 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| archdom.pl · 2026-12-12 | W nowym zapisie nie ma komunikatu: „Z czego murować dom? Porównanie materiałów na ściany”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-09 | „uA441 Projekt domu z poddaszem i garażem dwustanowiskowym” → „uA441 – dom z poddaszem i garażem na dwa auta”. | Potwierdzono ponownym odczytem |
+| pollio.pl · 2026-12-09 | Pojawił się komunikat: „Budujemy domy wyłącznie według własnych projektów autorskich”. | Potwierdzono ponownym odczytem |
+| pollio.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Budujemy domy wyłącznie według własnych projektów autorskich Projekt X12. Ekskluzywny dom parterowy Kategoria Domy parterowe Gwarancja 10 lat na konstrukcję nośną”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-09 | „Projekt domu PLANUJDOM 177” → „Projekt domu PLANUJDOM 213”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-09 | „Projekt domu PLANUJDOM 170” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-09 | „Projekt domu PLANUJDOM 180” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-09 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 165”. | Zaobserwowana zmiana |
+| modernhouse-projekty.pl · 2026-12-09 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| modernhouse-projekty.pl · 2026-12-09 | „W WARUNKACH ZWROTU I WYMIANY” → „👉 W WARUNKACH ZWROTU I WYMIANY”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-09 | Pojawił się komunikat: „Dom miesiąca Ballina – w grudniu 20% taniej!”. | Potwierdzono ponownym odczytem |

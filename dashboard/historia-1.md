@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| studioatrium.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-27 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-27 | Zauważono etykietę: „Kosztorys”. | Do sprawdzenia |
-| ecodomy.pl · 2026-12-27 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-27 | „Stan deweloperski” → „Stan deweloperski od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan pod klucz” → „Stan pod klucz od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan surowy otwarty” → „Stan surowy otwarty od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan surowy zamknięty” → „Stan surowy zamknięty od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
-| dompp.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-12-27 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| archstodola.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-12-27 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archdom.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Stodoła Mini 2 BG Uni Plus EKO – Nowoczesny, energooszczędny dom z poddaszem dla wymagających”. | Potwierdzono ponownym odczytem |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „REALIZACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PRODUCENCI”. | Do sprawdzenia |
+| zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „RABAT 555” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026”. W sprawdzonym serwisie znaleziono również: „POWIADOM O DODATKOWEJ PROMOCJI” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FAQ”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FORUM”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PRODUCENCI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „WIZUALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-28 | „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” → „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-28 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja kończy się: 30.12.2026” | Sprawdzono w serwisie |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-28 | Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 167”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 177”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |

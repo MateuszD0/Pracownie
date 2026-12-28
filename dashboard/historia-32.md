@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| alexanderstudio.pl · 2026-12-05 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
-| alexanderstudio.pl · 2026-12-05 | Nowa promocja w komunikacji: „Promocja od 2026-12-04, koniec za:” | Sprawdzono w serwisie |
-| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja kończy się: 10.12.2026” | Sprawdzono w serwisie |
-| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| pro-arte.pl · 2026-12-04 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
-| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Przestronna strefa dzienna • Antresola”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Następne promocje”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-04 | Nowa promocja w komunikacji: „AKTUALNE PROMOCJE” | Sprawdzono w serwisie |
-| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Reprezentacyjny dom dla całej rodziny”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-04 | Pojawił się komunikat: „Poprzednie promocje”. | Zaobserwowana zmiana |
-| opprojekt.com.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Nowość w naszej bazie: Poznaj projekt Grala – elegancki dom z poddaszem użytkowym i garażem! 30 października 2026 Szukasz domu z poddaszem, który połączy tradycyjny urok z nowocze…”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| modernhouse-projekty.pl · 2026-12-04 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” | Sprawdzono w serwisie |
-| kbprojekt.pl · 2026-12-04 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| horyzont.com · 2026-12-04 | Pojawił się komunikat: „Dodatki z rabatem 50%”. | Zaobserwowana zmiana |
-| horyzont.com · 2026-12-04 | Zmiana komunikatu oferty: „Dodatki do projektu” → „Dodatki z rabatem 50%” | Sprawdzono w serwisie |
-| horyzont.com · 2026-12-04 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o współpracy B2B”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| mgprojekt.com.pl · 2026-12-05 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „Barlow” → „"HZ Barlow"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „"Barlow Condensed"” → „"HZ Barlow Condensed"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | „"Barlow Semi Condensed"” → „"HZ Barlow Semi Condensed"”. | Zaobserwowana zmiana |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Parametry”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Termoizolacja”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |

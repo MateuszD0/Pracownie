@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Budujesz dom i zastanawiasz się, jakie źródło ciepła wybrać? Po zmianach w kwietniu 2022 roku w sposobie rozliczania prosumentów spadła opłacalność instalacji fotowoltaicznych, a…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dodatkowe cechy”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Szczerze polecam!Projekt w 100 procentach stworzony pode mnie. Pan Michał przedstawił swoje pomysły, które były jak najbardziej profesjonalne, ale projekt stworzony idealne tak ja…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla pary lub rodziny z jednym albo dwojgiem dzieci, która chce mieszkać na jednym poziomie. To także dobry wybór dla osób, które mają długą i wąską działkę albo zamieniają większy…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Są też dwie łazienki, jedna z wanną i jedna z prysznicem, oraz pomieszczenie gospodarcze na pralkę, suszarkę i urządzenia grzewcze. Nad częścią sypialną jest strych ze składanymi…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| ecodomy.pl · 2026-12-23 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| dompp.pl · 2026-12-24 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Budynek piętrowy do zabudowy bliźniaczej.”. | Potwierdzono ponownym odczytem |
+| archiportal.pl · 2026-12-24 | Pojawił się komunikat: „Powiększona wersja projektu Tania 5 B Paliwo stałe.”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”. | Potwierdzono ponownym odczytem |
+| uarchitekta.pl · 2026-12-23 | Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-23 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 22.12.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |

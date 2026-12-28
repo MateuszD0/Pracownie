@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z użytkowym poddaszem, wysokim salonem i dużymi przeszkleniami – projekt domu pełen światła, przestrzeni i wyjątkowego klimatu”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „05. Ile kosztuje budowa domu Idealny M3?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „03. Czy projekt Idealny M3 posiada otwartą strefę dzienną?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „08. Czy dom jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „06. Czy projekt Idealny M3 nadaje się na wąską działkę?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „01. Czy projekt Idealny M3 sprawdzi się dla rodziny 2+2?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „01. Czym różni się Idealny M3 od Idealnego 1?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „04. Czy w projekcie Idealny M3 przewidziano miejsce do pracy zdalnej?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Dwukondygnacyjny salon i przestronna strefa dzienna”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Prywatna strefa rodzinna na poddaszu”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-17 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-17 | „Krystian Derek 2026-12-15 \[licznik\]” → „Krzysiek Mróz 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Laura Koniak 2026-12-15 \[licznik\]” → „Zuzanna Natysiak 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Roman Krych 2026-12-15 \[licznik\]” → „Justyna Mazurek 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-17 | „Aleksandra Nastawna 2026-12-15 \[licznik\]” → „Anna Nejman 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dwa budynki letniskowe w Istebnej”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „FarmHouse One \| 2026 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CORTEN STEEL VILLA by Machoń Architekci #architecturehunter #architecturelover #architekture”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | Pojawił się komunikat: „MACHOŃ ARCHITEKCI PROJEKTY GOTOWE I INDYWIDUALNE”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-18 | „15 970 zł z VAT” → „15 570 zł z VAT 15 970 zł”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-18 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW NA ZGŁOSZENIE DO 70 M P.Z.” → „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” | Sprawdzono w serwisie |
+| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-18 | Zauważono etykietę: „Do końca promocji”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-18 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „2 Lokalizacja wjazdu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapisz się”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
+| dompp.pl · 2026-12-18 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Do sprawdzenia |
+| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
+| dobredomy.pl · 2026-12-18 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-18 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
-| ecodomy.pl · 2026-12-16 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-16 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| dompp.pl · 2026-12-16 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz, jak nasze projekty powstają naprawdę”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie realizacje →”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | Pojawił się komunikat: „ZOBACZ CENY BUDOWY DOMÓW →”. | Potwierdzono ponownym odczytem |
-| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz dziennik budowy →”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-13 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| kreodom.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Parametry”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Technologia”. | Do sprawdzenia |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dwa budynki letniskowe w Istebnej”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „FarmHouse One \| 2026 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CORTEN STEEL VILLA by Machoń Architekci #architecturehunter #architecturelover #architekture”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „HEXA HOUSE - architecture - by MACHOŃ ARCHITEKCI - best wooden small house -hexagonal - modern cabin”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | „Baltic – odbicie lustrzane” → „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CHRISTMAS \| HAPPY NEW YEAR 2023 \| życzenia świąteczne od pracowni Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „SZYBY HARTOWANE – POZNAJ ICH WŁAŚCIWOŚCI I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-17 | Pojawił się komunikat: „JAK DOBRAĆ SZKLANY DASZEK NAD WEJŚCIE DO DOMU?”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
+| homekoncept.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „2 Lokalizacja wjazdu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „Zapisz się”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-17 | Pojawił się komunikat: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |

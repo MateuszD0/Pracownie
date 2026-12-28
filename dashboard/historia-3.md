@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| zbudujsamdom.pl · 2026-12-25 | Pojawił się komunikat: „🏠 Naucz się budowy domu samemu – sprawdź teraz →”. | Potwierdzono ponownym odczytem |
-| zbudujsamdom.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-25 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| opprojekt.com.pl · 2026-12-25 | Pojawił się komunikat: „Nowość w naszej bazie: Projekt Dalia – w wyjątkowej, świąteczno-zimowej odsłonie! 25 grudnia 2026 Poznaj nasz nowy dom parterowy w zimowej odsłonie.... Czytaj więcej”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Studio – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Wnętrze domu w Piwnicznej-Zdrój”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-25 | Pojawił się komunikat: „Diablak 3.0 Lustrzane odbicie”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-25 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-25 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-25 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| alexanderstudio.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja od 2026-12-28, koniec za:” | Sprawdzono w serwisie |
+| alexanderstudio.pl · 2026-12-28 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-27 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-27 | Zauważono etykietę: „Kosztorys”. | Do sprawdzenia |
+| ecodomy.pl · 2026-12-27 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-27 | „Stan deweloperski” → „Stan deweloperski od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan pod klucz” → „Stan pod klucz od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan surowy otwarty” → „Stan surowy otwarty od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan surowy zamknięty” → „Stan surowy zamknięty od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
+| dompp.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-27 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |

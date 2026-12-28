@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Nowe Warunki Techniczne przynoszą istotne zmiany w”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway #HexaGree”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
-| e-domy.pl · 2026-12-07 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-07 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| domy21.pl · 2026-12-07 | „Minimalne wymiary działki: 16,22 x 36,74 m” → „Minimalne wymiary działki: 16,22 x 28,94 m”. | Potwierdzono ponownym odczytem |
-| domy21.pl · 2026-12-07 | „Powierzchnia użytkowa: 120,34 m2” → „Powierzchnia użytkowa: 112,31 m2”. | Potwierdzono ponownym odczytem |
-| dompasja.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „UTWÓRZ KONTO”. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-07 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| archstodola.pl · 2026-12-07 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archipelag.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Katalog "Projekty domów parterowych i z poddaszem użytkowym" - zobacz online”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-07 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-07 | Nowa promocja w komunikacji: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł” | Sprawdzono w serwisie |
-| archi-projekt.com.pl · 2026-12-07 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” | Sprawdzono w serwisie |
-| projektydomowzbali.pl · 2026-12-06 | Nie odnotowano wcześniejszego komunikatu: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowa…”. Prawdopodobnie zakończono promocję w tym miejscu: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Do sprawdzenia |
-| projektdomudo100m2.pl · 2026-12-06 | Pojawił się komunikat: „Zbudujemy dla Ciebie dom RNS100C”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-08 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-08 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-12-08 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| postawdom24.pl · 2026-12-08 | „Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”. | Zaobserwowana zmiana |
+| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 - Pow. użytkowa 72,40m2” → „Projekt domu BW-49 wariant 8 - Pow. użytkowa 99,10”. | Zaobserwowana zmiana |
+| postawdom24.pl · 2026-12-08 | „Projekt domu BW-49 war.6 z garażem lub bez - Pow. użytkowa 106,60 m2” → „Projekt domu BW-39 wariant 4 - Pow. użytkowa 85,20m2”. | Zaobserwowana zmiana |
+| postawdom24.pl · 2026-12-08 | „Projekt domu BW-39 war.6 z garażem - Pow. użytkowa 95,70m2 lub 92,10m2” → „Projekt domu BW-49 war.3 z garażem lub bez - Pow. użytkowa 106,60 m2”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 188” → „Projekt domu PLANUJDOM 180”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Autorski nadzór i zarządzanie budową”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Porozmawiaj z architektem →”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-08 | „Od koncepcji, przez projekt budowlany, aż po wykonawczy” → „Od koncepcji po dokumentację budowlaną i wykonawczą”. | Potwierdzono ponownym odczytem |
+| kreatywnedomy.pl · 2026-12-08 | „Autorska kolekcja domów 2024” → „Autorska kolekcja domów 2027”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-08 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| hbstudio.pl · 2026-12-08 | Nowy dodatek lub pakiet: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |

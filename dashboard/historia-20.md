@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| dominanta.pl · 2026-12-17 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-17 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-12-17 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archeton.pl · 2026-12-17 | „695 210 497 pon.-pt. 8-21 sob.-niedz. 9-17” → „12 295 05 86 pon.-pt. 8-21 sob.-niedz. 9-17”. | Potwierdzono ponownym odczytem |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| projektstodola.pl · 2026-12-16 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „wnętrze Casa – Cubo de Rubik”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Willa 8 -Jawczyce pod Warszawą”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-16 | Pojawił się komunikat: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Mniejsza alternatywa dla bestsellerowego Idealnego 1”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Nie odnotowano wcześniejszego komunikatu: „Projekt energooszczędny z rekuperacją w standardzie i szeroką opcją dodatków poprawiających bilans energetyczny.”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „07. Ile sypialni ma projekt Idealny M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „07. Ile sypialni ma projekt Idealny M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „04. Czy w projekcie Idealny M3 przewidziano miejsce do pracy zdalnej?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „03. Czy Idealny M3 może mieć cztery sypialnie?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła z użytkowym poddaszem, wysokim salonem i dużymi przeszkleniami – projekt domu pełen światła, przestrzeni i wyjątkowego klimatu”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „02. Jakie są minimalne wymiary działki pod budowę Idealnego M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „05. Ile kosztuje budowa domu Idealny M3?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „03. Czy projekt Idealny M3 posiada otwartą strefę dzienną?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „08. Czy dom jest energooszczędny?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „06. Czy projekt Idealny M3 nadaje się na wąską działkę?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „01. Czy projekt Idealny M3 sprawdzi się dla rodziny 2+2?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „01. Czym różni się Idealny M3 od Idealnego 1?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „04. Czy w projekcie Idealny M3 przewidziano miejsce do pracy zdalnej?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Dwukondygnacyjny salon i przestronna strefa dzienna”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „02. Co wyróżnia projekt domu Idealny M3 na tle innych projektów?”. | Potwierdzono ponownym odczytem |
+| projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „Prywatna strefa rodzinna na poddaszu”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
+| projektstodola.pl · 2026-12-17 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-17 | „Krystian Derek 2026-12-15 \[licznik\]” → „Krzysiek Mróz 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Laura Koniak 2026-12-15 \[licznik\]” → „Zuzanna Natysiak 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Roman Krych 2026-12-15 \[licznik\]” → „Justyna Mazurek 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-17 | „Aleksandra Nastawna 2026-12-15 \[licznik\]” → „Anna Nejman 2026-12-17 \[licznik\]”. | Potwierdzono ponownym odczytem |

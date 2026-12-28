@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-12-22 | Pojawił się komunikat: „nowoczesne stodoły z poddaszem”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-22 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| zbudujsamdom.pl · 2026-12-21 | Pojawił się komunikat: „💰 Odzyskuj pieniądze za zakupy online! Sprawdź LetyShops → (reklama)”. | Potwierdzono ponownym odczytem |
-| projektydomowzbali.pl · 2026-12-21 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 198” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 203” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-21 | „Projekt domu PLANUJDOM 166” → „Projekt domu PLANUJDOM 194”. | Zaobserwowana zmiana |
-| mgprojekt.com.pl · 2026-12-21 | „Anna Nejman 2026-12-17 \[licznik\]” → „Julia Kostrzewa 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-21 | „Justyna Mazurek 2026-12-17 \[licznik\]” → „Olka Sobczak 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-21 | „Zuzanna Natysiak 2026-12-17 \[licznik\]” → „Waldemar Witkowski 2026-12-21 \[licznik\]”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Spokojny czas, rodzinny gwar, ciepły dom”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Tej zimy spełnij marzenia”. | Potwierdzono ponownym odczytem |
+| dom-projekt.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
+| dom-projekt.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-23 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
+| archi-projekt.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA -350 zł”. W sprawdzonym serwisie znaleziono również: „Promocja 200 zł na zakupy w Empiku” | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-15, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
+| projektyka.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-22 | Pojawił się komunikat: „CZYM SĄ DOMY SZKIELETOWE I SKĄD WZIĄŁ SIĘ MIT O ICH NIETRWAŁOŚCI? FAKTY I MITY O DOMACH SZKIELETOWYCH”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-22 | Nowa promocja w komunikacji: „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |

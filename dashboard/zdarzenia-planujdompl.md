@@ -6,43 +6,15 @@
 
 [planujdom.pl — wszystkie odczyty](planujdompl.md)
 
-## Zdarzenie fec88ee1f6fe1020
+## Zdarzenie 0930138172a2ea2f
 
-**Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”.**
+**Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”**
 
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Warunki oferty · Warunki zakupu | Nie odnotowano w tym odczycie | <strong>\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/) |
-
-[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
-
-Liczba źródłowych obserwacji: 3. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 22.12.2026 13:13 | Po · 23.12.2026 15:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Ffec88ee1f6fe1020%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9E%5B%7B%27%40type%27%3A+%27OfferShippingDetails%27%2C+%27shippingDestination%27%3A+%5B%7B%27%40type%27%3A+%27DefinedRegion%27%2C+%27addressCountry%27%3A+%27PL%27%7D%5D%7D%5D%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Ffec88ee1f6fe1020%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9E%5B%7B%27%40type%27%3A+%27OfferShippingDetails%27%2C+%27shippingDestination%27%3A+%5B%7B%27%40type%27%3A+%27DefinedRegion%27%2C+%27addressCountry%27%3A+%27PL%27%7D%5D%7D%5D%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Ffec88ee1f6fe1020%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9E%5B%7B%27%40type%27%3A+%27OfferShippingDetails%27%2C+%27shippingDestination%27%3A+%5B%7B%27%40type%27%3A+%27DefinedRegion%27%2C+%27addressCountry%27%3A+%27PL%27%7D%5D%7D%5D%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie 23fa3fe167f0c968
-
-**Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy”**
-
-**Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
+**Sprawdzono w serwisie** · Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | <strong>WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://planujdom.pl/) |
+| Promocje i rabaty · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;</strong> | [Otwórz stronę](https://planujdom.pl/) |
 
 [Strona główna](https://planujdom.pl/) · [Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
 
@@ -50,43 +22,15 @@ Liczba źródłowych obserwacji: 4. Pełne zapisy pozostają w szczegółach pra
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 22.12.2026 13:13 | Po · 23.12.2026 15:26 |
+| Przed · 27.12.2026 15:02 | Po · 28.12.2026 13:31 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-14-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-10-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F23fa3fe167f0c968%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EGRATIS+Tablica+budowy%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F23fa3fe167f0c968%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EGRATIS+Tablica+budowy%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F23fa3fe167f0c968%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EGRATIS+Tablica+budowy%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie 2e8d46b208e15c70
-
-**„Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 175 | Projekt domu PLANUJDOM <strong>169</strong> | Projekt domu PLANUJDOM <strong>175</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
-
-[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 22.12.2026 13:13 | Po · 23.12.2026 15:26 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F2e8d46b208e15c70%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+169%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+175%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F2e8d46b208e15c70%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+169%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+175%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F2e8d46b208e15c70%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+169%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+175%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F0930138172a2ea2f%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F0930138172a2ea2f%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F0930138172a2ea2f%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EWSZYSTKIE+PROJEKTY+DOM%C3%93W+Z+RABATEM+-20%25+%C5%81ap+okazj%C4%99%21%21%21+Do+ko%C5%84ca+promocji%3A+%5Blicznik%5D+Zobacz+%3E%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2F%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 
@@ -106,27 +50,27 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 22.12.2026 13:13 | Po · 23.12.2026 15:26 |
+| Przed · 27.12.2026 15:03 | Po · 28.12.2026 13:31 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F3809281dd569cb63%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F3809281dd569cb63%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2F3809281dd569cb63%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F3809281dd569cb63%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F3809281dd569cb63%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F3809281dd569cb63%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+202%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+196%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 
-## Zdarzenie e65a69b4333ee992
+## Zdarzenie 62c52c59124daf6d
 
-**„Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”.**
+**„Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 167”.**
 
 **Zaobserwowana zmiana** · —
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 200 | Projekt domu PLANUJDOM <strong>194</strong> | Projekt domu PLANUJDOM <strong>200</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
+| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 167 | Projekt domu PLANUJDOM <strong>173</strong> | Projekt domu PLANUJDOM <strong>167</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
 
 [Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691)
 
@@ -134,15 +78,99 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 22.12.2026 13:13 | Po · 23.12.2026 15:26 |
+| Przed · 27.12.2026 15:03 | Po · 28.12.2026 13:31 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-dowod-15-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Fe65a69b4333ee992%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+194%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+200%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Fe65a69b4333ee992%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+194%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+200%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-23%2Fe65a69b4333ee992%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+194%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+200%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F62c52c59124daf6d%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+173%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+167%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F62c52c59124daf6d%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+173%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+167%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F62c52c59124daf6d%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+173%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+167%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+
+Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
+
+## Zdarzenie 65b1871a23497317
+
+**„Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 177”.**
+
+**Zaobserwowana zmiana** · —
+
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 177 | Projekt domu PLANUJDOM <strong>214</strong> | Projekt domu PLANUJDOM <strong>177</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
+
+[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691)
+
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 27.12.2026 15:03 | Po · 28.12.2026 13:31 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F65b1871a23497317%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+214%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+177%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F65b1871a23497317%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+214%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+177%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F65b1871a23497317%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+214%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+177%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+
+Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
+
+## Zdarzenie 6dc2ed6957780256
+
+**„Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 197”.**
+
+**Zaobserwowana zmiana** · —
+
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 197 | Projekt domu PLANUJDOM <strong>178</strong> | Projekt domu PLANUJDOM <strong>197</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
+
+[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691)
+
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 27.12.2026 15:03 | Po · 28.12.2026 13:31 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F6dc2ed6957780256%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+178%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+197%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F6dc2ed6957780256%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+178%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+197%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2F6dc2ed6957780256%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+178%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+197%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
+
+Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
+
+## Zdarzenie b808255b2570f78e
+
+**„Projekt domu PLANUJDOM 165” → „Projekt domu PLANUJDOM 212”.**
+
+**Zaobserwowana zmiana** · —
+
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Zmiany wyglądu · Widoczny nagłówek: Projekt domu PLANUJDOM 212 | Projekt domu PLANUJDOM <strong>165</strong> | Projekt domu PLANUJDOM <strong>212</strong> | [Otwórz stronę](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691) |
+
+[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/#product-4691)
+
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 27.12.2026 15:03 | Po · 28.12.2026 13:31 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-28/2026-12-28-2026-12-28t122511.956544-0000-0ccfa2f0-dowod-11-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2Fb808255b2570f78e%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+165%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+212%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2Fb808255b2570f78e%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+165%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+212%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-28%2Fb808255b2570f78e%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+planujdom.pl%0AZdarzenie%3A+%E2%80%9EProjekt+domu+PLANUJDOM+165%E2%80%9D+%E2%86%92+%E2%80%9EProjekt+domu+PLANUJDOM+212%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fplanujdom.pl%2Fprojekty-domow%2Fprojekt-domu-d-072%2F%23product-4691%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

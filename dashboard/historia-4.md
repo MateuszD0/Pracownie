@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-25 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| archstodola.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| zbudujsamdom.pl · 2026-12-24 | Pojawił się komunikat: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
-| zbudujsamdom.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „💰 Odzyskuj pieniądze za zakupy online! Sprawdź LetyShops → (reklama)”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-24 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| projektydomowzbali.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Kurtyna powietrzna w domu – zalety, wady i gotowe projekty”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-24 | Pojawił się komunikat: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-24 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| hbstudio.pl · 2026-12-24 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| archstodola.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archstodola.pl · 2026-12-27 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archdom.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Stodoła Mini 2 BG Uni Plus EKO – Nowoczesny, energooszczędny dom z poddaszem dla wymagających”. | Potwierdzono ponownym odczytem |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PRODUCENCI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „WIZUALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FORUM”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | Pojawił się komunikat: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FAQ”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-26 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-26 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Studio – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Wnętrze domu w Piwnicznej-Zdrój”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Diablak 3.0 Lustrzane odbicie”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-26 | Pojawił się komunikat: „ZADZWOŃ TERAZ”. | Do sprawdzenia |

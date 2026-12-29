@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 165” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-28 | Zmiana komunikatu oferty: „INSPIRACJE OPUSDOM” → „AKTUALNE PROMOCJE” | Sprawdzono w serwisie |
-| mtmstyl.com.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Co zawiera gotowy projekt domu i na czym polega adaptacja?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Nowy dodatek lub pakiet: „wysyłka kurierem w cenie (Polska)” | Sprawdzono w serwisie |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „adaptacja do działki osobno, w naszej pracowni od 6000 zł”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „eko Typowy 85cena projektu: 5500 zł”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowe projekty domów energooszczędnych”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowy projekt to kompletna dokumentacja domu, ale jeszcze nie Twojej budowy. Zanim trafi do urzędu, uprawniony projektant musi dopasować go do działki. To właśnie adaptacja.”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | „eko Typowy 85 pierwotny” → „eko Typowy 82a pierwotny”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-12-28 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „– u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „Promocyjne dodatki”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „SPRAWDŹ DODATKI”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| domoweklimaty.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła - parter”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026”. W sprawdzonym serwisie znaleziono również: „POWIADOM O DODATKOWEJ PROMOCJI” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FAQ”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FORUM”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „RABAT 555” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PRODUCENCI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „WIZUALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-28 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-28 | „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” → „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥”. | Potwierdzono ponownym odczytem |

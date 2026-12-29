@@ -14,8 +14,6 @@
 
 - **eg-domy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>5 949,00 zł → 5 699,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
-- **horyzont.com · współpracująca** · Obniżka ceny projektu<br>2026-12-22 · Współpracujące z nami<br>4 200,00 zł → 3 360,00 zł<br>[Źródło](https://horyzont.com/projekty-domow/erni-2)
-
 - **mgprojekt.com.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>6 890,00 zł → 5 512,00 zł<br>[Źródło](https://www.mgprojekt.com.pl/amber-5)
 
 - **planujdom.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-28 · Współpracujące z nami<br>2 960,00 zł → 2 368,00 zł<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
@@ -44,6 +42,8 @@
 
 - **postawdom24.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>3 570,00 zł brutto → 3 670,00 zł brutto<br>[Źródło](https://postawdom24.pl/pl/p/Projekt-domu-BW-36-wariant-18-bez-garazu-Pow.-uzytkowa-99%2C00m2/416)
 
+- **projektyka.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-29 · Współpracujące z nami<br>5 149,00 zł → 5 649,00 zł<br>[Źródło](https://projektyka.pl/projekty/ka288)
+
 - **projektyzwizja.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 729,00 zł → 6 740,00 zł<br>[Źródło](https://projektyzwizja.pl/projekty-domow/193,idealny-m3)
 
 - **sej-pro.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 397,00 zł brutto → 5 697,00 zł brutto<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
@@ -52,9 +52,13 @@
 
 - **mtmstyl.com.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Niewspółpracujące z nami<br>5 799,00 zł → 6 149,00 zł<br>[Źródło](http://www.mtmstyl.com.pl/projekt-domu-malutki_12.php)
 
+- **nowoczesne-projektydomow.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-29 · Niewspółpracujące z nami<br>4 500,00 zł netto + VAT → 6 000,00 zł netto + VAT<br>[Źródło](http://www.nowoczesne-projektydomow.pl/projekty,10,0,223)
+
 - **studioatrium.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-28 · Niewspółpracujące z nami<br>3 844,00 zł → 4 399,00 zł<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html)
 
 - **homekoncept.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-17 · Współpracujące z nami<br>13 990,00 zł → 13 490,00 zł<br>[Źródło](https://homekoncept.com.pl/produkt/homekoncept-149-b2/)
+
+- **horyzont.com · współpracująca** · Obniżka ceny projektu<br>2026-12-22 · Współpracujące z nami<br>4 200,00 zł → 3 360,00 zł<br>[Źródło](https://horyzont.com/projekty-domow/erni-2)
 
 - **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
 

@@ -8,7 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 28.12.2026 21:21<br>[Źródło](https://skahus.pl/) |
+| sej-pro.pl | Zamów bezpłatną analizę +48 577 667 541 | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://www.sej-pro.pl/projekt/sej-pro-016-energo/) |
+| skahus.pl | Nabywca projektu domu z oznaczeniem ,,Koncepcja” może skorzystać z rabatu -30%. | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Bezpłatna analiza mpzp/wz dla działki pod nasz projekt domu szkieletowego | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
+| skahus.pl | Bezpłatny, uproszczony kosztorys dla naszego projektu domu szkieletowego | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://skahus.pl/) |
 | slonecznedomy.pl | FOTOGRAFUJ POSZCZEGÓLNE ETAPY BUDOWY I OTRZYMAJ 10% RABATU | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | możesz skorzystać z wielu atrakcyjnych promocji. | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/) |
 | slonecznedomy.pl | Dodatki do projektów | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/) |
@@ -28,8 +31,5 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | slonecznedomy.pl | Rabat na kocioł gazowy | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | Kosztorys uproszczony | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
 | slonecznedomy.pl | W projekcie zaprojektowano wentylację grawitacyjną. Możliwość zmiany na wentylację mechaniczną z rekuperatorem po zakupie dodatku do projektu (patrz dodatki do projektu). | Obecna w zapisie · 27.12.2026 15:04<br>[Źródło](https://www.slonecznedomy.pl/projekty/sava-b) |
-| sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://sprytnaoaza.pl/) |
-| sprytnaoaza.pl | Ulotka z dedykowaną promocją TYLKO dla tych, którzy zakupili projekt i będą budować się z DPE | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://sprytnaoaza.pl/products/projekt-sprytna-oaza) |
-| studioatrium.pl | Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł. | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.studioatrium.pl/) |
-| studioatrium.pl | Zarejestruj się i korzystaj z dogodnych narzędzi wszędzie gdzie jesteś. Będziemy także zawiadamiać Cię o rabatach i promocjach. Dodatkowo otrzymujesz od nas 100 zł na zakup projektu domu. | Obecna w zapisie · 28.12.2026 13:34<br>[Źródło](https://www.studioatrium.pl/) |
+| sprytnaoaza.pl | Sprytny projekt: Dom w cenie mieszkania | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://sprytnaoaza.pl/) |
+| sprytnaoaza.pl | Samodzielnie doświadczyliśmy całego procesu: od załatwiania pozwoleń po sprzątanie po parapetówce. Dzielimy się naszymi przygodami w serii filmów „Dom w cenie mieszkania” na kanale YouTube, pokazując każdy etap realizacji projektu. | Obecna w zapisie · 29.12.2026 15:03<br>[Źródło](https://sprytnaoaza.pl/) |

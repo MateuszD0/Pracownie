@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PRODUCENCI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „WIZUALIZACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FORUM”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | Pojawił się komunikat: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FAQ”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PLIKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-26 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-26 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
-| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Studio – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Wnętrze domu w Piwnicznej-Zdrój”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Diablak 3.0 Lustrzane odbicie”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Gwarancja ponadczasowego piękna”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-26 | Pojawił się komunikat: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
-| dominanta.pl · 2026-12-26 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-26 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| domato.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-26 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-12-26 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
+| alexanderstudio.pl · 2026-12-28 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| alexanderstudio.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja od 2026-12-28, koniec za:” | Sprawdzono w serwisie |
+| studioatrium.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-27 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-27 | Zauważono etykietę: „Kosztorys”. | Do sprawdzenia |
+| ecodomy.pl · 2026-12-27 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-27 | „Stan deweloperski” → „Stan deweloperski od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan pod klucz” → „Stan pod klucz od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan surowy otwarty” → „Stan surowy otwarty od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | „Stan surowy zamknięty” → „Stan surowy zamknięty od”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |

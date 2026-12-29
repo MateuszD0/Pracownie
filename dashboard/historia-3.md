@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| dominanta.pl · 2026-12-28 | Pojawił się komunikat: „Новинка: Gates of Olympus 1000: скачать приложение на смартфон или ПК”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-28 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| domato.pl · 2026-12-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-28 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-28 | Nowa promocja w komunikacji: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł” | Sprawdzono w serwisie |
-| archi-projekt.com.pl · 2026-12-28 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-12-28 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| alexanderstudio.pl · 2026-12-28 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja kończy się: 30.12.2026” | Sprawdzono w serwisie |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
+| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-28 | Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 167”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 177”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 165” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-28 | Zmiana komunikatu oferty: „INSPIRACJE OPUSDOM” → „AKTUALNE PROMOCJE” | Sprawdzono w serwisie |
+| mtmstyl.com.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Co zawiera gotowy projekt domu i na czym polega adaptacja?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | Nowy dodatek lub pakiet: „wysyłka kurierem w cenie (Polska)” | Sprawdzono w serwisie |
+| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „adaptacja do działki osobno, w naszej pracowni od 6000 zł”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „eko Typowy 85cena projektu: 5500 zł”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowe projekty domów energooszczędnych”. | Potwierdzono ponownym odczytem |

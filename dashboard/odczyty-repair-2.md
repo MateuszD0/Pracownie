@@ -1,6 +1,6 @@
 <!-- pracownie-monitor:v1 -->
 
-# Odczyty do ponowienia lub sprawdzenia · 2026-12-28
+# Odczyty do ponowienia lub sprawdzenia · 2026-12-29
 
 [← Odprawa dnia](../DASHBOARD.md)
 
@@ -8,6 +8,7 @@
 | --- | --- | --- |
 | [modernhouse-projekty.pl](modernhouse-projektypl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [projektymalachit.pl](projektymalachitpl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
-| [projektymalachit.pl](projektymalachitpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl; Wykryto niezaładowane obrazy; porównanie wizualne może być niepełne. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [projektymalachit.pl](projektymalachitpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [slonecznedomy.pl](slonecznedomypl.md#strona-główna)<br>Strona główna | **Błąd certyfikatu HTTPS**<br>Witryna ma nieprawidłowy certyfikat dla tego adresu. | Ponowić po poprawieniu certyfikatu lub potwierdzić oficjalny adres z działającym HTTPS. |
 | [slonecznedomy.pl](slonecznedomypl.md#karta-projektu)<br>Karta projektu | **Błąd certyfikatu HTTPS**<br>Witryna ma nieprawidłowy certyfikat dla tego adresu. | Ponowić po poprawieniu certyfikatu lub potwierdzić oficjalny adres z działającym HTTPS. |
+| [tipitom.space](tipitomspace.md#karta-projektu)<br>Karta projektu | **Błąd serwera pracowni**<br>Przejściowy błąd HTTP 503 | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |

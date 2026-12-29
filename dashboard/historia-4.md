@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| alexanderstudio.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja od 2026-12-28, koniec za:” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-27 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-27 | Zauważono etykietę: „Kosztorys”. | Do sprawdzenia |
-| ecodomy.pl · 2026-12-27 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-27 | „Stan deweloperski” → „Stan deweloperski od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan pod klucz” → „Stan pod klucz od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan surowy otwarty” → „Stan surowy otwarty od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „ZADZWOŃ TERAZ”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | „Stan surowy zamknięty” → „Stan surowy zamknięty od”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Ile kosztuje budowa tego domu?”. | Do sprawdzenia |
-| dompp.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-12-27 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| archstodola.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-12-27 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archdom.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Stodoła Mini 2 BG Uni Plus EKO – Nowoczesny, energooszczędny dom z poddaszem dla wymagających”. | Potwierdzono ponownym odczytem |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „REALIZACJE”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowy projekt to kompletna dokumentacja domu, ale jeszcze nie Twojej budowy. Zanim trafi do urzędu, uprawniony projektant musi dopasować go do działki. To właśnie adaptacja.”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-28 | „eko Typowy 85 pierwotny” → „eko Typowy 82a pierwotny”. | Potwierdzono ponownym odczytem |
+| eg-domy.pl · 2026-12-28 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „SPRAWDŹ DODATKI”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „– u nas kupujesz bez pośredników i i zyskujesz dodatki w promocyjnej cenie”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „Promocyjne dodatki”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| domywstylu.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
+| dominanta.pl · 2026-12-28 | Pojawił się komunikat: „Новинка: Gates of Olympus 1000: скачать приложение на смартфон или ПК”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-28 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| domato.pl · 2026-12-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
+| dom-projekt.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
+| archstodola.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archiportal.pl · 2026-12-28 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| archi-projekt.com.pl · 2026-12-28 | Nowa promocja w komunikacji: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł” | Sprawdzono w serwisie |
+| archi-projekt.com.pl · 2026-12-28 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-28 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
+| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |

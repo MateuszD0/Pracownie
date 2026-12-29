@@ -4,13 +4,13 @@
 
 **2026-12-28 → 2026-12-29** · strona główna i ta sama karta projektu.
 
-**Porównano obie strony: 92/112 pracowni.** · [Braki porównania (20)](#braki-porównania)
+**Porównano obie strony: 93/112 pracowni.** · [Braki porównania (19)](#braki-porównania)
 
-Odczyty **14:58–15:04** czasu polskiego · pełne **187** · częściowe **12** · bez odczytu **25**
+Odczyty **14:58–18:32** czasu polskiego · pełne **188** · częściowe **12** · bez odczytu **24**
 
 ## Najważniejsze zmiany dnia
 
-Obniżki **0** · podwyżki **2** · porównane ceny **67/112 projektów**.
+Obniżki **0** · podwyżki **2** · porównane ceny **68/112 projektów**.
 
 - **Podwyżka o 33,33%** · **nowoczesne-projektydomow.pl** · niewspółpracująca<br>B640<br>Wczoraj 4 500,00 zł netto + VAT → **dziś 6 000,00 zł netto + VAT**<br>[Otwórz kartę projektu](http://www.nowoczesne-projektydomow.pl/projekty,10,0,223)
 
@@ -25,11 +25,11 @@ W porównanych odczytach brak zweryfikowanej zmiany komunikatu z kodem, konkretn
 
 <!-- delivery:2026-12-29 -->Planowany start skanu: 09:00 · Pierwsza publikacja: 15:28 · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
 
-Dzisiejsze odczyty: 199/224 stron (w tym częściowe: 12). Bez odczytu: 25. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
+Dzisiejsze odczyty: 200/224 stron (w tym częściowe: 12). Bez odczytu: 24. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
 
 Dla 4 stron dostępny jest tekst, ale ocena grafiki jest ograniczona przez brak czcionek.
 
-Odczyty: 29.12.2026 14:58 – 29.12.2026 15:04, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
+Odczyty: 29.12.2026 14:58 – 29.12.2026 18:32, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
 
 </details>
 
@@ -43,7 +43,7 @@ Wynik dotyczy tylko ocenionych alertów; nie mierzy pominiętych zmian. Oceny za
 
 ## Ceny, kody i rabaty
 
-Porównywalne ceny dzień do dnia: **67/112 projektów**. Dzisiejsze jednoznaczne ceny: **70**. Brak ceny nie oznacza braku zmian.
+Porównywalne ceny dzień do dnia: **68/112 projektów**. Dzisiejsze jednoznaczne ceny: **71**. Brak ceny nie oznacza braku zmian.
 
 | Pracownia / ten sam projekt | Cena wczoraj | Cena dziś | Zmiana zł / % | Źródło |
 | --- | --- | --- | --- | --- |
@@ -166,7 +166,7 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 
 ## Braki porównania
 
-**20 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
+**19 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
 
 ### Odczyt działa — potrzebna historia · 2 stron
 
@@ -175,7 +175,7 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | [projektstodola.pl](dashboard/projektstodolapl.md#strona-główna)<br>Strona główna | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 2 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
 | [projektstodola.pl](dashboard/projektstodolapl.md#karta-projektu)<br>Karta projektu | **Dzisiejszy odczyt działa; luka historii**<br>Poprzedni zapis pochodzi sprzed 2 dni. | Zachowano dzisiejszy zapis. Do porównania dzień do dnia potrzebny jest kolejny poprawny skan. |
 
-### Odczyty do ponowienia lub sprawdzenia · 18 stron
+### Odczyty do ponowienia lub sprawdzenia · 17 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
@@ -189,10 +189,10 @@ Najważniejsze zdarzenia; datowane teksty i zrzuty pod linkiem „Przed / po”.
 | [galeriadomow.pl](dashboard/galeriadomowpl.md#strona-główna)<br>Strona główna | **Odczyt nieudany**<br>Błąd komunikacji HTTP/2 z serwerem witryny. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [galeriadomow.pl](dashboard/galeriadomowpl.md#karta-projektu)<br>Karta projektu | **Odczyt nieudany**<br>Błąd komunikacji HTTP/2 z serwerem witryny. | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |
 | [housecollection.pl](dashboard/housecollectionpl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl; Wykryto niezaładowane obrazy; porównanie wizualne może być niepełne. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
-| [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
+| [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl, i.ytimg.com | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 
-[Dalsze strony 13–18](dashboard/odczyty-repair-2.md)
+[Dalsze strony 13–17](dashboard/odczyty-repair-2.md)
 
 ### Dostęp lub adres wymaga potwierdzenia · 8 stron
 
@@ -405,9 +405,16 @@ Historia zdarzeń (2974): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **kreodom.pl**: brak · od 2026-11-24; następna próba: 2026-12-30
 - **sprytnaoaza.pl**: Realizuj zakup · od 2026-11-16; następna próba: 2026-12-30
 - **mgprojekt.com.pl**: Promocja w MGPROJEKT · od 2026-10-30; następna próba: 2026-12-30
+
+<details><summary>Wcześniejsze wydania tego dnia</summary>
+
+- [29.12.2026 15:27](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-porownanie.html)
+
+</details>
+
 <details><summary>Zakres odczytów i techniczne obserwacje</summary>
 
-Strony główne: 97/112; stałe karty: 92/112; łącznie 189/224 stron z porównaniem.
+Strony główne: 97/112; stałe karty: 93/112; łącznie 190/224 stron z porównaniem.
 
 Pełna lista różnic, również przesunięć i etykiet, jest na stronach pracowni. Nie są one liczbą zdarzeń biznesowych.
 
@@ -426,22 +433,22 @@ różnice obrazu bez jednoznacznego opisu: **18 pracowni**.
 
 | Pracownia / strona | Co wykryto | Podstawa |
 | --- | --- | --- |
-| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-22-po.jpg) |
-| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-25-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-25-po.jpg) |
-| [domato.pl](dashboard/domatopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-26-po.jpg) |
-| [domdlaciebie.com.pl](dashboard/domdlaciebiecompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-27-po.jpg) |
-| [domideaprojekt.pl](dashboard/domideaprojektpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-28-po.jpg) |
-| [dompasja.pl](dashboard/dompasjapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-29-po.jpg) |
+| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-22-po.jpg) |
+| [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-25-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-25-po.jpg) |
+| [domato.pl](dashboard/domatopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-26-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-26-po.jpg) |
+| [domdlaciebie.com.pl](dashboard/domdlaciebiecompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-27-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-27-po.jpg) |
+| [domideaprojekt.pl](dashboard/domideaprojektpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-28-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-28-po.jpg) |
+| [dompasja.pl](dashboard/dompasjapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-29-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-29-po.jpg) |
 | [horyzont.com](dashboard/horyzontcom.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [kbprojekt.pl](dashboard/kbprojektpl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-30-po.jpg) |
-| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-31-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-31-po.jpg) |
-| [lipinscy.pl](dashboard/lipinscypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-33-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-33-po.jpg) |
-| [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-34-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-34-po.jpg) |
-| [mtmstyl.com.pl](dashboard/mtmstylcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-35-po.jpg) |
-| [nanostudio.pl](dashboard/nanostudiopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-36-po.jpg) |
-| [ototwojdom.pl](dashboard/ototwojdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-37-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-37-po.jpg) |
-| [planujdom.pl](dashboard/planujdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-38-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-38-po.jpg) |
-| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-dowod-2-po.jpg) |
+| [kbprojekt.pl](dashboard/kbprojektpl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-30-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-30-po.jpg) |
+| [kowalscypracownia.pl](dashboard/kowalscypracowniapl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-31-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-31-po.jpg) |
+| [lipinscy.pl](dashboard/lipinscypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-33-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-33-po.jpg) |
+| [moj-dom-projekty.pl](dashboard/moj-dom-projektypl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-34-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-34-po.jpg) |
+| [mtmstyl.com.pl](dashboard/mtmstylcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-35-po.jpg) |
+| [nanostudio.pl](dashboard/nanostudiopl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-36-po.jpg) |
+| [ototwojdom.pl](dashboard/ototwojdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-37-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-37-po.jpg) |
+| [planujdom.pl](dashboard/planujdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-38-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-38-po.jpg) |
+| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-2-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-dowod-2-po.jpg) |
 | [projektygebala.com](dashboard/projektygebalacom.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [projektyka.pl](dashboard/projektykapl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 
@@ -534,7 +541,7 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [space4u.design](dashboard/space4udesign.md) · **BBI** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [studioarchitektury.com.pl](dashboard/studioarchitekturycompl.md) · **BSG** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [studiokrajobrazy.pl](dashboard/studiokrajobrazypl.md) · **WRN** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
-| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Bez zmian w zapisanej komunikacji | Brak odczytu · Przejściowy błąd HTTP 503 |
+| [tipitom.space](dashboard/tipitomspace.md) · **GDE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [uarchitekta.pl](dashboard/uarchitektapl.md) · **WCB** | Bez zmian w zapisanej komunikacji | Bez ustalonej zmiany · obserwacje w szczegółach |
 | [witekarchitekci.pl](dashboard/witekarchitekcipl.md) · **BSL** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | **Niewspółpracujące z nami** · 32 serwisów | | |

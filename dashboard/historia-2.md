@@ -11,11 +11,11 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domoweklimaty.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła - parter”. | Potwierdzono ponownym odczytem |
 | archstodola.pl · 2026-12-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
 | archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
 | archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
 | archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
 | zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
 | studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |

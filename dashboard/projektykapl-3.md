@@ -56,7 +56,7 @@ Strony porównania: [1](projektykapl.md) · [2](projektykapl-2.md) · **3** · [
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t135808.913535-0000-7d283b2d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-porownanie.html)
 
 Strony porównania: [1](projektykapl.md) · [2](projektykapl-2.md) · **3** · [4](projektykapl-4.md) · [5](projektykapl-5.md)
 

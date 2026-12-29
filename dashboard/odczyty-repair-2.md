@@ -11,4 +11,3 @@
 | [projektymalachit.pl](projektymalachitpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: www.projektymalachit.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [slonecznedomy.pl](slonecznedomypl.md#strona-główna)<br>Strona główna | **Błąd certyfikatu HTTPS**<br>Witryna ma nieprawidłowy certyfikat dla tego adresu. | Ponowić po poprawieniu certyfikatu lub potwierdzić oficjalny adres z działającym HTTPS. |
 | [slonecznedomy.pl](slonecznedomypl.md#karta-projektu)<br>Karta projektu | **Błąd certyfikatu HTTPS**<br>Witryna ma nieprawidłowy certyfikat dla tego adresu. | Ponowić po poprawieniu certyfikatu lub potwierdzić oficjalny adres z działającym HTTPS. |
-| [tipitom.space](tipitomspace.md#karta-projektu)<br>Karta projektu | **Błąd serwera pracowni**<br>Przejściowy błąd HTTP 503 | Ponowić odczyt i sprawdzić przyczynę, jeśli problem się utrzyma. |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| ecodomy.pl · 2026-12-23 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-12-23 | „url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Mały dom. Wielkie możliwości.”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Technologia Wszystkie Szkieletowy Murowany \| Wszystkie \| Szkieletowy \| Murowany”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Projektujemy od 1989 roku”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
-| domek.net.pl · 2026-12-23 | „"Open Sans", sans-serif” → „Manrope, Arial, sans-serif”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Powierzchnia Dowolna Do 60 m² Powyżej 60 do 80 m² Powyżej 80 do 100 m² Powyżej 100 m² \| Dowolna \| Do 60 m² \| Powyżej 60 do 80 m² \| Powyżej 80 do 100 m² \| Powyżej 100 m²”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Liczba sypialni Dowolna 2 3 4 5 1 6 i więcej 0 \| Dowolna \| 2 \| 3 \| 4 \| 5 \| 1 \| 6 i więcej \| 0”. | Zaobserwowana zmiana |
-| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „DOMEK.net.pl PRACOWNIA PROJEKTOWA · OD 1989 ROKU”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-23 | „Michał Starowiński 2026-12-21 \[licznik\]” → „Klaudia Woźniak 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Olka Sobczak 2026-12-21 \[licznik\]” → „Wiola Kukułka 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Julia Kostrzewa 2026-12-21 \[licznik\]” → „Ewelina Trznadel 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-23 | Pojawił się komunikat: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-23 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-23 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Co możemy dla Ciebie zrobić?”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pracownia architektoniczna Tomasz Gut”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opcje dodatkowe (po ustaleniu zakresu zmian): \| brak \| + 1000 zł zmiana w projekcie \| + 1500 zł zmiana w projekcie \| + 2000 zł zmiana w projekcie \| + 3000 zł zmiana w projekcie”. | Do sprawdzenia |
+| gutarchitektura.pl · 2026-12-23 | Nowy dodatek lub pakiet: „KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024)” | Sprawdzono w serwisie |
+| gutarchitektura.pl · 2026-12-23 | „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans…” → „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "App…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'MerchantReturnPolicy', 'applicableCountry': 'PL', 'returnPolicyCountry': 'PL', 'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow', 'merchantR…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Nowy dodatek lub pakiet: „Ściany z betonu komórkowego z ociepleniem 20 cm, dach z 40 cm izolacji i wentylacja mechaniczna z odzyskiem ciepła ograniczają zapotrzebowanie domu na energię do poniżej 30 kWh/m² rocznie. Ogrzewanie może być gazowe alb…” | Sprawdzono w serwisie |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jakie źródło ciepła wybrać w 2024 roku- pompa ciepła czy kocioł na pellet?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |

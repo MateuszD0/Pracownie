@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-28 → 2026-12-29**
+**2026-12-29 → 2026-12-30**
 
 **Ten sam projekt:** [Sava B](https://www.slonecznedomy.pl/projekty/sava-b)
 
@@ -32,5 +32,5 @@ Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
 
 Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-29/2026-12-29-2026-12-29t173117.519725-0000-a60143d7-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-porownanie.html)
 

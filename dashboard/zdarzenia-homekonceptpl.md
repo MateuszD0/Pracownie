@@ -6,59 +6,31 @@
 
 [homekoncept.pl — wszystkie odczyty](homekonceptpl.md)
 
-## Zdarzenie 471d9d84032843c1
+## Zdarzenie bcbd1de760551a7c
 
-**Pojawił się komunikat: „No items to show”.**
+**Pojawił się komunikat: „NOWOŚĆ”.**
 
-**Do sprawdzenia** · Nie zakończono dodatkowego odczytu komunikacji.
+**Potwierdzono ponownym odczytem** · Zmianę komunikatu potwierdzono w dodatkowym odczycie tej samej strony.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner · Karta projektu · RZUTY | Nie odnotowano w tym odczycie | <strong>No items to show</strong> | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/?content=rzuty) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>NOWOŚĆ</strong> | [Otwórz stronę](https://homekoncept.com.pl/#rss-slider-43995-1) |
 
-[Karta projektu](https://homekoncept.com.pl/produkt/homekoncept-149-b2/?content=rzuty)
+[Strona główna](https://homekoncept.com.pl/#rss-slider-43995-1)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 24.12.2026 16:08 | Po · 25.12.2026 16:03 |
+| Przed · 29.12.2026 15:00 | Po · 30.12.2026 10:57 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t164923.341644-0000-ebc6ceb7-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t164923.341644-0000-ebc6ceb7-dowod-13-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-8-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-8-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2F471d9d84032843c1%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENo+items+to+show%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2F471d9d84032843c1%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENo+items+to+show%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2F471d9d84032843c1%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENo+items+to+show%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie db8ec577f79a5c68
-
-**Pojawił się komunikat: „Saved For Later”.**
-
-**Do sprawdzenia** · Nie zakończono dodatkowego odczytu komunikacji.
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner · Karta projektu · RZUTY | Nie odnotowano w tym odczycie | <strong>Saved For Later</strong> | [Otwórz stronę](https://homekoncept.com.pl/produkt/homekoncept-149-b2/?content=rzuty) |
-
-[Karta projektu](https://homekoncept.com.pl/produkt/homekoncept-149-b2/?content=rzuty)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 24.12.2026 16:08 | Po · 25.12.2026 16:03 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t164923.341644-0000-ebc6ceb7-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-25/2026-12-25-2026-12-25t164923.341644-0000-ebc6ceb7-dowod-13-przed.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2Fdb8ec577f79a5c68%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ESaved+For+Later%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2Fdb8ec577f79a5c68%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ESaved+For+Later%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-25%2Fdb8ec577f79a5c68%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ESaved+For+Later%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2Fprodukt%2Fhomekoncept-149-b2%2F%3Fcontent%3Drzuty%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-30%2Fbcbd1de760551a7c%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWO%C5%9A%C4%86%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2F%23rss-slider-43995-1%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-30%2Fbcbd1de760551a7c%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWO%C5%9A%C4%86%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2F%23rss-slider-43995-1%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-30%2Fbcbd1de760551a7c%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+homekoncept.pl%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9ENOWO%C5%9A%C4%86%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhomekoncept.com.pl%2F%23rss-slider-43995-1%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

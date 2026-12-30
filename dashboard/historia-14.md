@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | Pojawił się komunikat: „CZYM SĄ DOMY SZKIELETOWE I SKĄD WZIĄŁ SIĘ MIT O ICH NIETRWAŁOŚCI? FAKTY I MITY O DOMACH SZKIELETOWYCH”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-22 | Nowa promocja w komunikacji: „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
-| horyzont.com · 2026-12-22 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="P…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt=…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;g…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" a…”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway 😉 #HexaGree”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 💜✨ Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Kosztorys”. Prawdopodobnie wycofano dodatek lub pakiet w tym miejscu: „Kosztorys” | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| domoweklimaty.pl · 2026-12-23 | „url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Mały dom. Wielkie możliwości.”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Technologia Wszystkie Szkieletowy Murowany \| Wszystkie \| Szkieletowy \| Murowany”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Projektujemy od 1989 roku”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | „"Open Sans", sans-serif” → „Manrope, Arial, sans-serif”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Powierzchnia Dowolna Do 60 m² Powyżej 60 do 80 m² Powyżej 80 do 100 m² Powyżej 100 m² \| Dowolna \| Do 60 m² \| Powyżej 60 do 80 m² \| Powyżej 80 do 100 m² \| Powyżej 100 m²”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Liczba sypialni Dowolna 2 3 4 5 1 6 i więcej 0 \| Dowolna \| 2 \| 3 \| 4 \| 5 \| 1 \| 6 i więcej \| 0”. | Zaobserwowana zmiana |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „DOMEK.net.pl PRACOWNIA PROJEKTOWA · OD 1989 ROKU”. | Potwierdzono ponownym odczytem |
+| domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Sprawdź nasze gotowe projekty”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat do 500 zł na projekty domów!”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Sprawdź projekty objęte promocją”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Spokojny czas, rodzinny gwar, ciepły dom”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA - RABAT 500ZŁ”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| domdlaciebie.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Rabat 500zł”. W sprawdzonym serwisie znaleziono również: „Projekty domów w promocji” | Do sprawdzenia |

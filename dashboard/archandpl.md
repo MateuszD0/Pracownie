@@ -26,13 +26,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>847 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://www.archand.pl/#section1) |
 | Zmiany wyglądu · Układ · NOWOŚĆ - MIRABELKA 4 COUNTRY | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>847 px</strong> w <strong>lewo</strong> | [Otwórz stronę](https://www.archand.pl/#section1) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-19-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-19-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-19-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 29.12.2026 14:58 | Po · 30.12.2026 10:54 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-19-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-19-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-19-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-19-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -57,17 +57,17 @@ Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikat
 | Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Więcej o: Kosztorys na roboty budowlane</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/) |
 | Funkcjonalności · Opcja na stronie · Karta projektu · ZAMÓW PROJEKT | Nie odnotowano w tym odczycie | <strong>Odbicie lustrzane</strong> | [Otwórz stronę](https://www.archand.pl/zamowienie/#:~:text=Odbicie%20lustrzane) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-5-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-5-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 29.12.2026 15:06 | Po · 30.12.2026 11:05 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-dowod-5-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-dowod-5-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t095341.309715-0000-6cc13cc4-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-porownanie.html)
 

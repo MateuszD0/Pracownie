@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-29 → 2026-12-30**
+**2026-12-30 → 2026-12-31**
 
 **Ten sam projekt:** [DN 051](http://www.archdesign.pl/projekty/domy_pietrowe/dn_051,p348875120)
 
@@ -16,21 +16,45 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](http://www.archdesign.pl/)
 
-**Odczyty:** 29.12.2026 14:58 → 30.12.2026 10:54 (czas polski).
+**Odczyty:** 30.12.2026 10:54 → 31.12.2026 16:19 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-30%2Farchdesign.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.archdesign.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Farchdesign.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.archdesign.pl%2F%0A%0AOpis%3A)
 
-**Bez zmian w zapisanej komunikacji**
+**Bez ustalonej zmiany · obserwacje w szczegółach**
+
+<details><summary>Obserwacje pomocnicze (6) — nie są ustaloną zmianą oferty</summary>
+
+- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
+
+Przykłady z zapisów:
+
+- Aby uzyskać więcej informacji prosimy Państwa o kontakt na adres mailowy → brak
+- tel. 534-217-700 → brak
+- brak → tel. 790-815-690
+
+Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+
+</details>
+
+### Grafika i wygląd — różnica do obejrzenia
+
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
+
+Porównanie: 30.12.2026 10:54 → 31.12.2026 16:19 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+
+[Otwórz stronę](http://www.archdesign.pl/)
+
+
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](http://www.archdesign.pl/projekty/domy_pietrowe/dn_051,p348875120)
 
-**Odczyty:** 29.12.2026 14:58 → 30.12.2026 10:54 (czas polski).
+**Odczyty:** 30.12.2026 10:54 → 31.12.2026 16:19 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-30%2Farchdesign.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.archdesign.pl%2Fprojekty%2Fdomy_pietrowe%2Fdn_051%2Cp348875120%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Farchdesign.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+http%3A%2F%2Fwww.archdesign.pl%2Fprojekty%2Fdomy_pietrowe%2Fdn_051%2Cp348875120%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-30/2026-12-30-2026-12-30t171718.794618-0000-93040eff-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
 

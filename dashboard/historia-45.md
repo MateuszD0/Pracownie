@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| planujdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z 30 dni przed obniżką: 2960,00 zł.”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Budowa domu jednorodzinnego lub jego modernizacja, to także projektowanie przestrzeni, która ma służyć mieszkańcom. Powinna być funkcjonalna, powinna też gwarantować bezpieczeństw…”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | „15 370 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Niektóre drzwi zewnętrzne szybko przypominają o swoich niedoskonałościach – przepuszczają chłód, a przy silnym wietrze wydają niepokojące dźwięki. Są również takie drzwi, które ni…”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| kbprojekt.pl · 2026-12-01 | „Tak niską cenę gwarantujemy do 30 listopada 2026” → „Tak niską cenę gwarantujemy do 10 grudnia 2026”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł”. W sprawdzonym serwisie znaleziono również: „zamów bezpłatnie” | Do sprawdzenia |
-| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| horyzont.com · 2026-12-01 | W nowym zapisie nie ma etykiety: „Cena promocyjna:”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-01 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „Co nas wyróżnia?”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-01 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
+| pro-arte.pl · 2026-12-02 | Nowa promocja w komunikacji: „Kup w promocji” | Sprawdzono w serwisie |
+| myhome.eco · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja!”. | Do sprawdzenia |
+| modernhouse-projekty.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „KLIKNIJ I ODBIERZ RABAT”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| kreodom.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BADANIE SZCZELNOŚCI DACHU PŁASKIEGO – KIEDY JE ZLECIĆ I OD CZEGO ZALEŻY CENA”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-02 | Pojawił się komunikat: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Zamknij pasek promocji”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Co nas wyróżnia?”. | Do sprawdzenia |
+| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu. \* Zastosowanie dodatkowych instalacji może mieć wpływ na konieczność dokonania z…” | Sprawdzono w serwisie |
+| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu jeszcze łatwiej będą mogli Państwo dostosować projekt do własnych potrzeb. Poniż…” | Sprawdzono w serwisie |
+| hbstudio.pl · 2026-12-02 | Nowy dodatek lub pakiet: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Sprawdzono w serwisie |
+| hbstudio.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Do sprawdzenia |
+| eg-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
+| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty w promocji »”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
+| dominanta.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „UWAGA: promocja dotyczy tylko klientów indywidualnych zamawiających projekt bezpośrednio u nas.”. W sprawdzonym serwisie znaleziono również: „projekty w promocji” | Do sprawdzenia |
+| dominanta.pl · 2026-12-02 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł” → „Nowość domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5150,00 zł” → „Nowość domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 1 w6 127.65 m2 4 3 0 6150,00 zł 5150,00 zł” → „Nowość Tylko u Autora domidea 1 w6 127.65 m2 4 3 0 6150,00 zł” | Sprawdzono w serwisie |
+| domideaprojekt.pl · 2026-12-02 | Zmiana komunikatu oferty: „Nowość Tylko u Autora Promocja domidea 103 243.09 m2 7 3 2 12177,00 zł 11177,00 zł” → „Nowość Tylko u Autora domidea 103 243.09 m2 7 3 2 12177,00 zł” | Sprawdzono w serwisie |

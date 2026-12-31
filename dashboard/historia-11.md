@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| dompp.pl · 2026-12-24 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Budynek piętrowy do zabudowy bliźniaczej.”. | Potwierdzono ponownym odczytem |
-| archiportal.pl · 2026-12-24 | Pojawił się komunikat: „Powiększona wersja projektu Tania 5 B Paliwo stałe.”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „CZYM CHARAKTERYZUJĄ SIĘ DOMY W STYLU NOWOCZESNEJ STODOŁY?”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-23 | Pojawił się komunikat: „NOWOCZESNA STODOŁA – CZYM CHARAKTERYZUJĄ SIĘ DOMY W TYM STYLU?”. | Potwierdzono ponownym odczytem |
-| sej-pro.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-23 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 22.12.2026”. W sprawdzonym serwisie znaleziono również: „Kosztorys” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
-| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-23 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-23 | Zmiana komunikatu oferty: „AKTUALNE PROMOCJE” → „INSPIRACJE OPUSDOM” | Sprawdzono w serwisie |
+| dompp.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
+| dompp.pl · 2026-12-27 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| domdlaciebie.com.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| archstodola.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archstodola.pl · 2026-12-27 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| archdom.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Stodoła Mini 2 BG Uni Plus EKO – Nowoczesny, energooszczędny dom z poddaszem dla wymagających”. | Potwierdzono ponownym odczytem |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „DODATKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PRODUCENCI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „WIZUALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FORUM”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | Pojawił się komunikat: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FAQ”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
+| projektyka.pl · 2026-12-26 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| pro-arte.pl · 2026-12-26 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Studio – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Wnętrze domu w Piwnicznej-Zdrój”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Diablak 3.0 Lustrzane odbicie”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |

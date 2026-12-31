@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
-| mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| mgprojekt.com.pl · 2026-12-05 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| horyzont.com · 2026-12-05 | „Barlow” → „"HZ Barlow"”. | Zaobserwowana zmiana |
-| horyzont.com · 2026-12-05 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| horyzont.com · 2026-12-05 | „"Barlow Condensed"” → „"HZ Barlow Condensed"”. | Zaobserwowana zmiana |
-| horyzont.com · 2026-12-05 | „"Barlow Semi Condensed"” → „"HZ Barlow Semi Condensed"”. | Zaobserwowana zmiana |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Parametry”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Termoizolacja”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Orientacja”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-07 | „Projekt domu PLANUJDOM 199” → „Projekt domu PLANUJDOM 178”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-07 | „Projekt domu PLANUJDOM 166” → „Projekt domu PLANUJDOM 173”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-07 | „Projekt domu PLANUJDOM 190” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
+| kbprojekt.pl · 2026-12-07 | „\| 1,2 tys. opinii \| stan na: 30.11.2026” → „\| 1,2 tys. opinii \| stan na: 07.12.2026”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-07 | „\| 795 opinii \| stan na: 30.11.2026” → „\| 795 opinii \| stan na: 07.12.2026”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Nowe Warunki Techniczne przynoszą istotne zmiany w”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway #HexaGree”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „Zapoznałem/-am się z Regulaminem i Polityką Prywatności \*”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-07 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-07 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| domy21.pl · 2026-12-07 | „Minimalne wymiary działki: 16,22 x 36,74 m” → „Minimalne wymiary działki: 16,22 x 28,94 m”. | Potwierdzono ponownym odczytem |
+| domy21.pl · 2026-12-07 | „Powierzchnia użytkowa: 120,34 m2” → „Powierzchnia użytkowa: 112,31 m2”. | Potwierdzono ponownym odczytem |
+| dompasja.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „UTWÓRZ KONTO”. | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-07 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| archstodola.pl · 2026-12-07 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |

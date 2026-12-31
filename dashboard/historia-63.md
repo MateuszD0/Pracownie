@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| horyzont.com · 2026-11-20 | Nowa promocja w komunikacji: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł” | Sprawdzono w serwisie |
-| horyzont.com · 2026-11-20 | Nowa promocja w komunikacji: „Cena promocyjna:” | Sprawdzono w serwisie |
-| horyzont.com · 2026-11-20 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| eg-domy.pl · 2026-11-20 | Pojawił się komunikat: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-11-20 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-11-20 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-20 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-20 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Rabat do 500 zł na projekty domów!” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „PROMOCJA - RABAT 500ZŁ” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| domdlaciebie.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Sprawdź projekty objęte promocją” | Sprawdzono w serwisie |
-| dom-projekt.pl · 2026-11-20 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 300 zł” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-11-20 | Nowa promocja w komunikacji: „Promocja do –300 zł na wybrane projekty” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-11-20 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archiportal.pl · 2026-11-20 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł3 999 zł”. | Potwierdzono ponownym odczytem |
-| archi-projekt.com.pl · 2026-11-20 | Nowa promocja w komunikacji: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 650 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-11-20 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 2 990 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-11-20 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 390 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-11-20 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 590 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-11-20 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 190 zł”. | Potwierdzono ponownym odczytem |
-| archdom.pl · 2026-11-20 | Pojawił się komunikat: „NOWOŚĆ”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „zrealizowanych już 150+”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „sześciu zasadach”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6 zasad projektowania”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy samowystarczalne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6-krotnie mniej energii”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Co nas wyróżnia?”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy pasywne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy niskoenergetyczne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Realizacje #domyHexaGreen”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „#6 zasad”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
+| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Dowiedz się więcej”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-22 | Nie odnotowano wcześniejszego komunikatu: „Kosztorys budowlany jest opracowywany w programie NORMA i zawiera zestawienie kosztów wykonania robót budowlanych, kosztów materiałów, sprz…”. W sprawdzonym serwisie znaleziono również: „Jak dokupić dodatki do projektu” | Do sprawdzenia |
+| domyzweranda.pl · 2026-11-22 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-11-22 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
+| dominanta.pl · 2026-11-22 | Pojawił się komunikat: „SYPIEMY NOWOŚCIAMI !Lolek II Nelegancka nowoczesność »”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-11-22 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| 3ddom.pl · 2026-11-22 | Zmiana komunikatu oferty: „Promocja od 11.11.2026 koniec za” → „Promocja od 13.11.2026 koniec za” | Sprawdzono w serwisie |
+| studiokrajobrazy.pl · 2026-11-21 | „Ponad czterysta różnych wariantów naszych autorskich projektów, wśród których, mamy nadzieję, znajdzie się te…” → „BLACK WEEK -10% na wybrane projekty do końca listopada! Cała nasza oferta to już ponad pięćset różnych warian…”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2026-11-21 | „Najnowsze projekty domów - ZOBACZ NOWOŚCI!” → „-10% na najnowsze projekty domów - ZOBACZ NOWOŚCI!”. | Potwierdzono ponownym odczytem |
+| sej-pro.pl · 2026-11-21 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
+| sej-pro.pl · 2026-11-21 | „Projekty domów taniej o 600 zł, a z kodem BLACK500 jeszcze o 500 zł 🔥” → „Wszystkie projekty domów taniej nawet o 1100 zł z kodem BLACK500 🔥”. | Potwierdzono ponownym odczytem |

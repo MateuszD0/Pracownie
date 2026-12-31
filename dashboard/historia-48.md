@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektstodola.pl · 2026-11-30 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „MIESZKAMY W TYM DOMU OD 2018 ROKU”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Nowa promocja w komunikacji: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.” | Sprawdzono w serwisie |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „RZUT WERSJA PODSTAWOWA:”. | Do sprawdzenia |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-11-30 | Pojawił się komunikat: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 795 opinii \| stan na: 23.11.2026” → „\| 795 opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-11-30 | „\| 1,2 tys. opinii \| stan na: 23.11.2026” → „\| 1,2 tys. opinii \| stan na: 30.11.2026”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-30 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-11-30 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „🔥 \*\*BLACK FRIDAY – 20% TANIEJ!\*\* Kup projekt domu z kodem \*\*BF20\*\*. Promocja trwa tylko do 30 listopada, do godz. 23:59. W czym mogę Ci pom…”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
+| projektdomudo100m2.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „KOD RABATOWY BF20 Dotknij, aby skopiować”. W sprawdzonym serwisie znaleziono również: „kosztorys” | Do sprawdzenia |
+| postawdom24.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 30 listopada 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
+| planujdom.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „BLACK WEEK !!! WSZYSTKIE PROJEKTY DOMÓW Z RABATEM - 20% Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Najniższa cena z 30 dni przed obniżką: 2960,00 zł.”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | Pojawił się komunikat: „Łatwe dopasowanie ścian do budynków z poddaszem użytkowym”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Budowa domu jednorodzinnego lub jego modernizacja, to także projektowanie przestrzeni, która ma służyć mieszkańcom. Powinna być funkcjonalna, powinna też gwarantować bezpieczeństw…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | „15 370 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Niektóre drzwi zewnętrzne szybko przypominają o swoich niedoskonałościach – przepuszczają chłód, a przy silnym wietrze wydają niepokojące dźwięki. Są również takie drzwi, które ni…”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2026-12-01 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-01 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-01 | „Tak niską cenę gwarantujemy do 30 listopada 2026” → „Tak niską cenę gwarantujemy do 10 grudnia 2026”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Cena regularna: 4 000 zł Cena promocyjna: 3 400 zł”. W sprawdzonym serwisie znaleziono również: „zamów bezpłatnie” | Do sprawdzenia |

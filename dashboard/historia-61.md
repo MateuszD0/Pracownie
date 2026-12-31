@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mgprojekt.com.pl · 2026-11-21 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| kbprojekt.pl · 2026-11-21 | „Tak niską cenę gwarantujemy do 20 listopada 2026” → „Tak niską cenę gwarantujemy do 30 listopada 2026”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-21 | „Tax (w tym 23%)” → „w tym VAT (23%)”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „zrealizowanych już 150+”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „autorską kolekcję projektów”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6 zasad projektowania”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „sześciu zasadach”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6-krotnie mniej energii”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Realizacje #domyHexaGreen”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy niskoenergetyczne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy samowystarczalne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Domy pasywne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Co nas wyróżnia?”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-21 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Dom parterowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Dom parterowy na planie kwadratu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | „cena: 5 990 PLN dostępność: 5 dni” → „cena: 5 690 PLN 5 990 PLN dostępność: 5 dni”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Mały dom z garażem w bryle”. | Potwierdzono ponownym odczytem |
-| domoweklimaty.pl · 2026-11-21 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domoweklimaty.pl · 2026-11-21 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| domideaprojekt.pl · 2026-11-21 | „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5650,00 zł” → „Nowość Promocja domidea 12 w 6 96.14 m2 4 2 0 6150,00 zł 5150,00 zł”. | Zaobserwowana zmiana |
-| domideaprojekt.pl · 2026-11-21 | „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 4051,00 zł” → „Nowość Promocja domidea 12 w 4 59.71 m2 3 2 0 4551,00 zł 3551,00 zł”. | Zaobserwowana zmiana |
-| domideaprojekt.pl · 2026-11-21 | „Nowość Tylko u Autora Promocja domidea 103 243.09 m2 7 3 2 12177,00 zł 11677,00 zł” → „Nowość Tylko u Autora Promocja domidea 103 243.09 m2 7 3 2 12177,00 zł 11177,00 zł”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (33) PROJEKTY DOMÓW BEZ GARAŻU”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW PARTEROWYCH 107” → „Projekty (106) PROJEKTY DOMÓW PARTEROWYCH”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 20,0 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „SPRAWDŹ DODATKI” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW Z PODDASZEM 94” → „Projekty (91) PROJEKTY DOMÓW Z PODDASZEM”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „możliwość inspiracji naszymi propozycjami rozwiązań;” → „możliwość inspiracji zaproponowanymi rozwiązaniami;”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki, inwestorzy są w stanie dopasować własne potrzeby i…” → „Za pomocą specjalnie przygotowanych filtrów wyszukiwarki inwestorzy są w stanie dopasować własne potrzeby i w…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Jak widać, możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni ocze…” → „Możliwości wyboru projektu domu są ogromne. Jak zatem wybrać ten jeden właściwy, który spełni oczekiwania? Po…”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Relacja oparta na zaufaniu”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-11-24 | Pojawił się komunikat: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
+| domy21.pl · 2026-11-24 | Nowa promocja w komunikacji: „PROMOCJA -10% na wybrane projekty” | Sprawdzono w serwisie |
+| dompp.pl · 2026-11-24 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-11-24 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archstodola.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
+| 3ddom.pl · 2026-11-24 | Zmiana komunikatu oferty: „Promocja od 15.11.2026 koniec za” → „Promocja od 17.11.2026 koniec za” | Sprawdzono w serwisie |
+| lipinscy.pl · 2026-11-23 | „od 13 do 23 listopada 2026” → „od 23 do 30 listopada 2026”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-11-23 | Pojawił się komunikat: „BLACK FRIDAY - BLACK WEEK 2026 - PROJEKT TWOJEGO DOMU O 600 ZŁ TANIEJ”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2026-11-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²”. W sprawdzonym serwisie znaleziono również: „Rozwiązania do domu w promocji Hörmann” | Do sprawdzenia |
+| kbprojekt.pl · 2026-11-23 | „\| 794 opinii \| stan na: 16.11.2026” → „\| 795 opinii \| stan na: 23.11.2026”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-11-23 | „\| 1,2 tys. opinii \| stan na: 16.11.2026” → „\| 1,2 tys. opinii \| stan na: 23.11.2026”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-11-23 | „&lt;img src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg.rss.webp"…” → „&lt;img src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Pro…”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-11-23 | „&lt;img src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne…” → „&lt;img src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne…”. | Potwierdzono ponownym odczytem |

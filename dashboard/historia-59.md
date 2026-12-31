@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „TECHNOLOGIA I KONSTRUKCJA”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
-| ecodomy.pl · 2026-11-23 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
-| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Rezydencja na wąską działkę”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „Dom nowoczesny z podwójnym garażem”. | Potwierdzono ponownym odczytem |
-| dompp.pl · 2026-11-23 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-11-23 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-11-23 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| 3ddom.pl · 2026-11-23 | Zmiana komunikatu oferty: „Promocja od 13.11.2026 koniec za” → „Promocja od 15.11.2026 koniec za” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-22 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-11-22 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-11-22 | Pojawił się komunikat: „Black Friday w Lipińscy Domy to doskonała okazja, aby znaleźć wymarzony projekt domu w jeszcze lepszej cenie! Tylko przez kilka dni wszystkie projekty z naszej oferty kupisz o 600…”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-11-22 | Pojawił się komunikat: „Black Friday w Lipińscy Domy – tydzień wyjątkowych cen!”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Energooszczędny projekt domu Alaska w typie nowoczesna stodoła o niewielkiej powierzchni, ale bogatym programie funkcjonalnym poleca się szczególnie na wąskie działki.”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „KSZTAŁT DACHU A OCIEPLENIE PODDASZA PIANĄ PUR”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-11-22 | Pojawił się komunikat: „FOLIA, TAŚMA ROZPRĘŻNA CZY FARTUCH EPDM? CZYM USZCZELNIĆ OKNO NA STYKU ZE ŚCIANĄ”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-11-22 | Pojawił się komunikat: „Zachowaj koszyk na później”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „autorską kolekcję projektów”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „zrealizowanych już 150+”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „sześciu zasadach”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6 zasad projektowania”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Sprawdź pełną ofertę”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Domy samowystarczalne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „6-krotnie mniej energii”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-22 | W nowym zapisie nie ma komunikatu: „Co nas wyróżnia?”. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Nowoczesny dom z tarasami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…” → „Projekty budowlane e-domy.pl to autorskie koncepcje, które zostały przygotowane w oparciu o doświadczenie ora…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Rabat 10%” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „wygodnie pomieszczenia dodatkowe i pomocnicze;” → „wygodne pomieszczenia dodatkowe i pomocnicze;”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-11-24 | Nowy dodatek lub pakiet: „Dodatkowo do każdego projektu zamówionego w naszej pracowni oferujemy godzinę bezpłatnych konsultacji online z doświadczoną projektantką wnętrz. Kontakt: mail: biuro@e-domy.pl” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | „Min. szer.działki23,9 m” → „min. szerokość działki: 20,9 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Część opisowa powinna w dokładnych sposób opisywać przedmiot inwestycji, uwzględniając wszystkie obiekty, któ…” → „Część opisowa powinna w dokładny sposób opisywać przedmiot inwestycji, uwzględniając wszystkie obiekty, które…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „SPRAWDŹ PROMOCJĘ” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje jak na przykład wymiary działk…” → „Każdy z poszczególnych projektów powinien zawierać ściśle określone informacje, jak na przykład wymiary dział…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „min. szerokość działki: 22,7 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl Skontaktuj się z nami telefonicznie lub…” → „Sprawdź, jakie propozycje przygotowała Pracownia projektowa e-domy.pl. Skontaktuj się z nami telefonicznie lu…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nie odnotowano wcześniejszego komunikatu: „Połączyliśmy siły z renomowaną pracownią projektowania wnętrz Senstetik. Konsultacja w cenie projektu!”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Dom parterowy z płaskim dachem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwo i Ochrona Zdrowia).” → „warunki bezpieczeństwa i ochrony zdrowia – plan BIOZ (Bezpieczeństwa i ochrony Zdrowia).”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-11-24 | W nowym zapisie nie ma komunikatu: „PROJEKTY MAŁYCH DOMÓW 86”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Min. szer.działki23,3 m” → „min. szerokość działki: 23,0 m”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Projekty piętrowych domów kierujemy przede wszystkich do tych, którzy potrzebują dużej przestrzeni, ale ogran…” → „Projekty piętrowych domów kierowane są przede wszystkim do tych, którzy potrzebują dużej przestrzeni, ale ogr…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „PROJEKTY DOMÓW DO 100M2 20” → „Projekty (20) PROJEKTY DOMÓW DO 100M2”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Katalog domów typowych – filtry, według których możesz wyszukać swój wymarzony dom to m.in.” → „Katalog domów typowych – filtry, według których można wyszukać wymarzony dom, to m.in.:”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Propozycje gotowych projektów domów to szeroka kolekcja koncepcji, która powstała przy współpracy doświadczon…” → „Propozycje gotowych projektów domów to szeroka kolekcja koncepcji, która powstała przy współpracy doświadczon…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | Pojawił się komunikat: „Projekty (20) NAJPOPULARNIEJSZE PROJEKTY DOMÓW 2026”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „możliwość przyjrzeniu się wizualizacji projektu – rysunek domu oraz zagospodarowanie przestrzeni wokół nieruc…” → „możliwość przyjrzenia się wizualizacji projektu – rysunek domu oraz zagospodarowanie przestrzeni wokół nieruc…”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-11-24 | „Jest to rozwiązanie dla najbardziej wymagających inwestorów, dla których liczy się duża przestrzeń, luksus i…” → „Jest to rozwiązanie dla najbardziej wymagających inwestorów, dla których liczy się duża przestrzeń, luksus i…”. | Potwierdzono ponownym odczytem |

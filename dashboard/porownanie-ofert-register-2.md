@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-30
+2026-12-31
 
-- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„KUP TERAZ 5280 zł Cena regularna: 5480 zł Promocja! Oszczędzasz 200 zł Zapoznaj się z regulaminem promocji. Najniższa cena z 30 dni przed uruchomieniem obecnej promocji: 5480 zł” · 30.12.2026 10:55<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 31.12.2026 16:32<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **dom-projekt.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 200 zł<br>„Promocja! Oszczędzasz 200 zł” · 30.12.2026 10:55<br>[Karta projektu](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 31.12.2026 16:32<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 25%<br>„RABAT 25% Z KARTĄ DUŻEJ RODZINY” · 30.12.2026 11:06<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 31.12.2026 16:32<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
 
-- **domdlaciebie.com.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„RAZEM TANIEJ - RABAT 10%” · 30.12.2026 11:06<br>[Strona warunków](https://www.domdlaciebie.com.pl/promocje,886.html#sec-tekstowa)
+- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 31.12.2026 16:21<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
 
-- **domywstylu.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 30.12.2026 11:07<br>[Strona warunków](https://www.domywstylu.pl/promocje/promocja-na-projekty-domow-500/#page-main)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 31.12.2026 16:21<br>[Strona warunków](https://housecollection.pl/#content)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 10%<br>„Rabat 10%” · 30.12.2026 10:56<br>[Strona główna](https://www.e-domy.pl/#splide01-slide01)
+- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 28 do 30 grudnia 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 31.12.2026 16:37<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„PROMOCJA Rabat 10% – Kup projekt bezpośrednio od autorów” · 30.12.2026 11:08<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 31.12.2026 16:22<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Wypełnij krótką ankietę i uzyskaj rabat 10% przy zamówieniu.” · 30.12.2026 11:08<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 31.12.2026 16:22<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Z rabatem 10% u nas najniższa cena, najnowsza wersja dokumentacji i pomoc projektanta na każdym etapie. Promocja dotyczy klientów indywidualnych kupujących bezpośrednio w pracowni.” · 30.12.2026 11:08<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 31.12.2026 16:37<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
 
-- **e-domy.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>„Zapraszamy klientów indywidualnych do skorzystania z promocji – rabat 10% uzyskają Państwo po wypełnieniu krótkiej ankiety.” · 30.12.2026 11:08<br>[Strona warunków](https://www.e-domy.pl/kup-projekt-od-autora/)
+- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 31.12.2026 16:37<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)

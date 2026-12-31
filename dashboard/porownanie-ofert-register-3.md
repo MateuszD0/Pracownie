@@ -4,24 +4,24 @@
 
 [← Porównanie ofert](porownanie-ofert.md)
 
-2026-12-30
+2026-12-31
 
-- **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 30.12.2026 10:57<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
+- **pro-arte.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 31.12.2026 16:23<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
 
-- **mgprojekt.com.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami<br>„Przy składaniu zamówienia prosimy o informację o chęci skorzystania z Promocji. Oferta skierowana do Inwestorów bezpośrednio zamawiających w pracowni MG Projekt, oraz do wybranych przedstawicieli. Promocja ograniczona czasowo - trwa tylko od 28 do 30 grudnia 2026 i nie łączy się z innymi promocjami! Promocją objęte są tylko projekty gotowe, w których nie są dokonywane żadne przeróbki w naszej pracowni.” · 30.12.2026 11:12<br>[Strona warunków](https://www.mgprojekt.com.pl/aktualnosci/promocja-cenowa#news)
+- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 31.12.2026 16:40<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1007/trypolis-6)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 30.12.2026 18:17<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **pro-arte.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 31.12.2026 16:40<br>[Strona warunków](https://www.pro-arte.pl/projekty-domow/1008/trypolis-7)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Zyskaj 5% rabatu w 2 minuty” · 30.12.2026 18:17<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
+- **sej-pro.pl · współpracująca** · SWIETA500 · Strona główna<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 31.12.2026 16:24<br>[Strona główna](https://www.sej-pro.pl/#page)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej<br>„Bon nie łączy się z innymi rabatami procentowymi oraz innymi akcjami promocyjnymi Organizatora, chyba że regulamin danej promocji stanowi inaczej.” · 30.12.2026 18:18<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **sej-pro.pl · współpracująca** · SWIETA500 · Karta projektu<br>„Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” · 31.12.2026 16:24<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z kodem rabatowym 5% za wypełnienie ankiety<br>„Promocja nie łączy się z kodem rabatowym 5% za wypełnienie ankiety.” · 30.12.2026 18:18<br>[Strona warunków](https://modernhouse-projekty.pl/regulamin-promocji/#mdh-page)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 15%<br>„15% rabatu na 1 dzień zakupów” · 31.12.2026 16:24<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona główna<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 30.12.2026 10:58<br>[Strona główna](https://planujdom.pl/)
+- **sej-pro.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 10%<br>„10% rabatu przez 12 mies.” · 31.12.2026 16:24<br>[Karta projektu](https://www.sej-pro.pl/projekt/sej-pro-016-energo/#product-4426)
 
-- **planujdom.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 30.12.2026 10:59<br>[Karta projektu](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
+- **domoweklimaty.pl · niewspółpracująca** · Oferta · Strona główna<br>Rabat · 300zł<br>„Zapisz się do newslettera i odbierz 300zł rabatu!” · 31.12.2026 16:20<br>[Strona główna](https://www.domoweklimaty.pl/)
 
-- **planujdom.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 20%<br>Zakres · WSZYSTKIE PROJEKTY DOMÓW<br>„WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” · 30.12.2026 11:14<br>[Strona warunków](https://planujdom.pl/projekty-domow/?promocja=1)
+- **mtmstyl.com.pl · niewspółpracująca** · Oferta · Strona warunków<br>Rabat · 200 zł<br>„Aktualny kosztorys budowlany z rabatem 200 zł (promocją nie są objęte kosztorysy w przygotowaniu oraz kosztorysy do projektów nie objętych promocją).” · 31.12.2026 16:37<br>[Strona warunków](http://www.mtmstyl.com.pl/promocje/promocja-na-projekty-domow-500/#page-main)
 
-- **pro-arte.pl · współpracująca** · Oferta · Karta projektu<br>Rabat · 300 ZŁ<br>„RABAT 300 ZŁ” · 30.12.2026 10:59<br>[Karta projektu](https://www.pro-arte.pl/projekty-domow/1025/trypolis-7-szkielet-drewniany)
+- **projektstodola.pl · niewspółpracująca** · Oferta · Strona warunków<br>Łączenie promocji · nie łączy się z innymi promocjami lub rabatami<br>„Promocja nie łączy się z innymi promocjami lub rabatami.” · 31.12.2026 16:40<br>[Strona warunków](https://projektstodola.pl/regulamin-promocji/)

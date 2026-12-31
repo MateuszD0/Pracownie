@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-04 | Pojawił się komunikat: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| eg-domy.pl · 2026-12-04 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-04 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-04 | Nowy dodatek lub pakiet: „KOSZTORYS BUDOWLANY I PRZEDMIAR ROBÓT” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-04 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| domenadom.pl · 2026-12-04 | „Domena 171 C2NOWOŚĆ” → „Domena 171 C”. | Potwierdzono ponownym odczytem |
-| domenadom.pl · 2026-12-04 | „Domena 171 CNOWOŚĆ” → „Domena 171 C5”. | Potwierdzono ponownym odczytem |
-| domenadom.pl · 2026-12-04 | „Domena 171 C5NOWOŚĆ” → „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Do końca promocji pozostało:” | Sprawdzono w serwisie |
-| dobredomy.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja do –350 zł na wybrane projekty” | Sprawdzono w serwisie |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawie…”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „YouTube (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o współpracy B2B”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | „Katalog Nr 08/26” → „Katalog Nr 09/26”. | Potwierdzono ponownym odczytem |
+| mtmstyl.com.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Mały dom bez kompromisów”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-05 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| mgprojekt.com.pl · 2026-12-05 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „Barlow” → „"HZ Barlow"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| horyzont.com · 2026-12-05 | „"Barlow Condensed"” → „"HZ Barlow Condensed"”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-05 | „"Barlow Semi Condensed"” → „"HZ Barlow Semi Condensed"”. | Zaobserwowana zmiana |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Parametry”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Termoizolacja”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Szczelność”. | Do sprawdzenia |

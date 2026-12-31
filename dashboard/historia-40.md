@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archstodola.pl · 2026-12-04 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-04 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-04 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-04 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
-| pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
-| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „LENS 2 C projekt domu mieszkalnego”. | Potwierdzono ponownym odczytem |
-| modernhouse-projekty.pl · 2026-12-03 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
-| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| hbstudio.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Kosztorysy i materiały do pobrania” | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-03 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Orientacja”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Technologia”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Niskotemperaturowe ogrzewanie podłogowe”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Odzysk ciepła”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Zyski cieplne”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | Nowy dodatek lub pakiet: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-05 | Pojawił się komunikat: „Co dokładnie zawiera kosztorys i w jakiej formie go otrzymam?”. | Zaobserwowana zmiana |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
+| domyzweranda.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Kompletna dokumentacja bez kompromisów”. | Potwierdzono ponownym odczytem |

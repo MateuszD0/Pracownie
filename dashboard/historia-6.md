@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „Promocyjne dodatki”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| domywstylu.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| dominanta.pl · 2026-12-28 | Pojawił się komunikat: „Новинка: Gates of Olympus 1000: скачать приложение на смартфон или ПК”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-28 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| domato.pl · 2026-12-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-28 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-28 | Nowa promocja w komunikacji: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł” | Sprawdzono w serwisie |
-| archi-projekt.com.pl · 2026-12-28 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Nowa promocja w komunikacji: „PROMOCJA -350 zł” | Sprawdzono w serwisie |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-28 | Pojawił się komunikat: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-28 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
+| projektydomowzbali.pl · 2026-12-29 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 177” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 196” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 197” → „Projekt domu PLANUJDOM 173”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |
+| nowoczesne-projektydomow.pl · 2026-12-29 | „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLAB676” → „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLA B676”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | „Stodoła nad stawem – Osiek / Oświęcim” → „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-29 | Pojawił się komunikat: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-29 | „\| 796 opinii \| stan na: 21.12.2026” → „\| 796 opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-29 | „\| 1,2 tys. opinii \| stan na: 21.12.2026” → „\| 1,2 tys. opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-29 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-29 | „eko Typowy 82a pierwotny” → „eko Typowy 86a pierwotny”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-29 | „Uroczy Klasyczny Plus 117” → „Uroczy Klasyczny+ 153”. | Zaobserwowana zmiana |
+| domoweklimaty.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła - parter”. | Potwierdzono ponownym odczytem |

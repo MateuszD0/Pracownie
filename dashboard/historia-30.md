@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „PRZEGLĄDAJ PROJEKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „PRZEJDŹ DO ZAMÓWIENIA”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Parterowy Klasyczny 138”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-09 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
-| domenadom.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Domena 171 C1NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| domdlaciebie.com.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| architeka.pl · 2026-12-09 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-08 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
-| projektyka.pl · 2026-12-08 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-08 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| postawdom24.pl · 2026-12-08 | „Projekt BW-36 wariant 18 bez garażu z zadaszonym tarasem - Pow. użytkowa 99,60m2” → „Projekt domu BW-36 wariant 17 - Pow. użytkowa 106,70m2”. | Zaobserwowana zmiana |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Willa 8 -Jawczyce pod Warszawą”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-16 | Pojawił się komunikat: „2 domki letniskowe – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-16 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia można składać pod numerem telefonu 71 784-39-36, wówczas zostaną Państwo poinformowani o czasie realizacji dodatkowego pakietu.…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| hbstudio.pl · 2026-12-16 | Nie odnotowano wcześniejszego komunikatu: „Wychodząc naprzeciw Państwa oczekiwaniom stworzyliśmy możliwość zakupu pakietu dodatków do większości naszych projektów domów. Dzięki temu…”. W sprawdzonym serwisie znaleziono również: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 157; pisząc do nas e-mail na adres: biuro@hbstudio.pl; wypełniając formularz zamó…” | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Często nowi potencjalni klienci zastanawiają się jak wygląda proces sporządzania projektu indywidualnego i co taki projekt zawiera. Żeby…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Jak wygląda projekt indywidualny?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-16 | W nowym zapisie nie ma komunikatu: „Instalacja fotowoltaiki w domu jednorodzinnym”. | Potwierdzono ponownym odczytem |
+| ecodomy.pl · 2026-12-16 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-16 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| dompp.pl · 2026-12-16 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz, jak nasze projekty powstają naprawdę”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie realizacje →”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | Pojawił się komunikat: „ZOBACZ CENY BUDOWY DOMÓW →”. | Potwierdzono ponownym odczytem |
+| projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz dziennik budowy →”. | Potwierdzono ponownym odczytem |
+| modernhouse-projekty.pl · 2026-12-13 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
+| kreodom.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „NOWOCZESNE DOMY MODUŁOWE – SZYBKI SPOSÓB NA WŁASNY DOM”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-13 | Pojawił się komunikat: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |

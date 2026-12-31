@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-22 → 2026-12-23**
+**2026-12-30 → 2026-12-31**
 
 **Ten sam projekt:** [E-268a Dom parterowy na planie kwadratu](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu.html)
 
-**26 zmian w zapisanym zakresie.**
+**35 zmian w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -18,21 +18,31 @@ Strony porównania: [1](e-domypl.md) · **2**
 
 [Otwórz stronę źródłową](https://www.e-domy.pl/)
 
-**Odczyty:** 22.12.2026 18:10 → 23.12.2026 15:23 (czas polski).
+**Odczyty:** 30.12.2026 10:56 → 31.12.2026 16:20 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Baner | <strong>Jak kupić</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Wysokość budynku</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Powierzchnia zabudowy</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
+| Komunikacja sprzedażowa · Baner | Nie odnotowano w tym odczycie | <strong>Minimalne wymiary działki</strong> | [Otwórz stronę](https://www.e-domy.pl/#splide02-slide01) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/)
 
-**Odczyty:** 22.12.2026 18:10 → 23.12.2026 15:24 (czas polski).
+**Odczyty:** 30.12.2026 10:56 → 31.12.2026 16:21 (czas polski).
 
-**Bez ustalonej zmiany · obserwacje w szczegółach**
+| Zmiana / miejsce | Było | Jest | Źródło |
+| --- | --- | --- | --- |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Wysokość budynku</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Minimalne wymiary działki</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Nowość</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Cena projektu</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Powierzchnia zabudowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Koszt budowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
+| Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Powierzchnia użytkowa</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-23/2026-12-23-2026-12-23t165248.051411-0000-453b5d8d-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
 
 Strony porównania: [1](e-domypl.md) · **2**
 

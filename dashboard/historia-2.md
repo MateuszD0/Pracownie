@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kbprojekt.pl · 2026-12-30 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
-| horyzont.com · 2026-12-30 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| horyzont.com · 2026-12-30 | Zmiana komunikatu oferty: „Do końca promocji: \[licznik\]” → „Do końca promocji: 1 dzień \[licznik\]” | Sprawdzono w serwisie |
-| homekoncept.pl · 2026-12-30 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| projektydomowzbali.pl · 2026-12-29 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| projektydomowzbali.pl · 2026-12-29 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 177” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 196” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 197” → „Projekt domu PLANUJDOM 173”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |
-| nowoczesne-projektydomow.pl · 2026-12-29 | „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLAB676” → „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLA B676”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „wnętrze domu -projekt indywidualny dom nr 15”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „JAK ZABEZPIECZYĆ KONSTRUKCJĘ HALI PRODUKCYJNEJ PRZED KOROZJĄ?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „BIG BAG CZY KONTENER - CO LEPIEJ SPRAWDZI SIĘ PRZY MAŁYM REMONCIE?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „POMYSŁY NA ELEWACJĘ DOMU – JAK WYKORZYSTAĆ BONIE NAROŻNE I LISTWY NA ZAMÓWIENIE?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „JAK DOBRAĆ SZKLANY DASZEK NAD WEJŚCIE DO DOMU?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „POMYSŁY NA ELEWACJĘ DOMU – JAK WYKORZYSTAĆ BONIE NAROŻNE I LISTWY NA ZAMÓWIENIE?”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-31 | Zmiana komunikatu oferty: „Do końca promocji: 1 dzień \[licznik\]” → „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
+| horyzont.com · 2026-12-31 | „Gratisy do projektu” → „Gratisy”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-31 | Pojawił się komunikat: „Gratisy”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Gratisy do projektu”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-31 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| eg-domy.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-31 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
+| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |

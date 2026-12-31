@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| domdlaciebie.com.pl · 2026-12-23 | Pojawił się komunikat: „Tej zimy spełnij marzenia”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
-| dom-projekt.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-23 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
-| archi-projekt.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
-| archeton.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA -350 zł”. W sprawdzonym serwisie znaleziono również: „Promocja 200 zł na zakupy w Empiku” | Do sprawdzenia |
-| alexanderstudio.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-15, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
-| projektyka.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „PARAPETY W NOWYM DOMU. KIEDY JE ZAMÓWIĆ I JAK ZAPLANOWAĆ POMIAR NA ETAPIE BUDOWY”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-22 | Pojawił się komunikat: „CZYM SĄ DOMY SZKIELETOWE I SKĄD WZIĄŁ SIĘ MIT O ICH NIETRWAŁOŚCI? FAKTY I MITY O DOMACH SZKIELETOWYCH”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-22 | Nowa promocja w komunikacji: „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
-| horyzont.com · 2026-12-22 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 D" src="https://homekoncept.com.pl/wp-content/uploads/2026/02/projekt-domu-homekoncept-101-g1-d-zdjecie-0-850x425.jpg" alt="P…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 139 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/10/Projekt-domu-homekoncept-139-b-zdjecie-glowne-hk-850x425.jpg" alt=…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 101 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/HK-101-g1-b-miniatura-1-800x450.jpg" alt="Projekt domu&amp;lt;br&amp;gt…”. | Potwierdzono ponownym odczytem |
+| postawdom24.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja trwa do 22 grudnia 2026”. W sprawdzonym serwisie znaleziono również: „Dostawa i Dodatki” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 169” → „Projekt domu PLANUJDOM 175”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | „Projekt domu PLANUJDOM 194” → „Projekt domu PLANUJDOM 200”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-23 | Pojawił się komunikat: „\[{'@type': 'OfferShippingDetails', 'shippingDestination': \[{'@type': 'DefinedRegion', 'addressCountry': 'PL'}\]}\]”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-23 | Zmiana komunikatu oferty: „AKTUALNE PROMOCJE” → „INSPIRACJE OPUSDOM” | Sprawdzono w serwisie |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-23 | „Michał Starowiński 2026-12-21 \[licznik\]” → „Klaudia Woźniak 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Olka Sobczak 2026-12-21 \[licznik\]” → „Wiola Kukułka 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-23 | „Julia Kostrzewa 2026-12-21 \[licznik\]” → „Ewelina Trznadel 2026-12-22 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dom 32 – Zawadka / Myślenice”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Domek letniskowy na zgłoszenie -Sasino”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-23 | Pojawił się komunikat: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
+| homekoncept.pl · 2026-12-23 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-23 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Co możemy dla Ciebie zrobić?”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie projekty →”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pracownia architektoniczna Tomasz Gut”. | Potwierdzono ponownym odczytem |
+| gutarchitektura.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opcje dodatkowe (po ustaleniu zakresu zmian): \| brak \| + 1000 zł zmiana w projekcie \| + 1500 zł zmiana w projekcie \| + 2000 zł zmiana w projekcie \| + 3000 zł zmiana w projekcie”. | Do sprawdzenia |
+| gutarchitektura.pl · 2026-12-23 | Nowy dodatek lub pakiet: „KOSZTORYS (KOSZTORYS AKTUALNY NA 9.04.2024)” | Sprawdzono w serwisie |

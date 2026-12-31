@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 52 B2" src="https://homekoncept.com.pl/wp-content/uploads/2026/01/homekoncept-52-b2-zdjecie-4-850x425.jpg" alt="Projekt domu&amp;lt;br&amp;g…”. | Potwierdzono ponownym odczytem |
-| homekoncept.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „&lt;img title="Projekt domu&amp;lt;br&amp;gt; HOMEKONCEPT 166 G1 B" src="https://homekoncept.com.pl/wp-content/uploads/2026/09/Projekt-domu-homekoncept-166-g1-b-zdjecie-glowne-850x425.jpg" a…”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway 😉 #HexaGree”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jeśli w naszej autorskiej kolekcji projektów domów nie znalazłeś gotowego rozwiązania, stworzymy dla Ciebie indywidualny projekt domu wysoce energooszczędnego, precyzyjnie dopasow…”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Web Summit 2026 💜✨ Wracam z głową pełną inspiracji”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Kosztorys”. Prawdopodobnie wycofano dodatek lub pakiet w tym miejscu: „Kosztorys” | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Opinie”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Opinie o pracowni”. | Do sprawdzenia |
-| ekoarchitekci.pl · 2026-12-22 | Pojawił się komunikat: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| gutarchitektura.pl · 2026-12-23 | „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans…” → „-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "App…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'MerchantReturnPolicy', 'applicableCountry': 'PL', 'returnPolicyCountry': 'PL', 'returnPolicyCategory': 'https://schema.org/MerchantReturnFiniteReturnWindow', 'merchantR…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Nowy dodatek lub pakiet: „Ściany z betonu komórkowego z ociepleniem 20 cm, dach z 40 cm izolacji i wentylacja mechaniczna z odzyskiem ciepła ograniczają zapotrzebowanie domu na energię do poniżej 30 kWh/m² rocznie. Ogrzewanie może być gazowe alb…” | Sprawdzono w serwisie |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Jakie źródło ciepła wybrać w 2024 roku- pompa ciepła czy kocioł na pellet?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Pan Michał realizował dla mnie projekt indywidualny domu energooszczędnego na działce ze spadkiem. Projekt powstał bardzo szybko, a uzyskanie pozwolenia na budowę ekspresowo. Co w…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Polecam ! Pełny profesjonalizm i świetne podejście do klienta, nie tylko w trakcie trwania umowy ale również "po". Pan Michał to osoba bardzo pomocna i zawsze kiedy miałem jakieko…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Świetny architekt. Zaprojektował nam dom, wcześniej oględziny okolicy, uwzględnienie specyfiki działki, krajobrazu. Bez problemu przyjmował modyfikacje w swoim projekcie, zmiany.…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Budujesz dom i zastanawiasz się, jakie źródło ciepła wybrać? Po zmianach w kwietniu 2022 roku w sposobie rozliczania prosumentów spadła opłacalność instalacji fotowoltaicznych, a…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dodatkowe cechy”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Wybrane opinie o pracowni wystawione w Google, w pełnym brzmieniu. Średnią liczy Google. Nie sprawdzamy, czy ich autorzy byli naszymi klientami. Ocena i liczba opinii: stan na 22.…”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Szczerze polecam!Projekt w 100 procentach stworzony pode mnie. Pan Michał przedstawił swoje pomysły, które były jak najbardziej profesjonalne, ale projekt stworzony idealne tak ja…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla pary lub rodziny z jednym albo dwojgiem dzieci, która chce mieszkać na jednym poziomie. To także dobry wybór dla osób, które mają długą i wąską działkę albo zamieniają większy…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Zobacz wszystkie opinie w Google”. | Do sprawdzenia |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „{'@type': 'OfferShippingDetails', 'shippingRate': {'@type': 'MonetaryAmount', 'value': 0, 'currency': 'PLN'}, 'shippingDestination': {'@type': 'DefinedRegion', 'addressCountry': '…”. | Zaobserwowana zmiana |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Są też dwie łazienki, jedna z wanną i jedna z prysznicem, oraz pomieszczenie gospodarcze na pralkę, suszarkę i urządzenia grzewcze. Nad częścią sypialną jest strych ze składanymi…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Dla kogo jest eko Typowy 85”. | Potwierdzono ponownym odczytem |

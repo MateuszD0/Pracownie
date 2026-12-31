@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026”. W sprawdzonym serwisie znaleziono również: „POWIADOM O DODATKOWEJ PROMOCJI” | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FAQ”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FORUM”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „RABAT 555” | Sprawdzono w serwisie |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „ELEWACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PRODUCENCI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „WIZUALIZACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-28 | Zauważono etykietę: „Do końca promocji:”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-28 | „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥” → „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja kończy się: 30.12.2026” | Sprawdzono w serwisie |
-| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-28 | Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 167”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 177”. | Zaobserwowana zmiana |
+| archi-projekt.com.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
+| archeton.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA -350 zł”. W sprawdzonym serwisie znaleziono również: „Promocja 200 zł na zakupy w Empiku” | Do sprawdzenia |
+| archeton.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 440 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 240 zł”. | Potwierdzono ponownym odczytem |
+| archeton.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 640 zł”. | Potwierdzono ponownym odczytem |
+| alexanderstudio.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-28, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
+| projektyka.pl · 2026-12-30 | Pojawił się komunikat: „8699,- 9199,- Najniższa cena z 30 dni przed obniżką: 9199”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-30 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W PROJEKCIE, KTÓRY SPRZEDAJEMY”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-30 | „Ewelina Trznadel 2026-12-22 \[licznik\]” → „Ewa Trzmelińska 2026-12-29 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-30 | „Klaudia Woźniak 2026-12-22 \[licznik\]” → „Gosia Kossak 2026-12-29 \[licznik\]”. | Potwierdzono ponownym odczytem |

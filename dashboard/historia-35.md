@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-06 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-06 | W nowym zapisie nie ma komunikatu: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| domato.pl · 2026-12-06 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| uarchitekta.pl · 2026-12-05 | „Projekt domu z poddaszem i garażem dwustanowiskowym uA441” → „uA441 Projekt domu z poddaszem i garażem dwustanowiskowym”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2026-12-05 | Nowa promocja w komunikacji: „W PROMOCJI” | Sprawdzono w serwisie |
-| projektyka.pl · 2026-12-05 | Pojawił się komunikat: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
-| projektydomowzbali.pl · 2026-12-05 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| postawdom24.pl · 2026-12-05 | Nowy dodatek lub pakiet: „Dostawa i Dodatki” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Darmowa dostawa”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o adaptacji projektu”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „14 dni na zwrot”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Facebook (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o adaptacji projektu”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Nasze projekty domów piętrowych łączą nowoczesną architekturę z praktycznymi rozwiązaniami, takimi jak przestronne sypialnie z garderobami, dodatkowe łazienki na piętrze czy miejs…”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Koszyk, liczba produktów: 0”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „TikTok (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Jeśli chcesz podjąć z nami współpracę biznesową, również oferujemy taką możliwość. Jesteśmy otwarcie na propozycje współpracy, dlatego też zachęcamy do kontaktu w celu przedstawie…”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „YouTube (otwiera się w nowej karcie)”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Dowiedz się więcej o współpracy B2B”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „możliwość wydzielenia dodatkowych schowków i pomieszczeń gospodarczych.”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Projekty domów z piwnicą – dodatkowa przestrzeń pod ziemią”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-05 | Pojawił się komunikat: „Powierzchnia Kondygnacje Pokaż filtry”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
+| e-domy.pl · 2026-12-08 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2026-12-08 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
+| domy21.pl · 2026-12-08 | „Powierzchnia użytkowa: 112,31 m2” → „Powierzchnia użytkowa: 106,91 m2”. | Potwierdzono ponownym odczytem |
+| dompasja.pl · 2026-12-08 | Pojawił się komunikat: „UTWÓRZ KONTO”. | Do sprawdzenia |
+| dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| archipelag.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Badanie: co decyduje o komforcie na poddaszu? Polacy wskazali 6 kluczowych czynników”. | Potwierdzono ponownym odczytem |
+| archipelag.pl · 2026-12-08 | Pojawił się komunikat: „Beton komórkowy w budownictwie zrównoważonym – właściwości materiału, technologia produkcji i wpływ na środowisko”. | Potwierdzono ponownym odczytem |
+| archi-projekt.com.pl · 2026-12-08 | „Projekty domów z poddaszem (401)” → „Projekty domów z poddaszem (402)”. | Potwierdzono ponownym odczytem |
+| archdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Nowość! Projekt małego domu parterowego Limetka 1 Mini”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-07 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „W PROMOCJI” | Sprawdzono w serwisie |
+| projektyka.pl · 2026-12-07 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „NOWOŚCI PROJEKTOWE”. | Potwierdzono ponownym odczytem |
+| projektydomowzbali.pl · 2026-12-07 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
+| postawdom24.pl · 2026-12-07 | Nowa promocja w komunikacji: „Promocja trwa do 10 grudnia 2026” | Sprawdzono w serwisie |
+| planujdom.pl · 2026-12-07 | „Projekt domu PLANUJDOM 196” → „Projekt domu PLANUJDOM 188”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-07 | „Projekt domu PLANUJDOM 168” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |

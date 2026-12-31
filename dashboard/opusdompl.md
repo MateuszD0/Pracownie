@@ -43,13 +43,13 @@ To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego ob
 
 </details>
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-13-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-13-przed.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-13-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-13-przed.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 30.12.2026 10:58 | Po · 31.12.2026 16:23 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-13-przed.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-13-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-13-przed.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -83,13 +83,13 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 | Funkcjonalności · Opcja na stronie · Karta projektu · Dodaj do koszyka | Nie odnotowano w tym odczycie | <strong>4900,00 zł 1 Wózek</strong> | [Otwórz stronę](https://opusdom.pl/produkt/ami-ii/#:~:text=4900%2C00%20z%C5%82%201%20W%C3%B3zek) |
 | Funkcjonalności · Opcja na stronie · Karta projektu · Dodaj do koszyka | <strong>4165,00 zł 1 Wózek</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://opusdom.pl/produkt/ami-ii/) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-22-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-22-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-22-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 30.12.2026 11:13 | Po · 31.12.2026 16:39 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-22-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-22-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-22-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -112,5 +112,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
 

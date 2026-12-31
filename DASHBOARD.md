@@ -6,7 +6,7 @@
 
 **Porównano obie strony: 94/112 pracowni.** · [Braki porównania (18)](#braki-porównania)
 
-Odczyty **16:18–16:25** czasu polskiego · pełne **189** · częściowe **12** · bez odczytu **23**
+Odczyty **16:18–18:34** czasu polskiego · pełne **189** · częściowe **12** · bez odczytu **23**
 
 ## Najważniejsze zmiany dnia
 
@@ -31,7 +31,7 @@ Dzisiejsze odczyty: 201/224 stron (w tym częściowe: 12). Bez odczytu: 23. Por�
 
 Dla 4 stron dostępny jest tekst, ale ocena grafiki jest ograniczona przez brak czcionek.
 
-Odczyty: 31.12.2026 16:18 – 31.12.2026 16:25, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
+Odczyty: 31.12.2026 16:18 – 31.12.2026 18:34, czas polski. Późniejsze uzupełnienia nie są porannym skanem.
 
 </details>
 
@@ -200,7 +200,7 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 
 **18 pracowni bez pełnego porównania obu stron.** Brak porównania nie oznacza „bez zmian”.
 
-### Odczyty do ponowienia lub sprawdzenia · 19 stron
+### Odczyty do ponowienia lub sprawdzenia · 17 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
@@ -217,9 +217,9 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 | [housecollection.pl](dashboard/housecollectionpl.md#karta-projektu)<br>Karta projektu | **Odczyt częściowy**<br>Niezaładowane obrazy/style z hostów: housecollection.pl | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 | [modernhouse-projekty.pl](dashboard/modernhouse-projektypl.md#strona-główna)<br>Strona główna | **Odczyt częściowy**<br>Widoczny panel cookies może zasłaniać ofertę; potrzebna reguła adaptera. | Naprawić niepełny odczyt; dostępne fragmenty nie wystarczają do oceny całej strony. |
 
-[Dalsze strony 13–19](dashboard/odczyty-repair-2.md)
+[Dalsze strony 13–17](dashboard/odczyty-repair-2.md)
 
-### Dostęp lub adres wymaga potwierdzenia · 6 stron
+### Dostęp lub adres wymaga potwierdzenia · 8 stron
 
 | Pracownia / strona | Stan odczytu | Co dalej |
 | --- | --- | --- |
@@ -229,6 +229,8 @@ Dalsze zdarzenia: [Część 2](dashboard/weryfikacja-partner-2.md)
 | [domyzmieta.pl](dashboard/domyzmietapl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
 | [improjekty.pl](dashboard/improjektypl.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 | [lk-projekt.pl](dashboard/lk-projektpl.md#strona-główna)<br>Strona główna | **Dostęp odrzucony przez serwis**<br>Witryna blokuje dostęp ze skanera (403). | Potrzebne dopuszczenie odczytu przez właściciela witryny lub inne udostępnione źródło. |
+| [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md#strona-główna)<br>Strona główna | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
+| [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md#karta-projektu)<br>Karta projektu | **Adres WWW nie działa**<br>Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Zweryfikować aktualny adres pracowni; ponowienie nie odtworzy brakującej historii. |
 
 ### Wybór karty zależy od odczytu strony głównej · 7 stron
 
@@ -456,6 +458,13 @@ Historia zdarzeń (3098): [1](dashboard/historia-1.md) · [2](dashboard/historia
 - **sprytnaoaza.pl**: Realizuj zakup · od 2026-11-16; następna próba: 2027-01-01
 - **archi-projekt.com.pl**: Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł · od 2026-10-30; następna próba: 2027-01-01
 - **mgprojekt.com.pl**: Promocja w MGPROJEKT · od 2026-10-30; następna próba: 2027-01-01
+
+<details><summary>Wcześniejsze wydania tego dnia</summary>
+
+- [31.12.2026 16:52](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
+
+</details>
+
 <details><summary>Zakres odczytów i techniczne obserwacje</summary>
 
 Strony główne: 97/112; stałe karty: 95/112; łącznie 192/224 stron z porównaniem.
@@ -477,7 +486,7 @@ różnice obrazu bez jednoznacznego opisu: **18 pracowni**.
 
 | Pracownia / strona | Co wykryto | Podstawa |
 | --- | --- | --- |
-| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-1-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-1-po.jpg) |
+| [alexanderstudio.pl](dashboard/alexanderstudiopl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-1-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-1-po.jpg) |
 | [archdesign.pl](dashboard/archdesignpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [archi-projekt.com.pl](dashboard/archi-projektcompl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [dom-projekt.pl](dashboard/dom-projektpl.md#strona-główna) · główna | Inna kolejność lub aktywny slajd istniejących grafik | Różnica zrzutów; przyczyna niepotwierdzona.  |
@@ -493,8 +502,8 @@ różnice obrazu bez jednoznacznego opisu: **18 pracowni**.
 | [polskiedomki.pl](dashboard/polskiedomkipl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [praktyczneprojekty.pl](dashboard/praktyczneprojektypl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
 | [projektydomow.redcart.pl](dashboard/projektydomowredcartpl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona.  |
-| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-16-po.jpg) |
-| [zbudujsamdom.pl](dashboard/zbudujsamdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-dowod-36-po.jpg) |
+| [projektydomowzbali.pl](dashboard/projektydomowzbalipl.md#karta-projektu) · stały projekt | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-16-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-16-po.jpg) |
+| [zbudujsamdom.pl](dashboard/zbudujsamdompl.md#strona-główna) · główna | Różnica zrzutów: górna część strony — przyczyna nieustalona | Różnica zrzutów; przyczyna niepotwierdzona. [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-36-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-36-po.jpg) |
 
 </details>
 
@@ -577,7 +586,7 @@ Kliknij pracownię, aby zobaczyć porównanie obu stron i dowody. „Bez ustalon
 | [opushome.pl](dashboard/opushomepl.md) · **KZM** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [partero.pl](dashboard/parteropl.md) · **ZGE** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [pioroarchitekci.pl](dashboard/pioroarchitekcipl.md) · **KZN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
-| [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md) · **WWC** | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. | Brak odczytu · Strona lub kontrolka nie odpowiedziała w limicie czasu. |
+| [pracowniaprojektowa.info](dashboard/pracowniaprojektowainfo.md) · **WWC** | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. | Brak odczytu · Adres domeny nie rozwiązuje się w DNS; nie można otworzyć strony. |
 | [pro-arte.pl](dashboard/pro-artepl.md) · **SLN** | Bez zmian w zapisanej komunikacji | Bez zmian w zapisanej komunikacji |
 | [projekty.nordarchitekci.pl](dashboard/projektynordarchitekcipl.md) · **GDH** | Bez ustalonej zmiany · obserwacje w szczegółach | Bez zmian w zapisanej komunikacji |
 | [projektymalachit.pl](dashboard/projektymalachitpl.md) · **SLS** | Niepełny zakres porównania | Niepełny zakres porównania |

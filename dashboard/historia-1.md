@@ -8,8 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl · 2026-12-31 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
 | sej-pro.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
+| sej-pro.pl · 2026-12-31 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
 | projektyzwizja.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.12.2026”. W sprawdzonym serwisie znaleziono również: „KOSZTORYS (450 ZŁ)” | Do sprawdzenia |
 | projektyzwizja.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
 | projektyzwizja.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
@@ -17,13 +17,13 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektydomowzbali.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
 | postawdom24.pl · 2026-12-31 | „Autorska kolekcja projektów 2026” → „Autorska kolekcja projektów 2027”. | Potwierdzono ponownym odczytem |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 170” → „Projekt domu PLANUJDOM 199”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 193” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 178”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
 | opusdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „AKTUALNE PROMOCJE”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA ADAPTACJĘ” | Do sprawdzenia |
+| opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
 | opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Poprzednie promocje”. | Do sprawdzenia |
 | opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Następne promocje”. | Do sprawdzenia |
 | mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |

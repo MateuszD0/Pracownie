@@ -42,7 +42,7 @@ Strony porównania: [1](e-domypl.md) · **2**
 | Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Koszt budowy</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 | Komunikacja sprzedażowa · Baner · Karta projektu · PARTER | <strong>Powierzchnia użytkowa</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.e-domy.pl/projekt-domu-e-268a-dom-parterowy-na-planie-kwadratu/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
 
 Strony porównania: [1](e-domypl.md) · **2**
 

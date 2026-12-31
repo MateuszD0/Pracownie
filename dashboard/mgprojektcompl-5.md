@@ -57,7 +57,7 @@ Strony porównania: [1](mgprojektcompl.md) · [2](mgprojektcompl-2.md) · [3](mg
 | Zmiany wyglądu · Układ · Dodaj projekt do ulubionych | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>68 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.mgprojekt.com.pl/amber-5#product) |
 | Zmiany wyglądu · Układ · Czytaj więcej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>68 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.mgprojekt.com.pl/amber-5#comments) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t151814.619851-0000-11fbbcdd-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
 
 Strony porównania: [1](mgprojektcompl.md) · [2](mgprojektcompl-2.md) · [3](mgprojektcompl-3.md) · [4](mgprojektcompl-4.md) · **5** · [6](mgprojektcompl-6.md) · [7](mgprojektcompl-7.md) · [8](mgprojektcompl-8.md)
 

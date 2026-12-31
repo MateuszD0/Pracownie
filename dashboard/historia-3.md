@@ -8,8 +8,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
 | e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |

@@ -25,7 +25,7 @@ Obniżki **0** · podwyżki **10** · porównane ceny **68/112 projektów**.
 
 <details><summary>Zakres, godziny i publikacja raportu</summary>
 
-<!-- delivery:2026-12-31 -->Planowany start skanu: 09:00 · Termin publikacji: brak potwierdzonej godziny · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
+<!-- delivery:2026-12-31 -->Planowany start skanu: 09:00 · Pierwsza publikacja: 16:54 · E-mail: wysyłka niewłączona · czas polski.<!-- /delivery -->
 
 Dzisiejsze odczyty: 201/224 stron (w tym częściowe: 12). Bez odczytu: 23. Porównanie dzień do dnia wymaga także zapisu z wczoraj.
 

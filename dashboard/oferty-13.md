@@ -8,11 +8,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| mgprojekt.com.pl | Pakiet gruntowa pompa ciepła | Obecna w zapisie · 31.12.2026 16:22<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | Pakiet odkurzacz centralny | Obecna w zapisie · 31.12.2026 16:22<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | Pakiet płaszcz wodny | Obecna w zapisie · 31.12.2026 16:22<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | Pakiet instalacja solarna | Obecna w zapisie · 31.12.2026 16:22<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
-| mgprojekt.com.pl | Pakiet energooszczędny | Obecna w zapisie · 31.12.2026 16:22<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet odkurzacz centralny | Obecna w zapisie · 01.01.2027 12:53<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet płaszcz wodny | Obecna w zapisie · 01.01.2027 12:53<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet instalacja solarna | Obecna w zapisie · 01.01.2027 12:53<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
+| mgprojekt.com.pl | Pakiet energooszczędny | Obecna w zapisie · 01.01.2027 12:53<br>[Źródło](https://www.mgprojekt.com.pl/amber-5) |
 | modernhouse-projekty.pl | Do każdego zamówienia dołączamy komplet praktycznych dodatków, które ułatwią Ci start budowy: elegancką teczkę na dokumentację, profesjonalną tablicę informacyjną wymaganą na placu budowy oraz darmową dostawę kurierem InPost na terenie całej Polski. | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Kupując projekt w Modern House – otrzymujesz bezpłatny dostęp do wiedzy i doświadczenia jego autora. Masz pytania, wątpliwości lub potrzebujesz wsparcia? Skontaktuj się bezpośrednio z projektantem. Służymy pomocą zarówno przed zakupem, jak i podczas adaptacji, budowy czy ewentualnych zmian – jesteśmy z Tobą przez cały proces. | Obecna w zapisie · 13.12.2026 14:57 · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) · [Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Idea „mniej znaczy więcej” wymaga od nas dyscypliny oraz świadomości. Intencjonalnie rezygnując ze zbędnych elementów, unikamy taniej efektowności. W zamian, zbliżamy się do rzeczywistego piękna, które nie potrzebuje żadnych dodatków ani ozdób. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/) |
@@ -33,3 +32,4 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | modernhouse-projekty.pl | Zyskaj 5% rabatu w 2 minuty | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś. | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
 | modernhouse-projekty.pl | Wszystko, czego potrzebujesz – w cenie projektu! | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |
+| modernhouse-projekty.pl | Bezpłatna analiza działki i zgodności z WZ lub MPZP \* | Obecna w zapisie · 13.12.2026 14:57<br>[Źródło](https://modernhouse-projekty.pl/projekt/newhouse-761/) |

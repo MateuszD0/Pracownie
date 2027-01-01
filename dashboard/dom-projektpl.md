@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-30 → 2026-12-31**
+**2026-12-31 → 2027-01-01**
 
 **Ten sam projekt:** [gryfice 31 pcr](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-**5 zmian w zapisanym zakresie.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,21 +16,33 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://www.dom-projekt.pl/)
 
-**Odczyty:** 30.12.2026 10:55 → 31.12.2026 16:19 (czas polski).
+**Odczyty:** 31.12.2026 16:19 → 01.01.2027 12:51 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Fdom-projekt.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.dom-projekt.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Fdom-projekt.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.dom-projekt.pl%2F%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
-<details><summary>Obserwacje pomocnicze (45) — nie są ustaloną zmianą oferty</summary>
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-po.jpg)
+
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 31.12.2026 16:19 | Po · 01.01.2027 12:51 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+<details><summary>Obserwacje pomocnicze (57) — nie są ustaloną zmianą oferty</summary>
 
 - Element zapisanej listy projektów; obserwacja katalogu.
 
 Przykłady z zapisów:
 
-- gronów bb 70 88.48m² → lisowo aa 70 83.48m²
-- alamowo 13 dwk 139.67m² → brak
-- gródek 33 dws 70.78m² → brak
+- brzoza dws x 122.03m² → brak
+- brak → żarki aa 70 dw 93.49m²
+- zawojowo bb 70 dws 89.28m² → gładowo aa 70 dws 90.26m²
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
@@ -40,68 +52,21 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 **Inna kolejność lub aktywny slajd istniejących grafik**
 
-Porównanie: 30.12.2026 10:55 → 31.12.2026 16:19 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
+Porównanie: 31.12.2026 16:19 → 01.01.2027 12:51 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
 [Otwórz stronę](https://www.dom-projekt.pl/)
 
-
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-39-po.jpg)
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
 
-**Odczyty:** 30.12.2026 10:55 → 31.12.2026 16:19 (czas polski).
+**Odczyty:** 31.12.2026 16:19 → 01.01.2027 12:51 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Fdom-projekt.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.dom-projekt.pl%2Fprojekt-gryfice-31-pcr%2C1840.html%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Fdom-projekt.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fwww.dom-projekt.pl%2Fprojekt-gryfice-31-pcr%2C1840.html%0A%0AOpis%3A)
 
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Promocje i rabaty · Przycisk / wezwanie do działania | <strong>regulaminem promocji</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) |
-| Promocje i rabaty · Opis i argumenty oferty | <strong>Promocja! Oszczędzasz 200 zł</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) |
-| Funkcjonalności · Opcja na stronie | <strong>KUP TERAZ 5280 zł</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) |
-| Funkcjonalności · Opcja na stronie | Nie odnotowano w tym odczycie | <strong>KUP TERAZ 5480 zł</strong> | [Otwórz stronę](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html#:~:text=KUP%20TERAZ%205480%20z%C5%82) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>176 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) |
+**Bez zmian w zapisanej komunikacji**
 
-**Wynik sprawdzenia oferty:** Komunikat zniknął. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.”
-
-<details><summary>Źródła i zakres weryfikacji</summary>
-
-- [Warunki oferty](https://www.dom-projekt.pl/regulamin-promocja.html): Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.
-- [Warunki oferty](https://www.dom-projekt.pl/regulamin-promocja.html): Promocja prowadzona jest na terytorium Rzeczpospolitej Polskiej.
-- [Warunki oferty](https://www.dom-projekt.pl/regulamin-promocja.html): Promocja nie łączy się z innymi prowadzonymi przez Organizatora promocjami, upustami lub rabatami.
-- [Sprawdzona strona](https://www.dom-projekt.pl/) · 31.12.2026 16:19 · odczyt poprawny
-- [Sprawdzona strona](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) · 31.12.2026 16:19 · odczyt poprawny
-- [Sprawdzona strona](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html) · 31.12.2026 16:30 · odczyt poprawny
-- [Sprawdzona strona](https://www.dom-projekt.pl/regulamin-promocja.html) · 31.12.2026 16:30 · odczyt poprawny
-
-To inne lub dodatkowe komunikaty; nie potwierdzają zakończenia ani dalszego obowiązywania konkretnej wcześniejszej promocji.
-
-</details>
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-5-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-5-po.jpg)
-
-<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
-
-| Przed · 30.12.2026 10:55 | Po · 31.12.2026 16:19 |
-| --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-5-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-5-po.jpg) |
-
-Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
-
-</details>
-
-<details><summary>Obserwacje pomocnicze (2) — nie są ustaloną zmianą oferty</summary>
-
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
-
-Przykłady z zapisów:
-
-- 1280 × 3294 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 3118 px; położenie: 0 px od lewej, 0 px od góry
-- 1152 × 2811 px; położenie: 64 px od lewej, 193 px od góry → 1152 × 2636 px; położenie: 64 px od lewej, 193 px od góry
-
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
-
-</details>
-
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-porownanie.html)
 

@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-30 → 2026-12-31**
+**2026-12-31 → 2027-01-01**
 
 **Ten sam projekt:** [Dom jednorodzinny parterowy z antresolą KRZNA 49C](https://skahus.pl/produkt/dom-jednorodzinny-parterowy-z-antresola-krzna-49c/)
 
@@ -16,9 +16,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://skahus.pl/)
 
-**Odczyty:** 30.12.2026 11:00 → 31.12.2026 16:24 (czas polski).
+**Odczyty:** 31.12.2026 16:24 → 01.01.2027 12:54 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Fskahus.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Fskahus.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2F%0A%0AOpis%3A)
 
 **Bez zmian w zapisanej komunikacji**
 
@@ -26,9 +26,9 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://skahus.pl/produkt/dom-jednorodzinny-parterowy-z-antresola-krzna-49c/)
 
-**Odczyty:** 30.12.2026 11:00 → 31.12.2026 16:24 (czas polski).
+**Odczyty:** 31.12.2026 16:24 → 01.01.2027 12:54 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Fskahus.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2Fprodukt%2Fdom-jednorodzinny-parterowy-z-antresola-krzna-49c%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Fskahus.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fskahus.pl%2Fprodukt%2Fdom-jednorodzinny-parterowy-z-antresola-krzna-49c%2F%0A%0AOpis%3A)
 
 **Bez ustalonej zmiany · obserwacje w szczegółach**
 
@@ -38,11 +38,11 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 Przykłady z zapisów:
 
-- 1280 × 2798 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 2887 px; położenie: 0 px od lewej, 0 px od góry
+- 1280 × 2887 px; położenie: 0 px od lewej, 0 px od góry → 1280 × 2798 px; położenie: 0 px od lewej, 0 px od góry
 
 Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-porownanie.html)
 

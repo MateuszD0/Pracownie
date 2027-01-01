@@ -4,11 +4,11 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-30 → 2026-12-31**
+**2026-12-31 → 2027-01-01**
 
 **Ten sam projekt:** [Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł](https://archiportal.pl/projekt-tracja11-sd)
 
-**1 zmian w zapisanym zakresie.**
+**Bez ustalonych zmian biznesowych w zapisanym zakresie.**
 
 Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie zmiany. Pełny zapis pozostaje w HTML i dzienniku CSV.
 
@@ -16,52 +16,43 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 [Otwórz stronę źródłową](https://archiportal.pl/)
 
-**Odczyty:** 30.12.2026 10:54 → 31.12.2026 16:19 (czas polski).
+**Odczyty:** 31.12.2026 16:19 → 01.01.2027 12:50 (czas polski).
 
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Farchiportal.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Farchiportal.pl%2F%0A%0AOpis%3A)
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Farchiportal.pl%2Fglowna%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Farchiportal.pl%2F%0A%0AOpis%3A)
 
-**Bez zmian w zapisanej komunikacji**
+**Bez ustalonej zmiany · obserwacje w szczegółach**
 
-## Karta projektu
-
-[Otwórz stronę źródłową](https://archiportal.pl/projekt-tracja11-sd)
-
-**Odczyty:** 30.12.2026 10:54 → 31.12.2026 16:19 (czas polski).
-
-[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2026-12-31%2Farchiportal.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Farchiportal.pl%2Fprojekt-tracja11-sd%0A%0AOpis%3A)
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Komunikacja sprzedażowa · Nagłówek | Tracja 11 Strop drewniany wersja podstawowa 4 199 <strong>zł4 099 </strong>zł | Tracja 11 Strop drewniany wersja podstawowa 4 199 zł | [Otwórz stronę](https://archiportal.pl/projekt-tracja11-sd) |
-
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-23-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-23-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 30.12.2026 10:54 | Po · 31.12.2026 16:19 |
+| Przed · 31.12.2026 16:19 | Po · 01.01.2027 12:50 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-23-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-23-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-<details><summary>Obserwacje pomocnicze (20) — nie są ustaloną zmianą oferty</summary>
+### Grafika i wygląd — różnica do obejrzenia
 
-- Sam zapis kwoty; ceny są w szczegółach.
-- Fragment pojawił się tylko w jednym zapisie; brak dopasowanego miejsca przed / po.
-- Drobne przesunięcie układu; nie ustalono zmiany komunikacji.
-- Zmiana wymiarów całego dokumentu; nie wskazuje, który element projektu graficznego zmieniono.
+**Różnica zrzutów: górna część strony — przyczyna nieustalona**
 
-Przykłady z zapisów:
+Porównanie: 31.12.2026 16:19 → 01.01.2027 12:50 (czas polski). Różnica zrzutów nie potwierdza sama w sobie zmiany oferty ani przebudowy strony.
 
-- 100 zł → brak
-- Najniższa cena z ostatnich 30 dni: 3 999 zł → brak
-- 615 × 500 px; położenie: 89 px od lewej, 4053 px od góry → 615 × 500 px; położenie: 89 px od lewej, 4026 px od góry
+[Otwórz stronę](https://archiportal.pl/)
 
-Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
+[Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-35-po.jpg)
 
-</details>
+## Karta projektu
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
+[Otwórz stronę źródłową](https://archiportal.pl/projekt-tracja11-sd)
+
+**Odczyty:** 31.12.2026 16:19 → 01.01.2027 12:51 (czas polski).
+
+[Zgłoś pominiętą zmianę](https://github.com/MateuszD0/Pracownie/issues/new?title=Pomini%C4%99ta+zmiana+%5B2027-01-01%2Farchiportal.pl%2Fprojekt%5D&body=Opisz+zmian%C4%99%2C+kt%C3%B3r%C4%85+monitor+pomin%C4%85%C5%82%2C+oraz+kiedy+j%C4%85+zauwa%C5%BCono.%0A%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Farchiportal.pl%2Fprojekt-tracja11-sd%0A%0AOpis%3A)
+
+**Bez zmian w zapisanej komunikacji**
+
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-porownanie.html)
 

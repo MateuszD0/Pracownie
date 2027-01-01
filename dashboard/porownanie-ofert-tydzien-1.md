@@ -34,6 +34,8 @@
 
 - **eg-domy.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-31 · Współpracujące z nami<br>5 699,00 zł → 5 949,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)
 
+- **lipinscy.pl · współpracująca** · Podwyżka ceny projektu<br>2027-01-01 · Współpracujące z nami<br>15 570,00 zł → 15 970,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
+
 - **mgprojekt.com.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-31 · Współpracujące z nami<br>5 512,00 zł → 6 890,00 zł<br>[Źródło](https://www.mgprojekt.com.pl/amber-5)
 
 - **planujdom.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-31 · Współpracujące z nami<br>2 368,00 zł → 2 960,00 zł<br>[Źródło](https://planujdom.pl/projekty-domow/projekt-domu-d-072/)
@@ -53,8 +55,6 @@
 - **studioatrium.pl · niewspółpracująca** · Podwyżka ceny projektu<br>2026-12-28 · Niewspółpracujące z nami<br>3 844,00 zł → 4 399,00 zł<br>[Źródło](https://www.studioatrium.pl/projekty-domow/Rodrigo-sz,1730.html)
 
 - **horyzont.com · współpracująca** · Obniżka ceny projektu<br>2026-12-22 · Współpracujące z nami<br>4 200,00 zł → 3 360,00 zł<br>[Źródło](https://horyzont.com/projekty-domow/erni-2)
-
-- **lipinscy.pl · współpracująca** · Obniżka ceny projektu<br>2026-12-18 · Współpracujące z nami<br>15 970,00 zł → 15 570,00 zł<br>[Źródło](https://lipinscy.pl/projekt/annecy/)
 
 - **archeton.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>3 640,00 zł → 3 990,00 zł<br>[Źródło](https://archeton.pl/strona-glowna/1880-projekt-domu-celia-mini.html)
 

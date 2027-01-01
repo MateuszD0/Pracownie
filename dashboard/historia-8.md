@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| projektyzwizja.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja kończy się: 30.12.2026” | Sprawdzono w serwisie |
-| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-28 | Nowa promocja w komunikacji: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;” | Sprawdzono w serwisie |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 167”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 214” → „Projekt domu PLANUJDOM 177”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-28 | „Projekt domu PLANUJDOM 165” → „Projekt domu PLANUJDOM 212”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-28 | Zmiana komunikatu oferty: „INSPIRACJE OPUSDOM” → „AKTUALNE PROMOCJE” | Sprawdzono w serwisie |
-| mtmstyl.com.pl · 2026-12-28 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Co zawiera gotowy projekt domu i na czym polega adaptacja?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Nowy dodatek lub pakiet: „wysyłka kurierem w cenie (Polska)” | Sprawdzono w serwisie |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „adaptacja do działki osobno, w naszej pracowni od 6000 zł”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „eko Typowy 85cena projektu: 5500 zł”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Jak dobrać projekt domu do wąskiej działki?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowe projekty domów energooszczędnych”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Gotowy projekt to kompletna dokumentacja domu, ale jeszcze nie Twojej budowy. Zanim trafi do urzędu, uprawniony projektant musi dopasować go do działki. To właśnie adaptacja.”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2026-12-29 | „\| 1,2 tys. opinii \| stan na: 21.12.2026” → „\| 1,2 tys. opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-29 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2026-12-29 | „eko Typowy 82a pierwotny” → „eko Typowy 86a pierwotny”. | Potwierdzono ponownym odczytem |
+| domyzweranda.pl · 2026-12-29 | „Uroczy Klasyczny Plus 117” → „Uroczy Klasyczny+ 153”. | Zaobserwowana zmiana |
+| domoweklimaty.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła - parter”. | Potwierdzono ponownym odczytem |
+| archstodola.pl · 2026-12-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
+| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026”. W sprawdzonym serwisie znaleziono również: „POWIADOM O DODATKOWEJ PROMOCJI” | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
+| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |

@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-31 | Pojawił się komunikat: „Uroczy Komfort 130 – wariant 119”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-31 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
-| domywstylu.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| domywstylu.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| dompp.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
-| dom-projekt.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja! Oszczędzasz 200 zł”. W sprawdzonym serwisie znaleziono również: „Promocja trwa od dnia 28.12.2026 roku do dnia 30.12.2026 roku.” | Do sprawdzenia |
-| dom-projekt.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „regulaminem promocji”. | Do sprawdzenia |
-| archstodola.pl · 2026-12-31 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-31 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-31 | Pojawił się komunikat: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
-| archipelag.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDZIEŃ - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| archi-projekt.com.pl · 2026-12-31 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
+| opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Poprzednie promocje”. | Do sprawdzenia |
+| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Następne promocje”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-31 | Pojawił się komunikat: „Szanowni Państwo, 31.12.2026 biuro pracowni będzie nieczynne, zamówienia prosimy składać przez formularz na naszej stronie www, lub przez mail: b.rojek@mgprojekt.com.pl. Przeprasz…”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „wnętrze domu -projekt indywidualny dom nr 15”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „JAK ZABEZPIECZYĆ KONSTRUKCJĘ HALI PRODUKCYJNEJ PRZED KOROZJĄ?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „BIG BAG CZY KONTENER - CO LEPIEJ SPRAWDZI SIĘ PRZY MAŁYM REMONCIE?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „POMYSŁY NA ELEWACJĘ DOMU – JAK WYKORZYSTAĆ BONIE NAROŻNE I LISTWY NA ZAMÓWIENIE?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „JAK DOBRAĆ SZKLANY DASZEK NAD WEJŚCIE DO DOMU?”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | Pojawił się komunikat: „POMYSŁY NA ELEWACJĘ DOMU – JAK WYKORZYSTAĆ BONIE NAROŻNE I LISTWY NA ZAMÓWIENIE?”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2026-12-31 | „Gratisy do projektu” → „Gratisy”. | Zaobserwowana zmiana |
+| horyzont.com · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Gratisy do projektu”. | Do sprawdzenia |
+| horyzont.com · 2026-12-31 | Zmiana komunikatu oferty: „Do końca promocji: 1 dzień \[licznik\]” → „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
+| horyzont.com · 2026-12-31 | Pojawił się komunikat: „Gratisy”. | Zaobserwowana zmiana |
+| hexagreen.pl · 2026-12-31 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |

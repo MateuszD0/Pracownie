@@ -6,85 +6,59 @@
 
 [horyzont.com — wszystkie odczyty](horyzontcom.md)
 
-## Zdarzenie 940a2d9ee6b40df5
+## Zdarzenie 3c9b8ec290d30761
 
-**Zmiana komunikatu oferty: „Do końca promocji: 1 dzień \[licznik\]” → „Do końca promocji: \[licznik\]”**
+**Nowa promocja w komunikacji: „Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.”**
 
 **Sprawdzono w serwisie** · Kod lub oferta są opublikowane w serwisie; nie sprawdzano realizacji zamówienia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Promocje i rabaty · Opis i argumenty oferty | Do końca promocji: <strong>1 dzień </strong>\[licznik\] | Do końca promocji: \[licznik\] | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#j2commerce-promo-144) |
+| Promocje i rabaty · Opis i argumenty oferty | Nie odnotowano w tym odczycie | <strong>Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.</strong> | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#j2commerce-promo-144) |
 
 [Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-promo-144)
 
-Liczba źródłowych obserwacji: 2. Pełne zapisy pozostają w szczegółach pracowni.
+Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
-| Przed · 30.12.2026 10:57 | Po · 31.12.2026 16:21 |
+| Przed · 31.12.2026 16:21 | Po · 01.01.2027 12:52 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-10-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-dowod-10-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-2-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
 </details>
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F940a2d9ee6b40df5%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Zmiana+komunikatu+oferty%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+1+dzie%C5%84+%5Blicznik%5D%E2%80%9D+%E2%86%92+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F940a2d9ee6b40df5%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Zmiana+komunikatu+oferty%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+1+dzie%C5%84+%5Blicznik%5D%E2%80%9D+%E2%86%92+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F940a2d9ee6b40df5%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Zmiana+komunikatu+oferty%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+1+dzie%C5%84+%5Blicznik%5D%E2%80%9D+%E2%86%92+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A)
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2F3c9b8ec290d30761%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EPromocja+zako%C5%84czona.+Od%C5%9Bwie%C5%BC+stron%C4%99%2C+aby+sprawdzi%C4%87+aktualn%C4%85+cen%C4%99.%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2F3c9b8ec290d30761%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EPromocja+zako%C5%84czona.+Od%C5%9Bwie%C5%BC+stron%C4%99%2C+aby+sprawdzi%C4%87+aktualn%C4%85+cen%C4%99.%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2F3c9b8ec290d30761%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nowa+promocja+w+komunikacji%3A+%E2%80%9EPromocja+zako%C5%84czona.+Od%C5%9Bwie%C5%BC+stron%C4%99%2C+aby+sprawdzi%C4%87+aktualn%C4%85+cen%C4%99.%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23j2commerce-promo-144%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 
-## Zdarzenie 3aacab7e9e0dac55
+## Zdarzenie a67752314d23b2b3
 
-**„Gratisy do projektu” → „Gratisy”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Dodatki i pakiety · Przycisk / wezwanie do działania · Karta projektu · INFO | Gratisy<strong> do projektu</strong> | Gratisy | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#uk-tab-8) |
-
-[Karta projektu](https://horyzont.com/projekty-domow/erni-2#uk-tab-8)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F3aacab7e9e0dac55%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D+%E2%86%92+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23uk-tab-8%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F3aacab7e9e0dac55%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D+%E2%86%92+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23uk-tab-8%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F3aacab7e9e0dac55%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D+%E2%86%92+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23uk-tab-8%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie 9ac2accddf8a8bc1
-
-**Pojawił się komunikat: „Gratisy”.**
-
-**Zaobserwowana zmiana** · —
-
-| Zmiana / miejsce | Było | Jest | Źródło |
-| --- | --- | --- | --- |
-| Dodatki i pakiety · Opcja na stronie · Karta projektu · INFO | Nie odnotowano w tym odczycie | <strong>Gratisy</strong> | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2#:~:text=Gratisy) |
-
-[Karta projektu](https://horyzont.com/projekty-domow/erni-2#:~:text=Gratisy)
-
-Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
-
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F9ac2accddf8a8bc1%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23%3A~%3Atext%3DGratisy%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F9ac2accddf8a8bc1%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23%3A~%3Atext%3DGratisy%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F9ac2accddf8a8bc1%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Pojawi%C5%82+si%C4%99+komunikat%3A+%E2%80%9EGratisy%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%23%3A~%3Atext%3DGratisy%0A%0AOpcjonalny+komentarz%3A)
-
-Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
-
-## Zdarzenie 40e27860fb642df0
-
-**W nowym zapisie nie ma komunikatu: „Gratisy do projektu”.**
+**Nie odnotowano wcześniejszego komunikatu: „Do końca promocji: \[licznik\]”. W sprawdzonym serwisie znaleziono również: „Dodatki z rabatem”**
 
 **Do sprawdzenia** · Monitor sprawdzi ofertę ponownie; brak baneru nie potwierdza jej zakończenia.
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Dodatki i pakiety · Opcja na stronie · Karta projektu · INFO | <strong>Gratisy do projektu</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2) |
+| Promocje i rabaty · Opis i argumenty oferty | <strong>Do końca promocji: \[licznik\]</strong> | Nie odnotowano w tym odczycie | [Otwórz stronę](https://horyzont.com/projekty-domow/erni-2) |
 
 [Karta projektu](https://horyzont.com/projekty-domow/erni-2)
 
 Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pracowni.
 
-**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F40e27860fb642df0%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F40e27860fb642df0%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2026-12-31%2F40e27860fb642df0%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+W+nowym+zapisie+nie+ma+komunikatu%3A+%E2%80%9EGratisy+do+projektu%E2%80%9D.%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A)
+<details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
+
+| Przed · 31.12.2026 16:21 | Po · 01.01.2027 12:52 |
+| --- | --- |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-2-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-dowod-2-po.jpg) |
+
+Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
+
+</details>
+
+**Twoja ocena:** brak oceny. Oceń alert: [Trafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2Fa67752314d23b2b3%5D+TRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDodatki+z+rabatem%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A) · [Nietrafny](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2Fa67752314d23b2b3%5D+NIETRAFNY&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDodatki+z+rabatem%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A) · [Nie wiem](https://github.com/MateuszD0/Pracownie/issues/new?title=Ocena+alertu+%5B2027-01-01%2Fa67752314d23b2b3%5D+NIE+WIEM&body=Ocena+alertu+z+dashboardu.+Po+sprawdzeniu+kliknij+%E2%80%9ESubmit+new+issue%E2%80%9D.%0A%0APracownia%3A+horyzont.com%0AZdarzenie%3A+Nie+odnotowano+wcze%C5%9Bniejszego+komunikatu%3A+%E2%80%9EDo+ko%C5%84ca+promocji%3A+%5Blicznik%5D%E2%80%9D.+W+sprawdzonym+serwisie+znaleziono+r%C3%B3wnie%C5%BC%3A+%E2%80%9EDodatki+z+rabatem%E2%80%9D%0A%C5%B9r%C3%B3d%C5%82o%3A+https%3A%2F%2Fhoryzont.com%2Fprojekty-domow%2Ferni-2%0A%0AOpcjonalny+komentarz%3A)
 
 Wybór otwiera publiczne zgłoszenie GitHub; zapisz je przyciskiem „Submit new issue”. Oceny pojawią się w kolejnym raporcie.
 

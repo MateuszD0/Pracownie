@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| sej-pro.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
-| sej-pro.pl · 2026-12-31 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
-| projektyzwizja.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.12.2026”. W sprawdzonym serwisie znaleziono również: „KOSZTORYS (450 ZŁ)” | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |
-| projektyzwizja.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „CENA PROMOCYJNA”. | Do sprawdzenia |
-| projektydomowzbali.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| postawdom24.pl · 2026-12-31 | „Autorska kolekcja projektów 2026” → „Autorska kolekcja projektów 2027”. | Potwierdzono ponownym odczytem |
-| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 170” → „Projekt domu PLANUJDOM 199”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
-| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 193” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 178”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „AKTUALNE PROMOCJE”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA ADAPTACJĘ” | Do sprawdzenia |
-| opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Poprzednie promocje”. | Do sprawdzenia |
-| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Następne promocje”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
-| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
-| mgprojekt.com.pl · 2026-12-31 | Pojawił się komunikat: „Szanowni Państwo, 31.12.2026 biuro pracowni będzie nieczynne, zamówienia prosimy składać przez formularz na naszej stronie www, lub przez mail: b.rojek@mgprojekt.com.pl. Przeprasz…”. | Potwierdzono ponownym odczytem |
-| mgprojekt.com.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
-| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| studiokrajobrazy.pl · 2027-01-01 | „2026 \| STUDIOKRAJOBRAZY - AUTORSKIE STUDIO ARCHITEKTURY - WSZYSTKIE PRAWA ZASTRZEŻONE \| adres: 52-231 Wrocław…” → „2027 \| STUDIOKRAJOBRAZY - AUTORSKIE STUDIO ARCHITEKTURY - WSZYSTKIE PRAWA ZASTRZEŻONE \| adres: 52-231 Wrocław…”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2027-01-01 | „PROJEKTYKA SP. Z O.O. \| ul. Nakielska 39/4, 85-219 Bydgoszcz \| NIP: 9671452627 \| REGON: 521058358 \| KRS: 0000…” → „PROJEKTYKA SP. Z O.O. \| ul. Nakielska 39/4, 85-219 Bydgoszcz \| NIP: 9671452627 \| REGON: 521058358 \| KRS: 0000…”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „FarmHouse One \| 2026 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Osiedle domów z apartamentami”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Farmhouse One \| Wersja bez antresoli \| Rzuty i wizualizacja”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2027-01-01 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” → „PROMOCJA NA MAŁE PROJEKTY DOMÓW DO 100 M²” | Sprawdzono w serwisie |
+| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
+| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2027-01-01 | „15 570 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
+| kbprojekt.pl · 2027-01-01 | „Tak niską cenę gwarantujemy do 31 grudnia 2026” → „Tak niską cenę gwarantujemy do 10 stycznia 2027”. | Potwierdzono ponownym odczytem |
+| horyzont.com · 2027-01-01 | Nowa promocja w komunikacji: „Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.” | Sprawdzono w serwisie |
+| horyzont.com · 2027-01-01 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji: \[licznik\]”. W sprawdzonym serwisie znaleziono również: „Dodatki z rabatem” | Do sprawdzenia |
+| faberarchitektura.com · 2027-01-01 | „\| 2026 © Gotowe projekty domów” → „\| 2027 © Gotowe projekty domów”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Wjazd od południa wielu osobom psuje plany: najlepsze słońce jest tam, gdzie droga, brama i samochód. Da się to dobrze rozwiązać, jeśli projekt od początku…”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Działka z wjazdem od południa: jaki projekt domu wybrać?”. | Potwierdzono ponownym odczytem |
+| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Dom parterowy czy z poddaszem: co wybrać i co taniej zbudować?”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |

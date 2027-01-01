@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |
 | studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FAQ”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „FORUM”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-28 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „RABAT 555” | Sprawdzono w serwisie |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mgprojekt.com.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
 | machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |

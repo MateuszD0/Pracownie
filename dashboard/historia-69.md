@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| pro-arte.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „TRYPOLIS, który wybierzesz? Teraz taniej”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Małe domy z płaskim dachem”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-11-19 | Nie odnotowano wcześniejszego komunikatu: „Kup w promocji”. W sprawdzonym serwisie znaleziono również: „Promocje okresowe na domy. Często wracaj i sprawdzaj ofertę” | Do sprawdzenia |
 | mgprojekt.com.pl · 2026-11-19 | „Tomasz 2026-10-25 \[licznik\]” → „Dariusz Z. 2026-11-12 \[licznik\]”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Domy samowystarczalne”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Okna i drzwi”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Instalacje energooszczędne”. | Do sprawdzenia |

@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archstodola.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
 | archiportal.pl · 2026-12-28 | „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł” → „Tracja 11 Strop drewniany wersja podstawowa 4 199 zł4 099 zł”. | Potwierdzono ponownym odczytem |
 | archipelag.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Drzwi wejściowe, które nadążają za codziennością”. | Potwierdzono ponownym odczytem |
 | archipelag.pl · 2026-12-28 | Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Black Stone Villa – Warszawa”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |

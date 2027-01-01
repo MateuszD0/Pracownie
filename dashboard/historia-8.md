@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| kbprojekt.pl · 2026-12-29 | „\| 796 opinii \| stan na: 21.12.2026” → „\| 796 opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-29 | „\| 1,2 tys. opinii \| stan na: 21.12.2026” → „\| 1,2 tys. opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
 | horyzont.com · 2026-12-29 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Nowy dodatek lub pakiet: „Kupując projekt domu w naszej pracowni otrzymujesz dodatkowo zawsze atrakcyjny pakiet dodatków warty minimum 1000 zł.” | Sprawdzono w serwisie |

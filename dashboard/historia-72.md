@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| sej-pro.pl · 2026-11-18 | „Jak urządzić ogród 120 zł W pakiecie” → „Jak urządzić ogród 120 zł W pakiecie PDF na e-mail”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-11-18 | Komunikat zniknął z tego miejsca, ale nadal występuje w serwisie: „W PROMOCJI” | Sprawdzono w serwisie |
 | projektyka.pl · 2026-11-18 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-11-18 | Pojawił się komunikat: „KSZTAŁT DACHU A OCIEPLENIE PODDASZA PIANĄ PUR”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-11-18 | Pojawił się komunikat: „autorską kolekcję projektów”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-18 | Pojawił się komunikat: „6 zasad projektowania”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-18 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
-| hexagreen.pl · 2026-11-18 | Pojawił się komunikat: „1 Weryfikacja otoczenia”. | Do sprawdzenia |

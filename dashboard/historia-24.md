@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „dom 28 – Zawoja / Sucha B.”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „Dom 31 – Łodygowice / Żywiec”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dodaj do koszyka”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
 | domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Do porównania”. | Do sprawdzenia |
-| domyzweranda.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |

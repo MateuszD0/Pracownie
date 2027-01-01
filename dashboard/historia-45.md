@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „Parterówka z płaskim dachem, zobacz więcej”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-12-03 | Nie odnotowano wcześniejszego komunikatu: „RABAT 500 ZŁ”. W sprawdzonym serwisie znaleziono również: „Kup w promocji” | Do sprawdzenia |
 | pro-arte.pl · 2026-12-03 | Pojawił się komunikat: „LENS 2 C projekt domu mieszkalnego”. | Potwierdzono ponownym odczytem |
 | modernhouse-projekty.pl · 2026-12-03 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domdlaciebie.com.pl · 2026-12-03 | W nowym zapisie nie ma komunikatu: „Zaplanuj ocieplenie domu z darmowym konfiguratorem Termo Organiki”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | „Domy parterowe 48 projektów” → „Projekty domów parterowych 48 projektów”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „projekty domów w promocji”. W sprawdzonym serwisie znaleziono również: „Podaj swój e-mail i zasubskrybuj, jeśli chcesz otrzymywać informację o nadchodzących promocjach i nowych projektach.” | Do sprawdzenia |
-| teaprojekt.pl · 2026-12-02 | „Nowoczesna stodoła 32 projekty” → „Projekty domów nowoczesna stodoła 32 projekty”. | Potwierdzono ponownym odczytem |

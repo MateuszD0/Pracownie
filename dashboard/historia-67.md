@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archstodola.pl · 2026-11-21 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
 | alexanderstudio.pl · 2026-11-21 | Nowa promocja w komunikacji: „Promocja od 2026-11-20, koniec za:” | Sprawdzono w serwisie |
 | alexanderstudio.pl · 2026-11-21 | Zauważono etykietę: „Promocja!”. | Do sprawdzenia |
 | 3ddom.pl · 2026-11-21 | Zmiana komunikatu oferty: „Promocja od 09.11.2026 koniec za” → „Promocja od 11.11.2026 koniec za” | Sprawdzono w serwisie |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | eg-domy.pl · 2026-11-20 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
 | ecodomy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
 | e-domy.pl · 2026-11-20 | W nowym zapisie nie ma komunikatu: „Nowoczesny dom z płaskim dachem”. | Potwierdzono ponownym odczytem |
-| domywstylu.pl · 2026-11-20 | Zauważono etykietę: „PROMOCJI”. | Do sprawdzenia |

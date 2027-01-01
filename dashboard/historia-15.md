@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archstodola.pl · 2026-12-25 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
 | zbudujsamdom.pl · 2026-12-24 | Pojawił się komunikat: „🎅 Mikołaj zostawił dla Ciebie prezent o wartości 732 zł! Odbierz teraz →”. | Potwierdzono ponownym odczytem |
 | zbudujsamdom.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „💰 Odzyskuj pieniądze za zakupy online! Sprawdź LetyShops → (reklama)”. | Potwierdzono ponownym odczytem |
 | projektyka.pl · 2026-12-24 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domyzweranda.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Parterowy Klasyczny 138”. | Do sprawdzenia |
 | dompp.pl · 2026-12-24 | Pojawił się komunikat: „TWOJA WIZJA, NASZA PASJA”. | Potwierdzono ponownym odczytem |
 | archstodola.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |
-| archiportal.pl · 2026-12-24 | W nowym zapisie nie ma komunikatu: „Budynek piętrowy do zabudowy bliźniaczej.”. | Potwierdzono ponownym odczytem |

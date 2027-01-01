@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6 zasad projektowania”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „sześciu zasadach”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „6-krotnie mniej energii”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-21 | Pojawił się komunikat: „Realizacje #domyHexaGreen”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domdlaciebie.com.pl · 2026-11-21 | W nowym zapisie nie ma komunikatu: „Funkcjonalny bliźniak z płaskim dachem.”. | Potwierdzono ponownym odczytem |
 | domdlaciebie.com.pl · 2026-11-21 | Pojawił się komunikat: „Nowy projekt - Agawa B-ZBL”. | Potwierdzono ponownym odczytem |
 | archstodola.pl · 2026-11-21 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archstodola.pl · 2026-11-21 | Pojawił się komunikat: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |

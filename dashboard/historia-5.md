@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domyzweranda.pl · 2026-12-31 | Pojawił się komunikat: „Do porównania”. | Do sprawdzenia |
 | domywstylu.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
 | domywstylu.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
 | dompp.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
-| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |

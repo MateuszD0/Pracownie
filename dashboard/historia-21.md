@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Dołącz do naszego newslettera”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Czy dom o powierzchni ponad 200 mkw może być w peł”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-22 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |
 | hexagreen.pl · 2026-12-22 | W nowym zapisie nie ma komunikatu: „Bądź na bieżąco z naszymi nowościami”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-12-22 | Pojawił się komunikat: „Nowość”. | Do sprawdzenia |
 | domoweklimaty.pl · 2026-12-22 | Pojawił się komunikat: „nowoczesne stodoły z poddaszem”. | Potwierdzono ponownym odczytem |
 | domato.pl · 2026-12-22 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
-| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |

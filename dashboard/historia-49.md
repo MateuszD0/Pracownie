@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-01 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
 | projektstodola.pl · 2026-12-01 | Pojawił się komunikat: „RZUT WERSJA LUSTRZANE ODBICIE:”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | mtmstyl.com.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Konstrukcje budynków typu nowoczesne stodoły”. | Potwierdzono ponownym odczytem |
 | modernhouse-projekty.pl · 2026-12-01 | Pojawił się komunikat: „KLIKNIJ I ODBIERZ RABAT”. | Zaobserwowana zmiana |
 | lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Wejść albo nie wejść – idealne drzwi do domu”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |

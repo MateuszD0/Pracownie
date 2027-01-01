@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archand.pl · 2026-12-22 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-22 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-22 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-22 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-12-21 | W nowym zapisie nie ma komunikatu: „TARAS Z DREWNA OPALANEGO - ZALETY, TRWAŁOŚĆ I MOŻLIWOŚCI ARANŻACYJNE”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-12-21 | Pojawił się komunikat: „JAK ZMIERZYĆ DRZWI ZEWNĘTRZNE PRZED ZAKUPEM? PORADNIK”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-21 | „\| 1,2 tys. opinii \| stan na: 14.12.2026” → „\| 1,2 tys. opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |

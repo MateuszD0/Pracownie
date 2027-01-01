@@ -18,6 +18,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domato.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „POTRZEBUJESZ DOMU NA MAŁĄ DZIAŁKĘ? A MOŻE SZUKASZ ALTERNATYWY DLA MIESZKANIA W BUDYKU WIELORODZINNYM?”. | Potwierdzono ponownym odczytem |
 | domato.pl · 2027-01-01 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
 | archstodola.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
+| architeka.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
 | sej-pro.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „Do końca promocji:”. | Do sprawdzenia |
 | sej-pro.pl · 2026-12-31 | „Kup ten projekt jeszcze taniej o 500 zł z kodem „SWIETA500” 🔥” → „Kup projekt domu o 500 zł taniej z kodem SWIETA500 🔥”. | Potwierdzono ponownym odczytem |
 | projektyzwizja.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja kończy się: 30.12.2026”. W sprawdzonym serwisie znaleziono również: „KOSZTORYS (450 ZŁ)” | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 193” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 178”. | Zaobserwowana zmiana |
-| opusdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „AKTUALNE PROMOCJE”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA ADAPTACJĘ” | Do sprawdzenia |

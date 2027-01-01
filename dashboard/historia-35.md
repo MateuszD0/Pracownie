@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-09 | W nowym zapisie nie ma komunikatu: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
 | planujdom.pl · 2026-12-08 | „Projekt domu PLANUJDOM 178” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
 | opusdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Autorski nadzór i zarządzanie budową”. | Potwierdzono ponownym odczytem |
-| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |

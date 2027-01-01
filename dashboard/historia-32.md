@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
 | e-domy.pl · 2026-12-16 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
 | dompp.pl · 2026-12-16 | Pojawił się komunikat: „GOTOWY NA SWÓJ WYMARZONY DOM?”. | Potwierdzono ponownym odczytem |
 | projektdomudo100m2.pl · 2026-12-13 | W nowym zapisie nie ma komunikatu: „Zobacz, jak nasze projekty powstają naprawdę”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „4 Optymalne ustawienie domu”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Energooszczędna pompa ciepła”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-13 | Pojawił się komunikat: „2 Lokalizacja wjazdu”. | Do sprawdzenia |

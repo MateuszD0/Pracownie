@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „ELEWACJE”. | Do sprawdzenia |
 | projektyka.pl · 2026-12-26 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
 | pro-arte.pl · 2026-12-26 | Nowa promocja w komunikacji: „RABAT 300 ZŁ” | Sprawdzono w serwisie |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
 | archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |

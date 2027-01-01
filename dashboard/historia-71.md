@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Zapisz się”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Przejdź do oferty”. | Do sprawdzenia |
 | hexagreen.pl · 2026-11-19 | W nowym zapisie nie ma komunikatu: „Odzysk ciepła”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl · 2026-11-18 | „Bądź ENERGO 120 zł W pakiecie” → „Bądź ENERGO 120 zł W pakiecie PDF na e-mail”. | Potwierdzono ponownym odczytem |
 | sej-pro.pl · 2026-11-18 | Nowa promocja w komunikacji: „Już 20.11 rusza Black Friday, największa promocja roku! 🔥” | Sprawdzono w serwisie |
 | sej-pro.pl · 2026-11-18 | „Poradnik Inwestora 120 zł W pakiecie” → „Poradnik Inwestora 120 zł W pakiecie PDF na e-mail”. | Potwierdzono ponownym odczytem |
-| sej-pro.pl · 2026-11-18 | „Jak urządzić ogród 120 zł W pakiecie” → „Jak urządzić ogród 120 zł W pakiecie PDF na e-mail”. | Potwierdzono ponownym odczytem |

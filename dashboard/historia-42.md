@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-05 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
 | projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „CENA PROMOCYJNA”. | Do sprawdzenia |
 | projektyzwizja.pl · 2026-12-04 | Nowa promocja w komunikacji: „Promocja kończy się: 10.12.2026” | Sprawdzono w serwisie |
-| projektyzwizja.pl · 2026-12-04 | Zauważono etykietę: „PROMOCJA KOŃCZY SIĘ ZA:”. | Do sprawdzenia |

@@ -43,7 +43,7 @@ Pozostałe strony tego porównania zawierają 1 różnic tej strony; użyj numer
 | Zmiany wyglądu · Układ · DZIAŁKA | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://lipinscy.pl/projekt/annecy/#plot) |
 | Zmiany wyglądu · Układ · Gotowy projekt domu Auckland | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>90 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://lipinscy.pl/projekt/annecy/) |
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t115007.389000-0000-06f82378-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t174208.334412-0000-71291eb9-porownanie.html)
 
 Strony porównania: [1](lipinscypl.md) · **2**
 

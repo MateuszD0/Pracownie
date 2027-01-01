@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domdlaciebie.com.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
 | dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
 | dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
 | archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-29 | Pojawił się komunikat: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-29 | „\| 796 opinii \| stan na: 21.12.2026” → „\| 796 opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |

@@ -16,10 +16,10 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Osiedle domów z apartamentami”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Farmhouse One \| Wersja bez antresoli \| Rzuty i wizualizacja”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2027-01-01 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” → „PROMOCJA NA MAŁE PROJEKTY DOMÓW DO 100 M²” | Sprawdzono w serwisie |
 | lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
-| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| lipinscy.pl · 2027-01-01 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” → „PROMOCJA NA MAŁE PROJEKTY DOMÓW DO 100 M²” | Sprawdzono w serwisie |
 | lipinscy.pl · 2027-01-01 | „15 570 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
+| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
 | kbprojekt.pl · 2027-01-01 | „Tak niską cenę gwarantujemy do 31 grudnia 2026” → „Tak niską cenę gwarantujemy do 10 stycznia 2027”. | Potwierdzono ponownym odczytem |
 | horyzont.com · 2027-01-01 | Nowa promocja w komunikacji: „Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.” | Sprawdzono w serwisie |
 | horyzont.com · 2027-01-01 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji: \[licznik\]”. W sprawdzonym serwisie znaleziono również: „Dodatki z rabatem” | Do sprawdzenia |

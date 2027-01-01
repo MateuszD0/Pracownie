@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| domywstylu.pl · 2026-12-23 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
 | domoweklimaty.pl · 2026-12-23 | „url("https://www.domoweklimaty.pl/media/image/e2/30/451e1b04d7427a057f82f2339991.webp")” → „url("https://www.domoweklimaty.pl/media/image/2a/15/521965d7670c73954c7a6fb36d0b.jpg")”. | Zaobserwowana zmiana |
 | domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Mały dom. Wielkie możliwości.”. | Potwierdzono ponownym odczytem |
 | domek.net.pl · 2026-12-23 | Pojawił się komunikat: „Technologia Wszystkie Szkieletowy Murowany \| Wszystkie \| Szkieletowy \| Murowany”. | Zaobserwowana zmiana |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | archipelag.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Promocja GRUDNIOWA - 20% RABATU na wszystkie projekty domów!”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
 | archi-projekt.com.pl · 2026-12-23 | Zmiana komunikatu oferty: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 500 zł” → „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Sprawdzono w serwisie |
 | archi-projekt.com.pl · 2026-12-23 | Nie odnotowano wcześniejszego komunikatu: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 550 zł”. W sprawdzonym serwisie znaleziono również: „Maksymalna ilość produktów w porównywarce Maksymalna ilość produktów w ulubionychRabat 600 zł” | Do sprawdzenia |
-| archeton.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Najniższa cena z ostatnich 30 dni 3 840 zł”. | Potwierdzono ponownym odczytem |

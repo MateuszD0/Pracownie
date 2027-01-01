@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Stodoła nad stawem – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
 | horyzont.com · 2026-12-23 | Pojawił się komunikat: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie”. | Do sprawdzenia |
 | ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Budujesz dom i zastanawiasz się, jakie źródło ciepła wybrać? Po zmianach w kwietniu 2022 roku w sposobie rozliczania prosumentów spadła opłacalność instalacji fotowoltaicznych, a…”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-23 | Pojawił się komunikat: „Zobacz wszystkie opinie w Google”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-23 | W nowym zapisie nie ma komunikatu: „Opinie o pracowni”. | Do sprawdzenia |

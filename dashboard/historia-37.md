@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archipelag.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Badanie: co decyduje o komforcie na poddaszu? Polacy wskazali 6 kluczowych czynników”. | Potwierdzono ponownym odczytem |
 | archipelag.pl · 2026-12-08 | Pojawił się komunikat: „Beton komórkowy w budownictwie zrównoważonym – właściwości materiału, technologia produkcji i wpływ na środowisko”. | Potwierdzono ponownym odczytem |
 | archi-projekt.com.pl · 2026-12-08 | „Projekty domów z poddaszem (401)” → „Projekty domów z poddaszem (402)”. | Potwierdzono ponownym odczytem |
 | archdom.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Nowość! Projekt małego domu parterowego Limetka 1 Mini”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „I’m sure I missed a few anyway #HexaGree”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
 | hexagreen.pl · 2026-12-07 | W nowym zapisie nie ma komunikatu: „4 Optymalne ustawienie domu”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-07 | Nie odnotowano wcześniejszego komunikatu: „Zyskaj dostęp do eksperckiej wiedzy o domach wysoce energooszczędnych prosto na swoją skrzynkę mailową. Jako subskrybent zyskasz prioryteto…”. W sprawdzonym serwisie znaleziono również: „Dodatki funkcjonalne” | Do sprawdzenia |

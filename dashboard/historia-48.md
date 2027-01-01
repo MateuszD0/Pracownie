@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „POMYSŁ NA PODJAZD PRZED DOMEM – ZAPLANUJ PRZESTRZEŃ!”. | Potwierdzono ponownym odczytem |
 | uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „TECHNOLOGIE BUDOWY DOMÓW SZKIELETOWYCH – PORÓWNANIE ROZWIĄZAŃ”. | Potwierdzono ponownym odczytem |
 | uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAK ZAPROJEKTOWAĆ GARAŻ? WYMIARY, UKŁAD I WENTYLACJA”. | Potwierdzono ponownym odczytem |
 | uarchitekta.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „JAKIE SĄ MINIMALNE WYMIARY I POWIERZCHNIA MINIMALNEJ WIELKOŚCI DZIAŁKI BUDOWLANEJ NA WSI?”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | projekty.nordarchitekci.pl · 2026-12-01 | W nowym zapisie nie ma etykiety: „% PROMOCJA”. | Do sprawdzenia |
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
-| projektstodola.pl · 2026-12-01 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |

@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-28 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „Działka ma 15 albo 16 metrów szerokości? Wyjaśniamy, ile metrów od granicy musi stać dom, jak policzyć, co się zmieści, i które projekty na wąską…”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | domdlaciebie.com.pl · 2026-12-28 | Pojawił się komunikat: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
 | domato.pl · 2026-12-28 | Pojawił się komunikat: „Nowoczesne rozwiązania projektowe dla wymagających.”. | Potwierdzono ponownym odczytem |
 | dom-projekt.pl · 2026-12-28 | Nowa promocja w komunikacji: „Promocja! Oszczędzasz 200 zł” | Sprawdzono w serwisie |
-| archstodola.pl · 2026-12-28 | W nowym zapisie nie ma komunikatu: „STODOŁA Z WIDOKIEM”. | Do sprawdzenia |

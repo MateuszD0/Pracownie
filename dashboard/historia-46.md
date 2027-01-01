@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| teaprojekt.pl · 2026-12-02 | „Nowoczesna stodoła 32 projekty” → „Projekty domów nowoczesna stodoła 32 projekty”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Biuro architektoniczne TeA Projekt”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | „Tanie w budowie 36 projektów” → „Projekty domów tanich w budowie 36 projektów”. | Potwierdzono ponownym odczytem |
 | teaprojekt.pl · 2026-12-02 | „Domy piętrowe 18 projektów” → „Projekty domów piętrowych 18 projektów”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hbstudio.pl · 2026-12-02 | Nie odnotowano wcześniejszego komunikatu: „Zamówienia projektu można dokonać: telefonicznie dzwoniąc lub wysyłając faks na numer 71 7843936; telefonicznie dzwoniąc na numer 502 133 1…”. W sprawdzonym serwisie znaleziono również: „4. Kosztorys: Aktualny kosztorys pozwala zaplanować koszty realizacji inwestycji. Cena: 246,00 zł brutto” | Do sprawdzenia |
 | eg-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „BLACK WEEK Gotowe projekty domów - 400 PLN w dniach 20-30.11.2026”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Nowość”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-02 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Potwierdzono ponownym odczytem |

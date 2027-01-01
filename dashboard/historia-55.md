@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| archiportal.pl · 2026-11-29 | W nowym zapisie nie ma komunikatu: „Wersja projektu Granero B z pompą ciepła.”. | Potwierdzono ponownym odczytem |
 | archiportal.pl · 2026-11-29 | Pojawił się komunikat: „Powiększona wersja projektu Tracja 2.”. | Potwierdzono ponownym odczytem |
 | 3ddom.pl · 2026-11-29 | Zmiana komunikatu oferty: „Promocja od 25.11.2026 koniec za” → „Promocja od 27.11.2026 koniec za” | Sprawdzono w serwisie |
 | projektstodola.pl · 2026-11-28 | Pojawił się komunikat: „Seria: realizacja Stodoły S+ Premium Etap 1: Nowoczesna Stodoła S+ Premium – realizacja projektu Etap 2: Realizacja nowoczesnej Stodoły S+ Premium (ten wpis) Etap 3: \[…\]”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | e-domy.pl · 2026-11-28 | Pojawił się komunikat: „– u nas kupujesz bez pośredników - zyskaj 15% z kodem BLACKFRIDAY”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2026-11-28 | „300” → „normalny (400)”. | Zaobserwowana zmiana |
-| e-domy.pl · 2026-11-28 | W nowym zapisie nie ma komunikatu: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |

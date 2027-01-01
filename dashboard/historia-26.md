@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
 | e-domy.pl · 2026-12-19 | Pojawił się komunikat: „Koszt budowy”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | lipinscy.pl · 2026-12-18 | Zauważono etykietę: „Do końca promocji”. | Do sprawdzenia |
 | kbprojekt.pl · 2026-12-18 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-18 | W nowym zapisie nie ma komunikatu: „1 Weryfikacja otoczenia”. | Do sprawdzenia |

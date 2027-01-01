@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| opusdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „AKTUALNE PROMOCJE”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA ADAPTACJĘ” | Do sprawdzenia |
 | opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
 | opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Poprzednie promocje”. | Do sprawdzenia |
 | opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Następne promocje”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | horyzont.com · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Gratisy do projektu”. | Do sprawdzenia |
 | horyzont.com · 2026-12-31 | Zmiana komunikatu oferty: „Do końca promocji: 1 dzień \[licznik\]” → „Do końca promocji: \[licznik\]” | Sprawdzono w serwisie |
 | horyzont.com · 2026-12-31 | Pojawił się komunikat: „Gratisy”. | Zaobserwowana zmiana |
-| hexagreen.pl · 2026-12-31 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |

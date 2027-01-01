@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „08. Czy dom jest energooszczędny?”. | Potwierdzono ponownym odczytem |
 | projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „06. Czy projekt Idealny M3 nadaje się na wąską działkę?”. | Potwierdzono ponownym odczytem |
 | projektyzwizja.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „01. Czy projekt Idealny M3 sprawdzi się dla rodziny 2+2?”. | Potwierdzono ponownym odczytem |
 | projektyzwizja.pl · 2026-12-17 | Pojawił się komunikat: „01. Czym różni się Idealny M3 od Idealnego 1?”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-17 | „Baltic – odbicie lustrzane” → „HeXa HousE – odbicie lustrzane”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „CHRISTMAS \| HAPPY NEW YEAR 2023 \| życzenia świąteczne od pracowni Machoń Architekci”. | Potwierdzono ponownym odczytem |
 | kreodom.pl · 2026-12-17 | W nowym zapisie nie ma komunikatu: „SZYBY HARTOWANE – POZNAJ ICH WŁAŚCIWOŚCI I ZASTOSOWANIE”. | Potwierdzono ponownym odczytem |
-| kreodom.pl · 2026-12-17 | Pojawił się komunikat: „JAK DOBRAĆ SZKLANY DASZEK NAD WEJŚCIE DO DOMU?”. | Potwierdzono ponownym odczytem |

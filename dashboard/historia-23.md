@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| kbprojekt.pl · 2026-12-21 | „\| 1,2 tys. opinii \| stan na: 14.12.2026” → „\| 1,2 tys. opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-21 | „\| 795 opinii \| stan na: 14.12.2026” → „\| 796 opinii \| stan na: 21.12.2026”. | Potwierdzono ponownym odczytem |
 | kbprojekt.pl · 2026-12-21 | „Tak niską cenę gwarantujemy do 20 grudnia 2026” → „Tak niską cenę gwarantujemy do 31 grudnia 2026”. | Potwierdzono ponownym odczytem |
 | horyzont.com · 2026-12-21 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Diablak 100 odbicie lustrzane”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „wnętrze salonu jadalni kuchni – w domu wakacyjnym”. | Potwierdzono ponownym odczytem |
 | machonarchitekci.pl · 2026-12-20 | W nowym zapisie nie ma komunikatu: „Mała Czarna Stodoła – Kazimierz Dolny”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-20 | Pojawił się komunikat: „letniskowy 12 – nad Narwią”. | Potwierdzono ponownym odczytem |

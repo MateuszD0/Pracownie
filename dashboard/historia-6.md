@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
 | projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W PROJEKCIE, KTÓRY SPRZEDAJEMY”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
 | hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
-| domdlaciebie.com.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |

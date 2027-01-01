@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| machonarchitekci.pl · 2026-12-27 | Pojawił się komunikat: „dom 27 – Zembrzyce / Sucha Besk.”. | Potwierdzono ponownym odczytem |
 | horyzont.com · 2026-12-27 | W nowym zapisie nie ma komunikatu: „Beton komórkowy i silikaty — dominujące technologie w projektach Horyzontu”. | Potwierdzono ponownym odczytem |
 | ekoarchitekci.pl · 2026-12-27 | Zauważono etykietę: „Kosztorys”. | Do sprawdzenia |
 | ecodomy.pl · 2026-12-27 | „ZOBACZ NOWY PROJEKT ECO 53” → „ZOBACZ NOWY PROJEKT ECO 52”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | studioatrium.pl · 2026-12-26 | Pojawił się komunikat: „ZNAJDZIEMY DLA CIEBIE NAJLEPSZY PROJEKT DOMU”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „FAQ”. | Do sprawdzenia |
 | studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PLIKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-26 | W nowym zapisie nie ma komunikatu: „PROJEKTY PODOBNE”. | Do sprawdzenia |

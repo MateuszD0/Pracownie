@@ -8,6 +8,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
+| opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Nie wiesz, który projekt wybrać?”. | Potwierdzono ponownym odczytem |
 | opusdom.pl · 2026-12-08 | Pojawił się komunikat: „Porozmawiaj z architektem →”. | Potwierdzono ponownym odczytem |
 | opusdom.pl · 2026-12-08 | „Od koncepcji, przez projekt budowlany, aż po wykonawczy” → „Od koncepcji po dokumentację budowlaną i wykonawczą”. | Potwierdzono ponownym odczytem |
 | kreatywnedomy.pl · 2026-12-08 | „Autorska kolekcja domów 2024” → „Autorska kolekcja domów 2027”. | Potwierdzono ponownym odczytem |
@@ -32,4 +33,3 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | dompasja.pl · 2026-12-08 | Pojawił się komunikat: „UTWÓRZ KONTO”. | Do sprawdzenia |
 | dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
 | dobredomy.pl · 2026-12-08 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| archipelag.pl · 2026-12-08 | W nowym zapisie nie ma komunikatu: „Badanie: co decyduje o komforcie na poddaszu? Polacy wskazali 6 kluczowych czynników”. | Potwierdzono ponownym odczytem |

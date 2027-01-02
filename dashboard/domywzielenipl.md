@@ -39,13 +39,13 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 | Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Aktualności</strong> | [Otwórz stronę](https://domywzieleni.pl/projekt/teseida/#menu-item-1867) |
 | Komunikacja sprzedażowa · Przycisk / wezwanie do działania | Nie odnotowano w tym odczycie | <strong>Wnętrza</strong> | [Otwórz stronę](https://domywzieleni.pl/projekt/teseida/#menu-item-2233) |
 
-**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-14-po.jpg)
+**Zapisane zrzuty:** [Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-14-przed.jpg) · [Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-14-po.jpg)
 
 <details><summary>Zrzuty przed / po — rozwiń porównanie</summary>
 
 | Przed · 01.01.2027 12:52 | Po · 02.01.2027 09:33 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-14-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-14-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-14-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -65,5 +65,5 @@ Pełna lista pozostaje w dzienniku CSV i raporcie HTML.
 
 </details>
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-porownanie.html)
 

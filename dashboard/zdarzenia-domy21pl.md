@@ -24,7 +24,7 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 01.01.2027 12:51 | Po · 02.01.2027 09:32 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-1-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-1-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-1-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-1-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 
@@ -52,7 +52,7 @@ Liczba źródłowych obserwacji: 1. Pełne zapisy pozostają w szczegółach pra
 
 | Przed · 01.01.2027 12:51 | Po · 02.01.2027 09:32 |
 | --- | --- |
-| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-1-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-dowod-1-po.jpg) |
+| ![Przed](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-1-przed.jpg) | ![Po](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-dowod-1-po.jpg) |
 
 Fragment uchwyconego widoku; może nie obejmować wszystkich opisanych komunikatów. Kliknij obraz, aby powiększyć.
 

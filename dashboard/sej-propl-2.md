@@ -38,7 +38,7 @@ Strony porównania: [1](sej-propl.md) · **2**
 
 Pozostałe strony tego porównania zawierają 2 różnic tej strony; użyj numerów stron powyżej.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t163250.421807-0000-3b411a97-porownanie.html)
 
 Strony porównania: [1](sej-propl.md) · **2**
 

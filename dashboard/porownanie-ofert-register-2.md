@@ -12,7 +12,7 @@
 
 - **horyzont.com · współpracująca** · Oferta · Karta projektu<br>Rabat · 50%<br>„Dodatki z rabatem 50%” · 02.01.2027 09:34<br>[Karta projektu](https://horyzont.com/projekty-domow/erni-2#j2commerce-addtocart-form-117)
 
-- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 02.01.2027 09:34<br>[Strona warunków](https://housecollection.pl/#content)
+- **housecollection.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 10%<br>Zakres · na wszystkie projekty<br>„Posiadasz kartę Dużej Rodziny? W HouseCollection otrzymasz rabat 10% na wszystkie projekty” · 02.01.2027 17:33<br>[Strona warunków](https://housecollection.pl/#content)
 
 - **modernhouse-projekty.pl · współpracująca** · Oferta · Strona warunków<br>Rabat · 5%<br>„Wypełnij krótką ankietę dot. naszych projektów, aby pomóc nam tworzyć domy lepiej dopasowane do Waszych potrzeb. W podziękowaniu za Twój czas otrzymasz 5% rabatu już dziś.” · 02.01.2027 09:35<br>[Strona warunków](https://modernhouse-projekty.pl/projekt/newhouse-761/#mdh-page)
 

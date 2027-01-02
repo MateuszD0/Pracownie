@@ -11,8 +11,8 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | sej-pro.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „10% zwrotu na kartę OBI”. | Do sprawdzenia |
 | projektstodola.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
 | projektstodola.pl · 2027-01-02 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
-| projektdomudo100m2.pl · 2027-01-02 | Pojawił się komunikat: „Kopiuj kod rabatowy DOM2027”. | Zaobserwowana zmiana |
 | projektdomudo100m2.pl · 2027-01-02 | Zauważono etykietę: „DO KOŃCA PROMOCJI:”. | Do sprawdzenia |
+| projektdomudo100m2.pl · 2027-01-02 | Pojawił się komunikat: „Kopiuj kod rabatowy DOM2027”. | Zaobserwowana zmiana |
 | projektdomudo100m2.pl · 2027-01-02 | Pojawił się komunikat: „KLIKNIJ I KOPIUJ DOM2027”. | Potwierdzono ponownym odczytem |
 | postawdom24.pl · 2027-01-02 | „Biuro Projektowe PostawDom” → „Autorskie Biuro Projektowe PostawDom”. | Do sprawdzenia |
 | machonarchitekci.pl · 2027-01-02 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
@@ -29,7 +29,7 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 | ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
 | ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
 | e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2027-01-02 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
 | e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
 | e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |

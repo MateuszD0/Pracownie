@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| studiokrajobrazy.pl · 2027-01-01 | „2026 \| STUDIOKRAJOBRAZY - AUTORSKIE STUDIO ARCHITEKTURY - WSZYSTKIE PRAWA ZASTRZEŻONE \| adres: 52-231 Wrocław…” → „2027 \| STUDIOKRAJOBRAZY - AUTORSKIE STUDIO ARCHITEKTURY - WSZYSTKIE PRAWA ZASTRZEŻONE \| adres: 52-231 Wrocław…”. | Potwierdzono ponownym odczytem |
-| projektyka.pl · 2027-01-01 | „PROJEKTYKA SP. Z O.O. \| ul. Nakielska 39/4, 85-219 Bydgoszcz \| NIP: 9671452627 \| REGON: 521058358 \| KRS: 0000…” → „PROJEKTYKA SP. Z O.O. \| ul. Nakielska 39/4, 85-219 Bydgoszcz \| NIP: 9671452627 \| REGON: 521058358 \| KRS: 0000…”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „FarmHouse One \| 2026 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Osiedle domów z apartamentami”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2027-01-01 | Pojawił się komunikat: „Farmhouse One \| Wersja bez antresoli \| Rzuty i wizualizacja”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „Do końca promocji”. | Do sprawdzenia |
-| lipinscy.pl · 2027-01-01 | Zmiana komunikatu oferty: „PROMOCJA NA PROJEKTY DOMÓW PONAD 200 M²” → „PROMOCJA NA MAŁE PROJEKTY DOMÓW DO 100 M²” | Sprawdzono w serwisie |
-| lipinscy.pl · 2027-01-01 | „15 570 zł z VAT 15 970 zł” → „15 970 zł z VAT”. | Potwierdzono ponownym odczytem |
-| lipinscy.pl · 2027-01-01 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
-| kbprojekt.pl · 2027-01-01 | „Tak niską cenę gwarantujemy do 31 grudnia 2026” → „Tak niską cenę gwarantujemy do 10 stycznia 2027”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2027-01-01 | Nowa promocja w komunikacji: „Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.” | Sprawdzono w serwisie |
-| horyzont.com · 2027-01-01 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji: \[licznik\]”. W sprawdzonym serwisie znaleziono również: „Dodatki z rabatem” | Do sprawdzenia |
-| faberarchitektura.com · 2027-01-01 | „\| 2026 © Gotowe projekty domów” → „\| 2027 © Gotowe projekty domów”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Wjazd od południa wielu osobom psuje plany: najlepsze słońce jest tam, gdzie droga, brama i samochód. Da się to dobrze rozwiązać, jeśli projekt od początku…”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Działka z wjazdem od południa: jaki projekt domu wybrać?”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2027-01-01 | W nowym zapisie nie ma komunikatu: „Dom parterowy czy z poddaszem: co wybrać i co taniej zbudować?”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2027-01-01 | Pojawił się komunikat: „Minimalne wymiary działki”. | Do sprawdzenia |
+| sej-pro.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „10% zwrotu na kartę OBI”. | Do sprawdzenia |
+| projektstodola.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2027-01-02 | Zauważono etykietę: „Promocja”. | Do sprawdzenia |
+| projektdomudo100m2.pl · 2027-01-02 | Pojawił się komunikat: „Kopiuj kod rabatowy DOM2027”. | Zaobserwowana zmiana |
+| projektdomudo100m2.pl · 2027-01-02 | Zauważono etykietę: „DO KOŃCA PROMOCJI:”. | Do sprawdzenia |
+| projektdomudo100m2.pl · 2027-01-02 | Pojawił się komunikat: „KLIKNIJ I KOPIUJ DOM2027”. | Potwierdzono ponownym odczytem |
+| postawdom24.pl · 2027-01-02 | „Biuro Projektowe PostawDom” → „Autorskie Biuro Projektowe PostawDom”. | Do sprawdzenia |
+| machonarchitekci.pl · 2027-01-02 | Pojawił się komunikat: „Dom 20 – Lachowice – Sucha Besk”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Osiedle domów z apartamentami”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „AMPIO SMART HOME, INTELIGENTNE OGRZEWANIE I ROLETY – JAK STWORZYĆ KOMFORTOWY DOM STEROWANY AUTOMATYCZNIE?”. | Do sprawdzenia |
+| kreodom.pl · 2027-01-02 | Pojawił się komunikat: „OGRZEWANIE PODŁOGOWE W REMONTOWANYM DOMU - CO SPRAWDZIĆ PRZED ROZPOCZĘCIEM PRAC?”. | Do sprawdzenia |
+| horyzont.com · 2027-01-02 | Nie odnotowano wcześniejszego komunikatu: „Promocja zakończona. Odśwież stronę, aby sprawdzić aktualną cenę.”. W sprawdzonym serwisie znaleziono również: „Dodatki z rabatem” | Do sprawdzenia |
+| homekoncept.pl · 2027-01-02 | Pojawił się komunikat: „No items to show”. | Do sprawdzenia |
+| homekoncept.pl · 2027-01-02 | Pojawił się komunikat: „Saved For Later”. | Do sprawdzenia |
+| ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „ZUŻYCIE ENERGII”. | Do sprawdzenia |
+| ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „SYTUACJA NA DZIAŁCE”. | Do sprawdzenia |
+| ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „TECHNOLOGIA I KONSTRUKCJA”. | Do sprawdzenia |
+| ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „SZACUNKOWE KOSZTY BUDOWY”. | Do sprawdzenia |
+| ecodomy.pl · 2027-01-02 | Pojawił się komunikat: „PRZEKRÓJ”. | Do sprawdzenia |
+| e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2027-01-02 | Nie odnotowano wcześniejszego komunikatu: „Zamawiając projekt domu z pracowni e-domy.pl, mogą Państwo zamówić kosztorys budowlany wraz z przedmiarem robót \[…\]”. W sprawdzonym serwisie znaleziono również: „Rabat 10%” | Do sprawdzenia |
+| e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
+| e-domy.pl · 2027-01-02 | W nowym zapisie nie ma komunikatu: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |

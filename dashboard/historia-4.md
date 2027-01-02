@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| hexagreen.pl · 2026-12-31 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| eg-domy.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „Promocja”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Jak wybrać idealny projekt domu? Podpowiadamy krok po kroku. Krok pierwszy – działka Zanim Państwo \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Cena projektu”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Nowy komunikat nie powtórzył się w drugim odczycie; zmiana oferty niepotwierdzona. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Komfortowy dom parterowy z gabinetem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Prosty dom z dużym garażem”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Dodatkowy egzemplarz za 1 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Parterowy dom o zwartej bryle”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Wysokość budynku”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Koszt budowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia zabudowy”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Nowa promocja w komunikacji: „Promocja — Kosztorys z przedmiarem za 149 zł” | Sprawdzono w serwisie |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Powierzchnia użytkowa”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Nowość”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Mały dom z dwoma pokojami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 2 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom namiotowy z 3 sypialniami”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Minimalne wymiary działki”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Dom namiotowy z 3 sypialniami”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Zamawiając projekt domu z kolekcji e-domy.pl, mogą Państwo zamówić dodatkowo 1 egzemplarz projektu architektoniczno-budowlanego (TOM \[…\]”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Mały dom z 2 pokojami i garderobą”. | Potwierdzono ponownym odczytem |
-| e-domy.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom parterowy z pokojem na froncie”. | Do sprawdzenia |
-| e-domy.pl · 2026-12-31 | Pojawił się komunikat: „Pomoc w doborze projektu”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-31 | Pojawił się komunikat: „Uroczy Komfort 130 – wariant 119”. | Do sprawdzenia |
+| projektydomowzbali.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJA”. | Do sprawdzenia |
+| postawdom24.pl · 2026-12-31 | „Autorska kolekcja projektów 2026” → „Autorska kolekcja projektów 2027”. | Potwierdzono ponownym odczytem |
+| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 173” → „Projekt domu PLANUJDOM 196”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 170” → „Projekt domu PLANUJDOM 199”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „WSZYSTKIE PROJEKTY DOMÓW Z RABATEM -20% Łap okazję!!! Do końca promocji: \[licznik\] Zobacz &gt;”. W sprawdzonym serwisie znaleziono również: „GRATIS Tablica budowy” | Do sprawdzenia |
+| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 193” → „Projekt domu PLANUJDOM 197”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 202” → „Projekt domu PLANUJDOM 169”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-31 | „Projekt domu PLANUJDOM 179” → „Projekt domu PLANUJDOM 178”. | Zaobserwowana zmiana |
+| opusdom.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „AKTUALNE PROMOCJE”. W sprawdzonym serwisie znaleziono również: „PROMOCJA NA ADAPTACJĘ” | Do sprawdzenia |
+| opusdom.pl · 2026-12-31 | Pojawił się komunikat: „Poznaj ofertę projektów indywidualnych”. | Potwierdzono ponownym odczytem |
+| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Poprzednie promocje”. | Do sprawdzenia |
+| opusdom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Następne promocje”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Regulamin promocji &gt;&gt;”. | Do sprawdzenia |
+| mtmstyl.com.pl · 2026-12-31 | W nowym zapisie nie ma etykiety: „PROMOCJI”. | Do sprawdzenia |
+| mgprojekt.com.pl · 2026-12-31 | Pojawił się komunikat: „Szanowni Państwo, 31.12.2026 biuro pracowni będzie nieczynne, zamówienia prosimy składać przez formularz na naszej stronie www, lub przez mail: b.rojek@mgprojekt.com.pl. Przeprasz…”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja w MGPROJEKT”. Nie udało się zweryfikować zmiany oferty w serwisie. | Do sprawdzenia |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom na wzgórzu – Toporzysko / Jordanów”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Black Barn \| 2019 \| Machoń Architekci”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „wnętrze domu -projekt indywidualny dom nr 15”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-31 | Pojawił się komunikat: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| kreodom.pl · 2026-12-31 | W nowym zapisie nie ma komunikatu: „JAK ZABEZPIECZYĆ KONSTRUKCJĘ HALI PRODUKCYJNEJ PRZED KOROZJĄ?”. | Potwierdzono ponownym odczytem |

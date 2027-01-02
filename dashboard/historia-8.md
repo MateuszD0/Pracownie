@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| kbprojekt.pl · 2026-12-29 | „\| 796 opinii \| stan na: 21.12.2026” → „\| 796 opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
-| kbprojekt.pl · 2026-12-29 | „\| 1,2 tys. opinii \| stan na: 21.12.2026” → „\| 1,2 tys. opinii \| stan na: 28.12.2026”. | Potwierdzono ponownym odczytem |
-| horyzont.com · 2026-12-29 | W nowym zapisie nie ma komunikatu: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
-| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Zaawansowany standard energetyczny domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „3 Analiza nasłonecznienia i zacienienia”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Jak wybrać optymalną działkę dla domu wysoce energooszczędnego”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „projektuję domy wysoce energooszczędne”. | Potwierdzono ponownym odczytem |
-| hexagreen.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Wentylacja mechaniczna z rekuperacją”. | Potwierdzono ponownym odczytem |
-| ekoarchitekci.pl · 2026-12-29 | „eko Typowy 82a pierwotny” → „eko Typowy 86a pierwotny”. | Potwierdzono ponownym odczytem |
-| domyzweranda.pl · 2026-12-29 | „Uroczy Klasyczny Plus 117” → „Uroczy Klasyczny+ 153”. | Zaobserwowana zmiana |
-| domoweklimaty.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Nowoczesna stodoła - parter”. | Potwierdzono ponownym odczytem |
-| archstodola.pl · 2026-12-29 | Pojawił się komunikat: „STODOŁA CHALET Z BALA”. | Do sprawdzenia |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Do sprawdzenia |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Do sprawdzenia |
-| archand.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| zbudujsamdom.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PAKIET PRO 70 m2”. W sprawdzonym serwisie znaleziono również: „PAKIET PRO” | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „REALIZACJE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Nie odnotowano wcześniejszego komunikatu: „PROMOCJA DLA KLIENTÓW INDYWIDUALNYCH WAŻNA DO 27-12-2026”. W sprawdzonym serwisie znaleziono również: „POWIADOM O DODATKOWEJ PROMOCJI” | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PROJEKTY PODOBNE”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | Pojawił się komunikat: „PLIKI”. | Do sprawdzenia |
-| studioatrium.pl · 2026-12-28 | W nowym zapisie nie ma etykiety: „promocje”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-30 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| kbprojekt.pl · 2026-12-30 | Pojawił się komunikat: „Dodaj do koszyka”. | Do sprawdzenia |
+| horyzont.com · 2026-12-30 | Pojawił się komunikat: „WYŚWIETL PRODUKTY”. | Do sprawdzenia |
+| horyzont.com · 2026-12-30 | Zmiana komunikatu oferty: „Do końca promocji: \[licznik\]” → „Do końca promocji: 1 dzień \[licznik\]” | Sprawdzono w serwisie |
+| homekoncept.pl · 2026-12-30 | Pojawił się komunikat: „NOWOŚĆ”. | Potwierdzono ponownym odczytem |
+| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „projektuję domy wysoce energooszczędne”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „Dowiedz się więcej”. | Do sprawdzenia |
+| hexagreen.pl · 2026-12-30 | Pojawił się komunikat: „#6 zasad”. | Do sprawdzenia |
+| domdlaciebie.com.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
+| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
+| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
+| projektydomowzbali.pl · 2026-12-29 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
+| projektydomowzbali.pl · 2026-12-29 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 177” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 196” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 197” → „Projekt domu PLANUJDOM 173”. | Zaobserwowana zmiana |
+| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |

@@ -4,6 +4,10 @@
 
 [← Porównanie tygodni](porownanie-ofert.md#tydzień-do-tygodnia)
 
+- **dom-projekt.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 280,00 zł → 5 480,00 zł<br>[Źródło](https://www.dom-projekt.pl/projekt-gryfice-31-pcr,1840.html)
+
+- **domdlaciebie.com.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>4 890,00 zł → 5 390,00 zł<br>[Źródło](https://www.domdlaciebie.com.pl/projekty-domow-parterowych/klara-iv,1701.html)
+
 - **domywstylu.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 799,00 zł → 6 149,00 zł<br>[Źródło](https://www.domywstylu.pl/projekt-domu-malutki_12.php)
 
 - **eg-domy.pl · współpracująca** · Podwyżka ceny projektu<br>2026-12-23 · Współpracujące z nami<br>5 699,00 zł → 5 949,00 zł<br>[Źródło](https://eg-domy.pl/projekty-gotowe/wyszukany-d64-wariant-ii/)

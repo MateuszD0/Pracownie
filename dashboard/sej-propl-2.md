@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-30 → 2026-12-31**
+**2027-01-01 → 2027-01-02**
 
 **Ten sam projekt:** [SEJ-PRO 016 ENERGO](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
 
@@ -18,27 +18,27 @@ Strony porównania: [1](sej-propl.md) · **2**
 
 [Otwórz stronę źródłową](https://www.sej-pro.pl/)
 
-**Odczyty:** 30.12.2026 11:00 → 31.12.2026 16:24 (czas polski).
+**Odczyty:** 01.01.2027 12:54 → 02.01.2027 09:36 (czas polski).
 
 | Zmiana / miejsce | Było | Jest | Źródło |
 | --- | --- | --- | --- |
-| Zmiany wyglądu · Układ · Projekty domów od SEJ-PRO – szczegóły oferty | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>294 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
-| Zmiany wyglądu · Układ · Co zawiera gotowy projekt domu? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>293 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
-| Zmiany wyglądu · Układ · SEJ-PRO w skrócie | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>293 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
-| Zmiany wyglądu · Układ · treść strony | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>116 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
-| Zmiany wyglądu · Układ · Jak szybko otrzymam zamówiony projekt? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>294 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#faq) |
-| Zmiany wyglądu · Układ · Pozostałe elementy różnicujące nasze projekty domów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>293 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
-| Zmiany wyglądu · Układ · Najczęściej zadawane pytania | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>293 px</strong> w <strong>górę</strong> | [Otwórz stronę](https://www.sej-pro.pl/#faq) |
+| Zmiany wyglądu · Układ · Pozostałe elementy różnicujące nasze projekty domów | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>88 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
+| Zmiany wyglądu · Układ · Projekt gotowy czy projekt indywidualny? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>88 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
+| Zmiany wyglądu · Układ · Dom na igielnianej | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>87 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
+| Zmiany wyglądu · Układ · Do głównych zalet projektu gotowego należą: | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>88 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#page) |
+| Zmiany wyglądu · Układ · Czy gotowy projekt trzeba adaptować do działki? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>88 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#faq) |
+| Zmiany wyglądu · Położenie i rozmiar: Jak sprawdzić działkę przed zakupem: lista kontrolna krok po kroku (68 px w dół) | 173 × <strong>57</strong> px; położenie: 115 px od lewej, <strong>3472</strong> px od góry | 173 × <strong>76</strong> px; położenie: 115 px od lewej, <strong>3540</strong> px od góry | [Otwórz stronę](https://www.sej-pro.pl/#page) |
+| Zmiany wyglądu · Układ · Jak szybko otrzymam zamówiony projekt? | <strong>Pozycja</strong> w <strong>poprzednim zapisie</strong> | <strong>87 px</strong> w <strong>dół</strong> | [Otwórz stronę](https://www.sej-pro.pl/#faq) |
 
 ## Karta projektu
 
 [Otwórz stronę źródłową](https://www.sej-pro.pl/projekt/sej-pro-016-energo/)
 
-**Odczyty:** 30.12.2026 11:00 → 31.12.2026 16:24 (czas polski).
+**Odczyty:** 01.01.2027 12:54 → 02.01.2027 09:36 (czas polski).
 
 Pozostałe strony tego porównania zawierają 2 różnic tej strony; użyj numerów stron powyżej.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2026-12-31/2026-12-31-2026-12-31t173324.129845-0000-6498d64a-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-porownanie.html)
 
 Strony porównania: [1](sej-propl.md) · **2**
 

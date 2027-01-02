@@ -8,28 +8,28 @@ Daty oznaczają zapis źródła; starszy zapis nie jest dzisiejszą weryfikacją
 
 | Pracownia / dzień | Ustalenie | Status / źródła |
 | --- | --- | --- |
-| domdlaciebie.com.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Zamów bezpłatny katalog”. | Zaobserwowana zmiana |
-| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Promocja do –350 zł na wybrane projekty”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| dobredomy.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Do końca promocji pozostało:”. W sprawdzonym serwisie znaleziono również: „Domy W Promocji” | Do sprawdzenia |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Kosztorys na roboty budowlane”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Dodatkowy 4 egzemplarz projektu Promocyjna cena przy zakupie razem z projektem 690 zł 490 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Kosztorys na roboty budowlane Promocyjna cena przy zakupie razem z projektem 790 zł 590 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Usuń Perfetto 3 modern z zamówienia”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Ogrzewanie podłogowe Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Pompa ciepła - powietrze-woda z ogrzewaniem podłogowym Promocyjna cena przy zakupie razem z projektem 1 190 zł 990 zł”. | Zaobserwowana zmiana |
-| archand.pl · 2026-12-30 | Pojawił się komunikat: „Więcej o: Dodatkowy 4 egzemplarz projektu”. | Zaobserwowana zmiana |
-| projektydomowzbali.pl · 2026-12-29 | Nowa promocja w komunikacji: „Pamiętaj o podaniu danych wysyłkowych, formy płatności (pobranie, przelew), wersji projektu (podstawowa czy lustrzane odbicie) oraz planowanych zmian. Zadbamy, abyś otrzymał zgodę na zmiany. Nie zapomnij zapytać o rabat…” | Sprawdzono w serwisie |
-| projektydomowzbali.pl · 2026-12-29 | Zauważono etykietę: „PROMOCJA”. | Do sprawdzenia |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 177” → „Projekt domu PLANUJDOM 170”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 167” → „Projekt domu PLANUJDOM 179”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 196” → „Projekt domu PLANUJDOM 193”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 197” → „Projekt domu PLANUJDOM 173”. | Zaobserwowana zmiana |
-| planujdom.pl · 2026-12-29 | „Projekt domu PLANUJDOM 212” → „Projekt domu PLANUJDOM 202”. | Zaobserwowana zmiana |
-| nowoczesne-projektydomow.pl · 2026-12-29 | „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLAB676” → „Gotowe Projekty Domów Energooszczędnych - Projekt Domu Parterowego- NOWOCZESNA WILLA B676”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Osiedle nowoczesnych domków w górach”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Domki letniskowe na stoku”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Willa 6 – Chocznia / Wadowice”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | „Stodoła nad stawem – Osiek / Oświęcim” → „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | W nowym zapisie nie ma komunikatu: „Dom 25 – Grzechynia / Maków Podhalański”. | Potwierdzono ponownym odczytem |
-| machonarchitekci.pl · 2026-12-29 | Pojawił się komunikat: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
+| alexanderstudio.pl · 2026-12-31 | Nie odnotowano wcześniejszego komunikatu: „Promocja od 2026-12-28, koniec za:”. W sprawdzonym serwisie znaleziono również: „Dostawa gratis” | Do sprawdzenia |
+| projektyka.pl · 2026-12-30 | Pojawił się komunikat: „8699,- 9199,- Najniższa cena z 30 dni przed obniżką: 9199”. | Potwierdzono ponownym odczytem |
+| projektyka.pl · 2026-12-30 | Pojawił się komunikat: „w atrakcyjnych cenach”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Obserwuj nas na Instagramie”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czym charakteryzuje się dom typu nowoczesna stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła nadaje się na małą lub wąską działkę?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom typu stodoła jest energooszczędny?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | Nie odnotowano wcześniejszego komunikatu: „Jeśli nie chcesz przegapić żadnego wpisu. Zapisz się do naszego newslettera, przesyłamy tylko konkrety i aktualne promocje.”. W sprawdzonym serwisie znaleziono również: „§ 2 Korzystanie z promocji” | Do sprawdzenia |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Dodatki do projektu”. | Do sprawdzenia |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „ZOBACZ REALIZACJE NASZYCH PROJEKTÓW”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie zmiany mogę wprowadzić do projektu?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „MIESZKAMY W PROJEKCIE, KTÓRY SPRZEDAJEMY”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie są zalety budowy domu typu stodoła?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „FAQ- najcześciej zadawane pytania”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Czy dom stodoła pasuje do miejskiej zabudowy?”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Więcej naszych filmów – realizacje i porady →”. | Potwierdzono ponownym odczytem |
+| projektstodola.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Jakie są różnice między klasyczną a nowoczesną stodołą?”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-30 | „Ewelina Trznadel 2026-12-22 \[licznik\]” → „Ewa Trzmelińska 2026-12-29 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| mgprojekt.com.pl · 2026-12-30 | „Klaudia Woźniak 2026-12-22 \[licznik\]” → „Gosia Kossak 2026-12-29 \[licznik\]”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | Pojawił się komunikat: „Dom 43 – w stylu farmhouse”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | Pojawił się komunikat: „Domki w górach – Krościenko”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „budynki rekreacji indywidualnej na stoku”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | Pojawił się komunikat: „wnętrze domu -projekt indywidualny dom nr 15”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | W nowym zapisie nie ma komunikatu: „Willa 2 – Osiek / Oświęcim”. | Potwierdzono ponownym odczytem |
+| machonarchitekci.pl · 2026-12-30 | Pojawił się komunikat: „Machoń Architekci – projekty domów, willi i rezydencji”. | Potwierdzono ponownym odczytem |

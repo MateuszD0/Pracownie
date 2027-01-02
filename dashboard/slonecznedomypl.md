@@ -4,7 +4,7 @@
 
 [← Wszystkie pracownie](../DASHBOARD.md)
 
-**2026-12-31 → 2027-01-01**
+**2027-01-01 → 2027-01-02**
 
 **Ten sam projekt:** [Sava B](https://www.slonecznedomy.pl/projekty/sava-b)
 
@@ -20,7 +20,7 @@ Pogrubione fragmenty wskazują różnicę. Dłuższe teksty pokazują otoczenie 
 
 **Brak odczytu**
 
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
 
 ## Karta projektu
 
@@ -30,7 +30,7 @@ Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
 
 **Brak odczytu**
 
-Powód braku odczytu: Strona lub kontrolka nie odpowiedziała w limicie czasu.
+Powód braku odczytu: Witryna ma nieprawidłowy certyfikat dla tego adresu.
 
-[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-01/2027-01-01-2027-01-01t174208.334412-0000-71291eb9-porownanie.html)
+[Zrzuty przed / po — pobierz pełne porównanie HTML](https://github.com/MateuszD0/Pracownie/releases/download/monitor-report-2027-01-02/2027-01-02-2027-01-02t083046.488810-0000-e9719e45-porownanie.html)
 
